@@ -4,6 +4,7 @@
 # Files the release archive leaves out (development only, or for the repository's page).
 /.github
 /SECURITY.md
+/docs
 /screenshots
 /tests
 /translationfiles
