@@ -1,0 +1,73 @@
+/*
+ * SPDX-FileCopyrightText: 2026 CircleTech, s.r.o.
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ */
+
+/*
+ * Kraken Sandbox marks in the Files app (src/files.js). The banner is Nextcloud's warning note card (NcNoteCard,
+ * type "warning"); the badge has the size of the tag pills beside it, in the warning colours.
+ */
+
+.cfu-sandbox-banner {
+	display: flex;
+	align-items: flex-start;
+	gap: calc(2 * var(--default-grid-baseline, 4px));
+	margin-block: calc(2 * var(--default-grid-baseline, 4px));
+	margin-inline: calc(2 * var(--default-grid-baseline, 4px));
+	padding: calc(2 * var(--default-grid-baseline, 4px));
+	border-inline-start: var(--default-grid-baseline, 4px) solid var(--color-warning-text);
+	border-radius: var(--border-radius-small, 4px);
+	background-color: var(--color-warning);
+	color: var(--color-main-text);
+}
+
+.cfu-sandbox-banner svg {
+	flex: none;
+	width: 20px;
+	height: 20px;
+	fill: var(--color-warning-text);
+}
+
+.cfu-sandbox-banner p {
+	margin: 0;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+.cfu-sandbox-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--default-grid-baseline, 4px);
+	box-sizing: border-box;
+	height: 32px;
+	padding: 5px 10px;
+	border: 1px solid var(--color-element-warning, var(--color-warning-text));
+	border-radius: var(--border-radius-pill, 100px);
+	background-color: var(--color-warning);
+	color: var(--color-main-text);
+	line-height: 20px;
+	white-space: nowrap;
+}
+
+.cfu-sandbox-badge svg {
+	flex: none;
+	width: 16px;
+	height: 16px;
+	fill: var(--color-warning-text);
+}
+
+@media (forced-colors: active) {
+	.cfu-sandbox-banner {
+		border: 1px solid CanvasText;
+		border-inline-start-width: var(--default-grid-baseline, 4px);
+	}
+
+	.cfu-sandbox-banner svg,
+	.cfu-sandbox-badge svg {
+		fill: CanvasText;
+	}
+
+	.cfu-sandbox-badge {
+		border-color: CanvasText;
+	}
+}

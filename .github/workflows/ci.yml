@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 CircleTech, s.r.o.
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# Checks every push to main and every pull request: PHP syntax, the tests that run without Nextcloud, appinfo/info.xml against the
+# App Store's schema, REUSE licence information, and that js/files.js is what its source builds.
+# Actions are pinned by commit; the comment names the release. The pins hold the actions' own code, not the tools they
+# fetch when they run (PHP, Node.js 24, the fsfe/reuse:6 image); nothing updates them: a new release is pinned by hand.
+name: CI
+
+on:
+  # main only: a release's tag points at a commit main already has
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  php:
+    name: PHP ${{ matrix.php }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        # the PHP versions Nextcloud 35 runs on
+        php: ['8.3', '8.4', '8.5']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: dom, mbstring, simplexml, zlib
+          coverage: none
+          tools: none
+      - name: Syntax
+        run: find . -name '*.php' -not -path './node_modules/*' -print0 | xargs -0 -n 1 php -l
+      - name: Tests
+        run: |
+          failed=0
+          for test in tests/standalone/*_test.php; do
+            echo "::group::$test"
+            php "$test" || failed=1
+            echo "::endgroup::"
+          done
+          exit $failed
+
+  appinfo:
+    name: info.xml
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
+        with:
+          php-version: '8.5'
+          extensions: dom
+          coverage: none
+          tools: none
+      - name: Against the App Store's schema
+        run: |
+          curl --fail --silent --show-error --location --retry 3 --output "$RUNNER_TEMP/info.xsd" https://apps.nextcloud.com/schema/apps/info.xsd
+          php -r '
+            libxml_use_internal_errors(true);
+            $xml = new DOMDocument();
+            if (!$xml->load("appinfo/info.xml") || !$xml->schemaValidate($argv[1])) {
+              foreach (libxml_get_errors() as $error) {
+                fwrite(STDERR, "appinfo/info.xml:" . $error->line . ": " . trim($error->message) . "\n");
+              }
+              exit(1);
+            }
+            echo "appinfo/info.xml is valid\n";
+          ' "$RUNNER_TEMP/info.xsd"
+
+  reuse:
+    name: REUSE
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: fsfe/reuse-action@676e2d560c9a403aa252096d99fcab3e1132b0f5 # v6.0.0
+
+  files-script:
+    name: js/files.js
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - name: Built from src/files.js
+        run: node build.mjs --check

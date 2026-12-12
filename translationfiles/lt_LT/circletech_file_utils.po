@@ -1,0 +1,2151 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: circletech_file_utils\n"
+"Language: lt_LT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n % 10 == 1 && (n % 100 > 19 || n % 100 < 11) ? 0 : (n % 10 >= 2 && n % 10 <=9) && (n % 100 > 19 || n % 100 < 11) ? 1 : n % 1 != 0 ? 2: 3);\n"
+
+# DeepL
+#: lib/Filter/Gate.php:467
+#, php-format
+msgid ""
+"\"%1$s\" is not allowed here: its content is not of the type \"%3$s\" (folder rule \"%2$s\")."
+msgstr ""
+"„%1$s“ čia neleidžiamas: jo turinys nėra „%3$s“ tipo (aplanko taisyklė „%2$s“)."
+
+# DeepL
+#: lib/Filter/Gate.php:469
+#, php-format
+msgid ""
+"\"%1$s\" is not allowed here: its content is of the type \"%3$s\", but its name suggests the type \"%4$s\" (folder rule \"%2$s\")."
+msgstr ""
+"„%1$s“ čia neleidžiamas: jo turinys yra tipo „%3$s“, tačiau jo pavadinimas rodo, kad tai tipo „%4$s“ failas (aplanko taisyklė „%2$s“)."
+
+# DeepL
+#: lib/Filter/Gate.php:471
+#, php-format
+msgid ""
+"\"%1$s\" is not allowed here: its content is of the type \"%3$s\", which the folder rule \"%2$s\" does not accept."
+msgstr ""
+"„%1$s“ čia neleidžiamas: jo turinys yra tipo „%3$s“, kurio aplanko taisyklė „%2$s“ nepriima."
+
+# DeepL
+#: lib/Filter/Gate.php:459
+#, php-format
+msgid ""
+"\"%1$s\" is not allowed here: the folder rule \"%2$s\" accepts this name only for small helper files such as lock files, of at most %3$s."
+msgstr ""
+"„%1$s“ čia neleidžiamas: aplanko taisyklė „%2$s“ šį pavadinimą priima tik mažų pagalbinių failų, pvz., užrakinimo failų, kurių dydis neviršija %3$s, atveju."
+
+# DeepL
+#: lib/Filter/Gate.php:456
+#, php-format
+msgid ""
+"\"%1$s\" is not allowed here: the folder rule \"%2$s\" does not accept this file type."
+msgstr ""
+"„%1$s“ čia neleidžiamas: aplanko taisyklė „%2$s“ nepriima šio failo tipo."
+
+# DeepL
+#: lib/Filter/Gate.php:462
+#, php-format
+msgid ""
+"\"%1$s\" is not allowed here: the folder rule \"%2$s\" needs its content checked, and the check could not decide."
+msgstr ""
+"„%1$s“ čia neleidžiamas: aplanko taisyklė „%2$s“ reikalauja patikrinti jo turinį, o patikrinimas negalėjo priimti sprendimo."
+
+# DeepL
+#. an error of the settings API; "ids" is a name in the request, not translated; %s is a number
+#: lib/Controller/AdminController.php:521
+#, php-format
+msgid "\"ids\" must be a list of 1 to %s report ids."
+msgstr ""
+"„ids“ turi būti sąrašas, kurį sudaro nuo 1 iki %s ataskaitų identifikatorių."
+
+# DeepL
+#. an error of the settings API; "maxId", "count", "ruleId", "before" and null are names in the request, not translated
+#: lib/Controller/AdminController.php:533
+msgid ""
+"\"maxId\" and \"count\" must be whole numbers from 1; \"ruleId\" and \"before\" whole numbers or null."
+msgstr ""
+"„maxId“ ir „count“ turi būti sveiki skaičiai, pradedant nuo 1; „ruleId“ ir „before“ – sveiki skaičiai arba „null“."
+
+# DeepL
+#. an error of the settings API; "olderThanDays" is a name in the request, not translated; %s is a number
+#: lib/Controller/AdminController.php:467
+#, php-format
+msgid "\"olderThanDays\" must be a whole number from 1 to %s."
+msgstr "„olderThanDays“ turi būti sveikas skaičius nuo 1 iki %s."
+
+# DeepL
+#. an error of the settings API; "reportRetentionDays" is a name in the request, not translated; %s is a number
+#: lib/Controller/AdminController.php:588
+#, php-format
+msgid "\"reportRetentionDays\" must be a whole number from 0 to %s."
+msgstr "„reportRetentionDays“ turi būti sveikas skaičius nuo 0 iki %s."
+
+# DeepL
+#. an error of the API; "tagId" is a name in the request, not translated; %s is a number
+#: lib/Controller/SandboxController.php:56
+#, php-format
+msgid "\"tagId\" must be a whole number from 1 to %s."
+msgstr "„tagId“ turi būti sveikas skaičius nuo 1 iki %s."
+
+# DeepL
+#: js/admin.js:881
+msgid "\"{feature}\" is switched off: no file is checked, so none is marked."
+msgstr ""
+"„{feature}“ yra išjungta: failai netikrinami, todėl nė vienas nėra pažymėtas."
+
+# DeepL
+#. a warning in the Files app, shown to an administrator after a file or a folder was uploaded, renamed, moved or copied; {item}: its name, {rule}: the name of the folder rule that would have refused it from anyone who is not exempt
+#: js/exempt.js:93
+msgid ""
+"\"{item}\" was accepted only because you are exempt from the folder rule \"{rule}\"."
+msgstr ""
+"„{item}“ buvo priimtas tik todėl, kad jums taikoma išimtis iš aplanko taisyklės „{rule}“."
+
+# Nextcloud dav
+#. a choice of the age limit for automatic deletion of reports: reports older than this number of days are deleted
+#: js/admin.js:1390
+#, php-format
+msgid "%n day"
+msgid_plural "%n days"
+msgstr[0] "%n diena"
+msgstr[1] "%n dienos"
+msgstr[2] "%n dienų"
+msgstr[3] "%n dienos"
+
+# DeepL
+#: lib/Notification/Notifier.php:57
+#, php-format
+msgid "%n file was let through and reported."
+msgid_plural "%n files were let through and reported."
+msgstr[0] "Buvo praleistas %n failas ir apie tai pranešta."
+msgstr[1] "Buvo praleisti %n failai ir apie tai pranešta."
+msgstr[2] "Buvo praleisti ir pranešta apie %n failų."
+msgstr[3] "Buvo praleisti %n failai ir apie tai pranešta."
+
+# Edited by hand, after DeepL
+#: lib/Notification/Notifier.php:54
+#, php-format
+msgid "%n file was refused."
+msgid_plural "%n files were refused."
+msgstr[0] "%n failas buvo atmestas."
+msgstr[1] "Buvo atmesti %n failai."
+msgstr[2] "Buvo atmesta %n failų."
+msgstr[3] "Buvo atmesti %n failai."
+
+# Edited by hand, after DeepL
+#. a warning in the Files app, shown to an administrator after several files or folders were uploaded, moved or copied; %n: how many of them the folder rule would have refused from anyone who is not exempt, {rule}: the rule's name
+#: js/exempt.js:95
+#, php-format
+msgid ""
+"%n item was accepted only because you are exempt from the folder rule \"{rule}\"."
+msgid_plural ""
+"%n items were accepted only because you are exempt from the folder rule \"{rule}\"."
+msgstr[0] ""
+"%n elementas buvo priimtas tik todėl, kad jums taikoma išimtis iš aplanko taisyklės „{rule}“."
+msgstr[1] ""
+"%n elementai buvo priimti tik todėl, kad jums taikoma išimtis iš aplanko taisyklės „{rule}“."
+msgstr[2] ""
+"%n elementų buvo priimta tik todėl, kad jums taikoma išimtis iš aplanko taisyklės „{rule}“."
+msgstr[3] ""
+"%n elementai buvo priimti tik todėl, kad jums taikoma išimtis iš aplanko taisyklės „{rule}“."
+
+# DeepL
+#. after the path of a folder that another user keeps in their own files; {user} is that user's name
+#: js/admin.js:788
+msgid "(a file of {user})"
+msgstr "({user} failas)"
+
+# DeepL
+#: js/admin.js:785
+msgid "(a file)"
+msgstr "(failas)"
+
+# DeepL
+#. after the path of a folder that another user keeps in their own files; {user} is that user's name
+#: js/admin.js:788
+msgid "(a folder of {user})"
+msgstr "({user} aplankas)"
+
+# DeepL
+#. after the name of a deleted folder; {user} is the user in whose trash it is
+#: js/admin.js:791
+msgid "(in the trash of {user})"
+msgstr "({user} šiukšliadėžėje)"
+
+# DeepL
+#. in the list of a rule's folders, for an item that was deleted for good
+#: js/admin.js:803
+msgid "(no longer exists)"
+msgstr "(jo nebėra)"
+
+# DeepL
+#: js/admin.js:1669
+msgid "(no user)"
+msgstr "(nėra vartotojo)"
+
+# DeepL
+#. after a folder that another Nextcloud server shares: the rule sees only what is written to it through this server, and judges uploads by their names, not their content
+#: js/admin.js:794
+msgid ""
+"(shared from another server: the rule judges only what is written through this server, uploads by name only)"
+msgstr ""
+"(bendrinama iš kito serverio: taisyklė vertina tik tai, kas įrašoma per šį serverį, įkeltus failus vertina tik pagal pavadinimus)"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:42
+msgid "7-zip archive"
+msgstr "7-zip archyvas"
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:150
+msgid "A Content-Length header is required."
+msgstr "Reikalinga antraštė Content-Length."
+
+# DeepL
+#: lib/Controller/AdminController.php:226
+msgid "A change of a rule must give all of its settings."
+msgstr "Keičiant taisyklę, reikia nurodyti visus jos nustatymus."
+
+# DeepL
+#. a line that opens a command for the server's command line that sets an age limit the list does not offer; "different": another value of the same limit, not one more limit
+#: js/admin.js:1354
+msgid "A different age limit, set on the server's command line"
+msgstr ""
+"Kitas galiojimo laiko apribojimas, nustatomas serverio komandinėje eilutėje"
+
+# DeepL
+#: js/admin.js:797
+msgid "A file shared from another server"
+msgstr "Iš kito serverio bendrinamas failas"
+
+# DeepL
+#: js/admin.js:800
+msgid "A file that you cannot open in your Files"
+msgstr "Failas, kurio negalite atidaryti savo „Failuose“"
+
+# DeepL
+#: templates/admin.php:43
+msgid ""
+"A file whose content the check cannot decide on (damaged, cut short, or laid out unusually) is let through and reported, unless the rule is set to refuse such files."
+msgstr ""
+"Failas, kurio turinio patikrinimas negali įvertinti (sugadintas, sutrumpintas arba neįprastai išdėstytas), yra praleidžiamas ir apie jį pranešama, nebent taisyklė būtų nustatyta atmesti tokius failus."
+
+# DeepL
+#. the title of the dialog that chooses a folder for the rule; {name} is the rule's name
+#: js/admin.js:833
+msgid "A folder for the rule \"{name}\""
+msgstr "Aplankas taisyklei „{name}“"
+
+# DeepL
+#: templates/admin.php:44
+msgid ""
+"A folder mounted inside a tagged folder, such as external storage or a share received there, does not follow the rule of the folder around it. It needs the tag itself."
+msgstr ""
+"Aplankas, prijungtas prie žymėto aplanko, pvz., išorinės saugyklos ar ten gauto bendrinimo, nesilaiko aplanko, kuriame jis yra, taisyklių. Jam reikalinga pati žyma."
+
+# DeepL
+#: js/admin.js:797
+msgid "A folder shared from another server"
+msgstr "Iš kito serverio bendrinamas aplankas"
+
+# DeepL
+#: js/admin.js:800
+msgid "A folder that you cannot open in your Files"
+msgstr "Aplankas, kurio negalite atidaryti savo „Failuose“"
+
+# DeepL
+#: js/admin.js:35
+msgid ""
+"A name kept for small helper files, on a file too large for a helper file"
+msgstr ""
+"Pavadinimas, naudojamas nedideliems pagalbiniams failams, kai failas yra per didelis, kad būtų laikomas pagalbiniu failu"
+
+# DeepL
+#: lib/Controller/AdminController.php:755
+#, php-format
+msgid "A rule can exempt at most %s accounts."
+msgstr "Taisyklė gali taikyti išimtį ne daugiau kaip %s paskyroms."
+
+# DeepL
+#: lib/Controller/AdminController.php:357
+msgid "A rule can only be put on a folder."
+msgstr "Taisyklę galima priskirti tik aplankui."
+
+# DeepL
+#: templates/admin.php:20
+msgid ""
+"A rule decides which file types a folder accepts: only the types it lists, or anything but them. It checks the content of a file, not only its name, so a program renamed to \".pdf\" is caught. A rule either refuses such files and reports them, or only reports them."
+msgstr ""
+"Taisyklė nustato, kokių tipų failus aplankas priima: tik tuos, kurie nurodyti sąraše, arba visus kitus, išskyrus juos. Ji tikrina failo turinį, o ne tik jo pavadinimą, todėl programa, pervadinta į „.pdf“, bus aptikta. Taisyklė tokius failus arba atmeta ir apie juos praneša, arba tik apie juos praneša."
+
+# DeepL
+#: lib/Controller/AdminController.php:631
+msgid "A rule either allows or bans the types it lists."
+msgstr "Taisyklė leidžia arba draudžia joje išvardytus tipus."
+
+# DeepL
+#: lib/Controller/AdminController.php:634
+msgid "A rule either refuses and reports, or only reports."
+msgstr "Taisyklė gali atmesti ir pranešti arba tik pranešti."
+
+# DeepL
+#: lib/Controller/AdminController.php:628
+msgid "A rule needs a name of at most 200 characters."
+msgstr "Taisyklės pavadinimas turi būti ne ilgesnis kaip 200 simbolių."
+
+# DeepL
+#: lib/Controller/AdminController.php:678
+msgid ""
+"A rule needs a restricted tag: visible to users, assignable by administrators only."
+msgstr ""
+"Taisyklė turi turėti riboto naudojimo žymę: matoma vartotojams, priskirti gali tik administratoriai."
+
+# DeepL
+#: lib/Controller/AdminController.php:654
+msgid "A rule needs at least one file type or extension."
+msgstr ""
+"Taisyklėje turi būti nurodytas bent vienas failo tipas arba plėtinys."
+
+# DeepL
+#: templates/admin.php:23
+msgid ""
+"A rule reaches a folder through a tag that only administrators can assign. Add a folder to a rule in the list below, or give the folder the rule's tag in Files. The rule covers the folder and everything below it, also what other users write through a share of it."
+msgstr ""
+"Taisyklė taikoma aplanke per žymę, kurią gali priskirti tik administratoriai. Pridėkite aplanką prie taisyklės žemiau esančiame sąraše arba priskirkite aplankui taisyklės žymę skyriuje „Failai“. Taisyklė taikoma aplankei ir viskam, kas yra joje, taip pat tam, ką kiti vartotojai įrašo per jo bendrinimą."
+
+# DeepL
+#: templates/admin.php:33
+msgid ""
+"A tag whose name contains a comma cannot be given this way. A tag given on the command line can take up to a minute to have an effect."
+msgstr ""
+"Žymės, kurios pavadinime yra kablelis, negalima nurodyti šiuo būdu. Žymės, nurodytos komandų eilutėje, gali pradėti veikti tik po maždaug vienos minutės."
+
+# DeepL
+#: js/admin.js:293
+msgid "Accepts anything but: {types}"
+msgstr "Priima viską, išskyrus: {types}"
+
+# DeepL
+#: js/admin.js:293
+msgid "Accepts only: {types}"
+msgstr "Priimami tik: {types}"
+
+# DeepL
+#: js/admin.js:774
+msgid "Actions"
+msgstr "Veiksmai"
+
+# DeepL
+#. a button that opens a dialog to choose one of the user's folders for the rule
+#: js/admin.js:738
+msgid "Add a folder…"
+msgstr "Pridėti aplanką…"
+
+# DeepL
+#. the label of a list in the section of reports: reports older than the chosen number of days are deleted automatically, once a day
+#: js/admin.js:1344
+msgid "Age limit for automatic deletion"
+msgstr "Automatinio ištrynimo senumo riba"
+
+# DeepL
+#. the first choice of the list that chooses whose reports are shown: the reports of every rule
+#. a line of the question before reports are deleted: they are of every rule
+#: js/admin.js:1201 js/admin.js:1258
+msgid "All rules"
+msgstr "Visos taisyklės"
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:144
+msgid "An If-Match header with the file's ETag is required."
+msgstr "Reikalinga If-Match antraštė su failo ETag."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:291
+#, php-format
+msgid "An old range ends after the end of the file, whose size is %s."
+msgstr "Senasis diapazonas baigiasi po failo pabaigos, kurio dydis yra %s."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:225
+msgid "Another Compose of this file is running."
+msgstr "Šiuo metu vyksta kitas šio failo Compose procesas."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:217
+msgid "Another Compose of yours is running. Try again when it has finished."
+msgstr ""
+"Jūsų dar viena Compose funkcija šiuo metu veikia. Bandykite dar kartą, kai ji baigs veikti."
+
+# DeepL
+#: lib/Controller/HashController.php:102
+msgid ""
+"Another Range hash request of yours is running. Try again when it has finished."
+msgstr ""
+"Šiuo metu vykdomas kitas jūsų Range hash užklausimas. Bandykite dar kartą, kai jis bus baigtas."
+
+# DeepL
+#: lib/Controller/AdminController.php:191
+msgid "Another rule already uses this tag."
+msgstr "Kita taisyklė jau naudoja šią žymę."
+
+# DeepL
+#. an error when a folder rule is created; its tag in Files is named after the rule
+#: lib/Controller/AdminController.php:692
+msgid "Another tag already has this name: choose another name for the rule."
+msgstr ""
+"Kitos žymės jau turi šį pavadinimą: pasirinkite kitą taisyklės pavadinimą."
+
+# DeepL
+#. a group of file types: compressed archives such as ZIP, RAR and 7z (not "files")
+#: lib/Filter/KindLabels.php:73
+msgid "Archives"
+msgstr "Archyvai"
+
+# Nextcloud core
+#: js/admin.js:1106
+msgid "Cancel"
+msgstr "Atsisakyti"
+
+# DeepL
+#. asked before the age limit for automatic deletion of reports is changed so that kept reports are older than it; lines with the new limit and their number follow
+#: js/admin.js:1494
+msgid "Change the limit? The daily job will delete the older reports."
+msgstr "Pakeisti ribą? Kasdieninė užduotis ištrins senesnes ataskaitas."
+
+# DeepL
+#. the label of a checkbox: an option that is on when ticked; not a command
+#: js/admin.js:1088
+msgid "Check the content of files of the ticked types, not only their names"
+msgstr ""
+"Patikrinkite pažymėtų tipų failų turinį, o ne tik jų pavadinimus"
+
+# DeepL
+#. the label of a check box that chooses every report shown on this page of the list
+#: js/admin.js:1626
+msgid "Choose all reports on this page"
+msgstr "Pasirinkti visas ataskaitas šiame puslapyje"
+
+# DeepL
+#. how many reports are chosen in the list, for deletion
+#: js/admin.js:1301
+msgid "Chosen: {count}"
+msgstr "Pasirinkta: {count}"
+
+# DeepL (the name: CircleTech and the translated description)
+#. App Store: name
+#: lib/Notification/Notifier.php:34 lib/Settings/Section.php:30 templates/admin.php:12 appinfo/info.xml
+msgid "CircleTech File Utils"
+msgstr "CircleTech – failų tvarkymo įrankiai"
+
+# Nextcloud core
+#: js/admin.js:1580
+msgid "Clipboard not available, please copy manually"
+msgstr "Iškarpinės funkcija negalima, prašom kopijuoti rankiniu būdu"
+
+# DeepL
+#: js/admin.js:164 js/admin.js:900
+msgid "Close"
+msgstr "Uždaryti"
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:191
+msgid "Compose does not work in an end-to-end encrypted folder."
+msgstr "Compose neveikia aplanke su „end-to-end“ šifravimu."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:186
+msgid "Compose does not work with server-side encryption."
+msgstr "Compose neveikia su šifravimu serverio pusėje."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:183
+msgid "Compose needs file locking, which is off on this server."
+msgstr ""
+"Compose reikalauja failų užrakinimo, kuris šiame serveryje yra išjungtas."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:200
+msgid "Compose needs the right to create and delete files in the folder."
+msgstr "Compose reikia teisės kurti ir trinti failus aplanke."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:164
+msgid "Compose needs the right to read and to change the file."
+msgstr "Compose reikia teisės skaityti ir keisti failą."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:133 lib/Compose/ComposePlugin.php:138
+msgid "Compose works on files only."
+msgstr "Compose veikia tik su failais."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:176
+msgid "Compose works on local storage only."
+msgstr "Compose veikia tik vietinėje saugykloje."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:179
+msgid ""
+"Compose writes a temporary file beside the file, which this server is set not to do."
+msgstr ""
+"Compose šalia failo sukuria laikinąjį failą, o šis serveris yra nustatytas to nedaryti."
+
+# DeepL
+#. the label of a switch that turns a feature of the app on; before the colon, the feature's name
+#: js/admin.js:28
+msgid ""
+"Compose: a new version of a file from parts of the current one and a few uploaded bytes"
+msgstr ""
+"Compose: nauja failo versija, sudaryta iš dabartinio failo dalių ir kelių įkeltų baitų"
+
+# DeepL
+#: lib/Filter/KindLabels.php:68
+msgid "Containers"
+msgstr "Konteineriai"
+
+# DeepL
+#: js/admin.js:708
+msgid ""
+"Content checked; a file the check cannot decide on is let through and reported."
+msgstr ""
+"Turinys patikrintas; failas, dėl kurio patikrinimas negali priimti sprendimo, yra praleidžiamas ir apie jį pranešama."
+
+# DeepL
+#: js/admin.js:707
+msgid "Content checked; a file the check cannot decide on is refused."
+msgstr ""
+"Turinys patikrintas; failas, dėl kurio patikrinimas negali priimti sprendimo, yra atmestas."
+
+# DeepL
+#. told to screen readers once a command was copied to the clipboard
+#: js/admin.js:1585
+msgid "Copied"
+msgstr "Nukopijuota"
+
+# Nextcloud core
+#. the tooltip and the name of a button that copies a command to the clipboard
+#: js/admin.js:1563
+msgid "Copy"
+msgstr "Kopijuoti"
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:231
+msgid "Could not buffer the request body."
+msgstr "Nepavyko įrašyti užklausos turinio į buferį."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:316
+msgid "Could not create the temporary file."
+msgstr "Nepavyko sukurti laikinojo failo."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:304
+msgid "Could not open the file."
+msgstr "Nepavyko atidaryti failo."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:355
+msgid "Could not replace the file with the new version."
+msgstr "Nepavyko pakeisti failo nauja versija."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:326
+msgid "Could not write the new file."
+msgstr "Nepavyko įrašyti naujo failo."
+
+# DeepL
+#. a label in a rule's details, before when the rule was created
+#: js/admin.js:724
+msgid "Created"
+msgstr "Sukurta"
+
+# DeepL
+#. column heading of the table of folder rules: the administrator who created the rule
+#. a label in a rule's details, before the administrator who created the rule
+#: js/admin.js:365 js/admin.js:726
+msgid "Created by"
+msgstr "Sukūrė"
+
+# DeepL
+#: lib/Filter/KindLabels.php:20
+msgid "CryptoCult container"
+msgstr "CryptoCult konteineris"
+
+# DeepL
+#. the last choice of the age-limit list when the limit stored on the server is not valid (set on the command line, and not a whole number of days from 0 to 36500); no report is deleted by age then
+#: js/admin.js:1413
+msgid "Custom: invalid value"
+msgstr "Pasirinktinis: neteisinga reikšmė"
+
+# DeepL
+#. the last choice of the age-limit list: a limit set on the server's command line that the list does not offer; {limit} is a number of days, as "45 days"
+#: js/admin.js:1416
+msgid "Custom: {limit}"
+msgstr "Pasirinktinis: {limit}"
+
+# DeepL
+#. a button that deletes the whole rule
+#: js/admin.js:752
+msgid "Delete"
+msgstr "Ištrinti"
+
+# DeepL
+#. a button that deletes every report the list's filter (rule, date) matches, on every page
+#: js/admin.js:1366
+msgid "Delete all matching reports"
+msgstr "Ištrinti visas atitinkančias ataskaitas"
+
+# DeepL
+#. asked before every report the list's filter matches is deleted; lines with their number, the rule and the date follow
+#: js/admin.js:1831
+msgid "Delete all reports that match?"
+msgstr "Ištrinti visas ataskaitas, kurios atitinka filtrą?"
+
+# DeepL
+#. asked before every report of every rule is deleted, with no date; lines with their number and "All rules" follow
+#: js/admin.js:1829
+msgid "Delete all reports?"
+msgstr "Ištrinti visus pranešimus?"
+
+# DeepL
+#. a button that deletes the reports chosen in the list
+#: js/admin.js:1686
+msgid "Delete the chosen reports"
+msgstr "Ištrinti pasirinktas ataskaitas"
+
+# DeepL
+#. asked before the reports chosen in the list are deleted; a line with their number follows
+#: js/admin.js:1776
+msgid "Delete the chosen reports?"
+msgstr "Ar norite ištrinti pasirinktas ataskaitas?"
+
+# DeepL
+#: js/admin.js:947
+msgid "Delete the rule \"{name}\"?"
+msgstr "Ištrinti taisyklę „{name}“?"
+
+# DeepL
+#: js/admin.js:948
+msgid ""
+"Delete the rule \"{name}\"? Its tag stays on the folders, without effect, until you remove it in Files."
+msgstr ""
+"Ištrinti taisyklę „{name}“? Jos žymė lieka aplankuose, bet neturi jokio poveikio, kol jos nepašalinate skyriuje „Failai“."
+
+# DeepL
+#. a group in the list that chooses whose reports are shown: rules that were deleted but still have reports
+#: js/admin.js:1211
+msgid "Deleted rules"
+msgstr "Ištrintos taisyklės"
+
+# DeepL
+#. shown while reports are being deleted, which can take a while for many
+#: js/admin.js:1740
+msgid "Deleting reports…"
+msgstr "Ataskaitų trynimas…"
+
+# DeepL
+#. asked before the editor of a new rule closes with what was typed in it
+#: js/admin.js:524
+msgid "Discard the new rule?"
+msgstr "Atmesti naują taisyklę?"
+
+# DeepL
+#. asked before a rule's editor closes with changes that were not saved
+#: js/admin.js:526
+msgid "Discard what you changed in the rule \"{name}\"?"
+msgstr ""
+"Ar norite atmesti pakeitimus, kuriuos atlikote taisyklėje „{name}“?"
+
+# Nextcloud files
+#: lib/Filter/KindLabels.php:69
+msgid "Documents"
+msgstr "Dokumentai"
+
+# Nextcloud settings
+#: js/admin.js:749
+msgid "Edit"
+msgstr "Redaguoti"
+
+# DeepL
+#. the heading of the form that changes a rule; not a command
+#: js/admin.js:1081
+msgid "Edit the rule \"{name}\""
+msgstr "Redaguoti taisyklę „{name}“"
+
+# DeepL
+#. an error: the date field holds a date that is not complete, or one before 1970; {field} is the field's label, "Made before"
+#: js/admin.js:1802
+msgid "Enter a whole date from 1970 on in \"{field}\", or empty the field."
+msgstr ""
+"Į laukelį „{field}“ įveskite pilną datą nuo 1970 m. arba palikite laukelį tuščią."
+
+# DeepL
+#: lib/Filter/KindLabels.php:59
+msgid "Excel 2003 XML spreadsheet"
+msgstr "„Excel 2003“ XML skaičiuoklė"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:22
+msgid "Excel 2007 spreadsheet"
+msgstr "„Excel 2007“ skaičiuoklė"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:25
+msgid "Excel spreadsheet"
+msgstr "„Excel“ skaičiuoklė"
+
+# DeepL
+#: lib/Controller/AdminController.php:744 lib/Controller/AdminController.php:749
+msgid "Exempt accounts are given as a list of user ids."
+msgstr "Išimtis taikomos paskyros pateikiamos kaip vartotojų ID sąrašas."
+
+# DeepL
+#. column heading of the table of folder rules: how many administrators the rule does not judge
+#. a heading: administrators whose writes the rule does not judge
+#: js/admin.js:361 js/admin.js:740 js/admin.js:1006
+msgid "Exempt administrators"
+msgstr "Išimtis taikoma šiems administratoriams"
+
+# DeepL
+#. column heading: the path of the file
+#: js/admin.js:1649
+msgid "File"
+msgstr "Failas"
+
+# DeepL
+#. column heading: the file type that the file's content has
+#: js/admin.js:1655
+msgid "File type by content"
+msgstr "Failo tipas pagal turinį"
+
+# DeepL
+#. column heading: the file type that the file's name (its extension) gives
+#: js/admin.js:1653
+msgid "File type by name"
+msgstr "Failo tipas pagal pavadinimą"
+
+# DeepL
+#. the hint under the heading of the list of files that broke a rule; "loglevel" is the name of a setting, not translated
+#: templates/admin.php:55
+msgid ""
+"Files that broke a rule, newest first. Each report is also written to the Nextcloud log, unless its \"loglevel\" is set above warnings."
+msgstr ""
+"Failai, pažeidę taisyklę, išdėstyti pagal naujumo tvarką. Kiekviena ataskaita taip pat įrašoma į Nextcloud žurnalą, nebent jos „loglevel“ yra nustatytas aukščiau nei įspėjimai."
+
+# DeepL
+#: js/admin.js:884
+msgid ""
+"Files whose names break this rule are marked. Files that are already here stay as they are."
+msgstr ""
+"Failai, kurių pavadinimai pažeidžia šią taisyklę, yra pažymėti. Failai, kurie jau yra čia, lieka tokie, kokie yra."
+
+# DeepL
+#: js/admin.js:883
+msgid ""
+"Files whose names break this rule are marked. The preview judges names only; an upload is checked by its content too. Files that are already here stay as they are."
+msgstr ""
+"Failai, kurių pavadinimai pažeidžia šią taisyklę, yra pažymėti. Peržiūroje vertinami tik pavadinimai; įkeliant failą tikrinamas ir jo turinys. Čia jau esantys failai lieka tokie, kokie yra."
+
+# DeepL
+#. column heading: a folder that the rule covers, and where it is
+#: js/admin.js:773
+msgid "Folder"
+msgstr "Aplankas"
+
+# DeepL
+#. the label of a switch that turns a feature of the app on; the feature's name
+#: js/admin.js:22
+msgid "Folder file-type rules"
+msgstr "Aplankų failų tipų taisyklės"
+
+# Edited by hand, after DeepL
+#. App Store: summary
+#: appinfo/info.xml
+msgid ""
+"Folder file-type rules checked by content, and server-side helpers for large files"
+msgstr ""
+"Aplanko failų tipų taisyklės, tikrinamos pagal turinį, ir serverio pusės pagalbinės funkcijos dideliems failams"
+
+# DeepL
+#: lib/Notification/Notifier.php:49
+#, php-format
+msgid "Folder rule \"%1$s\": files that break it were written to %2$s"
+msgstr ""
+"Aplanko taisyklė „%1$s“: taisyklę pažeidžiantys failai buvo įrašyti į %2$s"
+
+# DeepL
+#: lib/Notification/Notifier.php:50
+#, php-format
+msgid "Folder rule \"%1$s\": files that break it were written to %n folder"
+msgid_plural "Folder rule \"%1$s\": files that break it were written to %n folders"
+msgstr[0] ""
+"Aplanko taisyklė „%1$s“: taisyklę pažeidžiantys failai buvo įrašyti į %n aplanką"
+msgstr[1] ""
+"Aplanko taisyklė „%1$s“: taisyklę pažeidžiantys failai buvo įrašyti į %n aplankus"
+msgstr[2] ""
+"Aplanko taisyklė „%1$s“: taisyklę pažeidžiantys failai buvo įrašyti į %n aplankų"
+msgstr[3] ""
+"Aplanko taisyklė „%1$s“: taisyklę pažeidžiantys failai buvo įrašyti į %n aplankus"
+
+# DeepL
+#: templates/admin.php:18
+msgid "Folder rules"
+msgstr "Aplanko taisyklės"
+
+# DeepL
+#. the label of a switch that turns a feature of the app on; before the colon, the feature's name
+#: js/admin.js:24
+msgid "Folder tails: the last bytes of many files of a folder in one request"
+msgstr ""
+"Folder tails: daugelio aplankų failų paskutiniai baitai viename užklausime"
+
+# DeepL
+#. column heading of the table of folder rules: how many folders the rule covers
+#. a heading: the folders that the rule covers
+#: js/admin.js:359 js/admin.js:732
+msgid "Folders"
+msgstr "Aplankai"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:35
+msgid "GIF image"
+msgstr "GIF paveikslėlis"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:51
+msgid "GPX geographic data"
+msgstr "GPX geografiniai duomenys"
+
+# DeepL
+#: lib/Controller/AdminController.php:271 lib/Controller/AdminController.php:812
+msgid "Give \"enabled\" as true or false."
+msgstr "Nurodykite „enabled“ kaip „true“ arba „false“."
+
+# DeepL
+#. an error of the settings API; "ids", "maxId", "count", "ruleId" and "before" are names in the request, not translated
+#: lib/Controller/AdminController.php:513
+msgid "Give either \"ids\" or all of \"maxId\", \"count\", \"ruleId\" and \"before\"."
+msgstr ""
+"Nurodykite arba „ids“, arba visus šiuos parametrus: „maxId“, „count“, „ruleId“ ir „before“."
+
+# DeepL
+#: lib/Controller/AdminController.php:337
+msgid "Give the folder either by its path or by its file id."
+msgstr "Aplanką nurodykite pagal jo kelią arba failo identifikatorių."
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:44
+msgid "Gzip archive"
+msgstr "Gzip archyvas"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:38
+msgid "HEIC image"
+msgstr "HEIC paveikslėlis"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:54
+msgid "HTML document"
+msgstr "HTML dokumentas"
+
+# DeepL
+#. a small heading above the steps that give a folder this rule's tag in the Files app
+#: js/admin.js:814
+msgid "How to use this rule"
+msgstr "Kaip naudoti šią taisyklę"
+
+# Nextcloud lib
+#: lib/Filter/KindLabels.php:70
+msgid "Images"
+msgstr "Paveikslai"
+
+# DeepL
+#. a hint under a list of administrators whose files the folder rule does not refuse; "Files" is the Nextcloud app
+#: js/admin.js:1009
+msgid ""
+"In Files in the browser, a message tells such an administrator when the rule would have refused a file."
+msgstr ""
+"Naršyklės skyriuje „Failai“ tokiam administratoriui rodomas pranešimas, kai taisyklė būtų atmetusi failą."
+
+# DeepL
+#. {manage}, {apply} and {filter} are the names of a menu item, a button and a filter on the Files page, {tag} is the rule's tag as the Files page shows it; ⋯ is the menu button of the folder's row
+#: js/admin.js:817
+msgid ""
+"In Files: open the folder's menu (⋯), choose \"{manage}\", tick \"{tag}\" and choose \"{apply}\". This needs the right to change the folder. The \"{filter}\" filter above the list of files only shows tagged files; it does not tag them."
+msgstr ""
+"Skyriuje „Failai“: atidarykite aplanko meniu (⋯), pasirinkite „{manage}“, pažymėkite „{tag}“ ir pasirinkite „{apply}“. Tam reikalinga teisė keisti aplanką. Filtras „{filter}“, esantis virš failų sąrašo, rodo tik pažymėtus failus; jis jų nepažymi."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:500
+msgid "In X-CFU-Compose, a range ends before it starts."
+msgstr "X-CFU-Compose lauke diapazonas baigiasi dar prieš prasidedant."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:499
+#, php-format
+msgid "In X-CFU-Compose, each range must read %1$s or %2$s."
+msgstr "X-CFU-Compose kiekvienas diapazonas turi būti %1$s arba %2$s."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:503
+msgid "In X-CFU-Compose, the new ranges must cover the body exactly."
+msgstr "X-CFU-Compose nauji intervalai turi tiksliai apimti turinį."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:502
+msgid ""
+"In X-CFU-Compose, the new ranges must take the body in order, without gaps."
+msgstr ""
+"X-CFU-Compose nauji intervalai turi apimti visą turinį eilės tvarka, be tarpų."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:501
+msgid ""
+"In X-CFU-Compose, the old ranges must be ascending and must not overlap."
+msgstr ""
+"X-CFU-Compose senieji intervalai turi būti didėjančios tvarkos ir neturi sutapti."
+
+# DeepL
+#: templates/admin.php:42
+msgid ""
+"It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only."
+msgstr ""
+"Ji aptinka klaidingai pažymėtus failus, o ne tyčią: vartotojas, kuris tyčia užmaskuoja failą, pavyzdžiui, į archyvą įtraukdamas kito formato dalis, gali apeiti draudimą. Failų tipai, kurių programa nepažįsta, vertinami tik pagal jų pavadinimus."
+
+# DeepL
+#: templates/admin.php:40
+msgid ""
+"It does not check files that are already in the folder when the rule is made or the folder is tagged."
+msgstr ""
+"Ji netikrina failų, kurie jau yra aplanke, kai nustatoma taisyklė arba žymimas aplankas."
+
+# DeepL
+#: templates/admin.php:41
+msgid ""
+"It does not look inside archives: a ZIP file is judged as a ZIP file, whatever it holds."
+msgstr ""
+"Ji neperžiūri archyvų turinio: ZIP failas vertinamas kaip ZIP failas, nesvarbu, kas jame yra."
+
+# DeepL
+#: js/admin.js:34
+msgid "Its content could not be checked"
+msgstr "Jo turinio patikrinti nepavyko"
+
+# DeepL
+#: js/admin.js:33
+msgid "Its content does not fit the rule"
+msgstr "Jo turinys neatitinka taisyklės"
+
+# DeepL
+#. beside a file in the preview of a folder: the file's name breaks the rule, and the rule only reports such files
+#: js/admin.js:879
+msgid ""
+"Its name breaks the rule: the rule would let an upload of it through and report it"
+msgstr ""
+"Jo pavadinimas pažeidžia taisyklę: taisyklė leistų jį įkelti ir apie tai praneštų"
+
+# DeepL
+#. beside a file in the preview of a folder: the file's name breaks the rule, and the rule refuses such files
+#: js/admin.js:877
+msgid "Its name breaks the rule: the rule would refuse an upload of it"
+msgstr "Jo pavadinimas pažeidžia taisyklę: taisyklė neleistų jo įkelti"
+
+# DeepL
+#: js/admin.js:32
+msgid "Its type is not accepted here (judged by its name)"
+msgstr "Šio tipo failai čia nepriimami (sprendžiant iš pavadinimo)"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:33
+msgid "JPEG image"
+msgstr "JPEG paveikslėlis"
+
+# DeepL
+#: js/admin.js:705
+msgid "Judged by names only."
+msgstr "Vertinama tik pagal pavadinimus."
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:50
+msgid "KML geographic data"
+msgstr "KML geografiniai duomenys"
+
+# DeepL
+#. the label of a switch: an option that is on when switched on; not a command
+#: js/admin.js:186
+msgid ""
+"Keep the previous content of a file as a version when Compose replaces it, as an upload does"
+msgstr ""
+"Išsaugokite ankstesnį failo turinį kaip versiją, kai Compose jį pakeičia, kaip tai daroma įkeliant failą"
+
+# DeepL
+#. column heading of the table of folder rules: when the rule was last changed, and by whom
+#: js/admin.js:367 js/admin.js:730
+msgid "Last changed"
+msgstr "Paskutinis pakeitimas"
+
+# DeepL
+#. the label of a text field with one file name pattern per line, such as "~$*" for Office's lock files
+#: js/admin.js:1092
+msgid ""
+"Lock and temporary files that the folder takes even when it accepts only some types: one name pattern per line, where * stands for any text. A pattern ending in * still needs an extension the rule accepts. Such a file passes when its content is of an accepted type, or of no type the app knows and at most 1 MB."
+msgstr ""
+"Užrakinti ir laikini failai, kuriuos aplankas priima net ir tada, kai priima tik tam tikrus tipus: po vieną pavadinimo šabloną kiekvienoje eilutėje, kur * reiškia bet kokį tekstą. Šablonui, baigiančiam simboliu *, vis tiek reikia plėtinio, kurį taisyklė priima. Toks failas praeina, jei jo turinys yra priimtino tipo arba tokio tipo, kurio programa nepažįsta, ir ne didesnis kaip 1 MB."
+
+# DeepL
+#. the label of a date: only reports made before that day are shown (and deleted)
+#. an error: the date field holds a date that is not complete, or one before 1970; {field} is the field's label, "Made before"
+#: js/admin.js:1363 js/admin.js:1802
+msgid "Made before"
+msgstr "Sukurta iki"
+
+# DeepL
+#. a line of the question before reports are deleted: only those made before that day; the day's own reports stay
+#: js/admin.js:1837
+msgid "Made before: {date} (reports made that day stay)"
+msgstr ""
+"Pateiktos iki: {date} (tą pačią dieną pateiktos ataskaitos išlieka)"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:24
+msgid "Microsoft Word document"
+msgstr "„Microsoft Word“ dokumentas"
+
+# DeepL
+#: lib/Filter/KindLabels.php:60
+msgid "Microsoft compound file"
+msgstr "„Microsoft“ sudėtinis failas"
+
+# DeepL
+#. column heading of the table of folder rules: what the rule does with a file that breaks it (it refuses and reports it, or it only reports it)
+#: js/admin.js:357
+msgid "Mode"
+msgstr "Režimas"
+
+# DeepL
+#. column heading: when a file was last changed
+#: js/admin.js:892
+msgid "Modified"
+msgstr "Pakeista"
+
+# DeepL
+#. the label of a text field; extensions are file name extensions such as "pdf"
+#: js/admin.js:1086
+msgid "More file extensions, judged by the name only (separated by commas)"
+msgstr ""
+"Daugiau failų plėtinių, vertinamų tik pagal pavadinimą (atskirtos kableliais)"
+
+# DeepL
+#. an error after the question before reports are deleted: more reports matched by then than the question counted
+#: lib/Controller/AdminController.php:547
+msgid ""
+"More reports match now than when you were asked. Nothing was deleted; please try again."
+msgstr ""
+"Dabar atitinka daugiau pranešimų nei tuo metu, kai buvo užduotas klausimas. Nieko nebuvo ištrinta; prašome bandyti dar kartą."
+
+# Nextcloud files
+#. column heading: the name of a file or folder
+#: js/admin.js:888 js/admin.js:1082
+msgid "Name"
+msgstr "Pavadinimas"
+
+# DeepL
+#. a line of that question: the new age limit, as "7 days"
+#: js/admin.js:1496
+msgid "New limit: {limit}"
+msgstr "Nauja riba: {limit}"
+
+# DeepL
+#. the heading of the form that changes a rule; not a command
+#: js/admin.js:689 js/admin.js:1081
+msgid "New rule"
+msgstr "Nauja taisyklė"
+
+# Edited by hand, after DeepL
+#. a button that pages back to the newer reports in the list
+#: js/admin.js:1679
+msgid "Newer reports"
+msgstr "Naujesnės ataskaitos"
+
+# DeepL
+#: lib/Controller/HashController.php:155
+msgid "Nextcloud lists this file, but its storage does not have it."
+msgstr "Nextcloud rodo šį failą, tačiau jo saugykloje jo nėra."
+
+# DeepL
+#: js/admin.js:829
+msgid "Nextcloud's folder dialog is not available on this page."
+msgstr "Šiame puslapyje Nextcloud aplankų dialogo langas nėra prieinamas."
+
+# DeepL
+#: js/admin.js:735
+msgid "No folder has this rule yet."
+msgstr "Kol kas nė vienam aplankui ši taisyklė nėra pritaikyta."
+
+# DeepL
+#: js/admin.js:840
+msgid ""
+"No folder was chosen: open a folder in the dialog, then choose it. This page does not put a rule on the whole of your files."
+msgstr ""
+"Aplankas nebuvo pasirinktas: atidarykite aplanką dialogo lange, tada jį pasirinkite. Šis puslapis netaiko taisyklės visiems jūsų failams."
+
+# DeepL
+#. a choice of the age limit for automatic deletion of reports: reports stay until an administrator deletes them
+#: js/admin.js:1387
+msgid "No limit"
+msgstr "Nėra apribojimų"
+
+# DeepL
+#. there was nothing to delete: no report matches the list's filter
+#: js/admin.js:1821
+msgid "No report matches."
+msgstr "Nėra atitinkančių ataskaitų."
+
+# DeepL
+#. the list of reports is empty: no file broke a rule, or the reports were deleted, or none match the filter
+#: js/admin.js:1691
+msgid "No reports."
+msgstr "Nėra ataskaitų."
+
+# DeepL
+#: js/admin.js:329
+msgid "No rules yet."
+msgstr "Kol kas taisyklių nėra."
+
+# DeepL
+#: lib/Controller/AdminController.php:710
+msgid "No such rule."
+msgstr "Tokios taisyklės nėra."
+
+# DeepL
+#. an error of the API: no tag in Nextcloud has the id given
+#: lib/Controller/AdminController.php:675 lib/Controller/SandboxController.php:60
+msgid "No such tag."
+msgstr "Tokios žymės nėra."
+
+# DeepL
+#. under the heading "Exempt administrators": no administrator is exempt from this rule
+#: js/admin.js:743
+msgid "None"
+msgstr "Nėra"
+
+# DeepL
+#: lib/Controller/AdminController.php:649
+#, php-format
+msgid "Not a file extension: %s"
+msgstr "Tai nėra failo plėtinys: %s"
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:296
+msgid "Not enough free space for the new file."
+msgstr "Naujam failui trūksta laisvos vietos."
+
+# DeepL
+#. in the column "Created by", for a rule made before the app recorded who made it
+#. in a rule's details after "Created by", for a rule made before the app recorded who made it
+#: js/admin.js:450 js/admin.js:729
+msgid "Not recorded"
+msgstr "Neužregistruota"
+
+# DeepL
+#. the outcome of a file that broke a rule: refused, or not refused
+#: js/admin.js:1675
+msgid "Not refused"
+msgstr "Neatmestas"
+
+# DeepL
+#. the outcome of a file that broke a rule: it was not refused; after the colon, why
+#: js/admin.js:45
+msgid ""
+"Not refused: an existing file was overwritten in place, and removing the file would lose it"
+msgstr ""
+"Neatmestas: esamas failas buvo perrašytas toje pačioje vietoje, o pašalinus failą jis būtų prarastas"
+
+# DeepL
+#. the outcome of a file that broke a rule: it was not refused; after the colon, why
+#: js/admin.js:43
+msgid "Not refused: the rule lets such files through"
+msgstr "Neatmestas: taisyklė leidžia tokiems failams praeiti"
+
+# DeepL
+#. the outcome of a file that broke a rule: it was not refused; after the colon, why
+#: js/admin.js:41
+msgid "Not refused: the rule only reports"
+msgstr "Neatmestas: taisyklė tik praneša"
+
+# DeepL
+#. the outcome of a file that broke a rule: it was not refused; after the colon, why
+#: js/admin.js:47
+msgid ""
+"Not refused: the storage writes in place, and removing the file would lose it"
+msgstr ""
+"Neatmestas: saugykla rašo į tą pačią vietą, o pašalinus failą jis būtų prarastas"
+
+# DeepL
+#. the outcome of a file that broke a rule: it was not refused; after the colon, why
+#: js/admin.js:49
+msgid "Not refused: too many files were moved in at once to check them all"
+msgstr ""
+"Neatmestas: vienu metu buvo perkelta per daug failų, kad būtų galima juos visus patikrinti"
+
+# DeepL
+#. below a list: how many more items there are that the list does not show
+#: js/admin.js:768
+msgid "Not shown: more than {count}"
+msgstr "Nerodoma: daugiau nei {count}"
+
+# DeepL
+#. below a list: how many more items there are that the list does not show
+#: js/admin.js:768 js/admin.js:907
+msgid "Not shown: {count}"
+msgstr "Nerodoma: {count}"
+
+# DeepL
+#: lib/Controller/HashController.php:91 lib/Controller/TailsController.php:205
+msgid "Nothing at this path."
+msgstr "Šiame kelyje nieko nėra."
+
+# DeepL
+#. the label of a switch: an option that is on when switched on; not a command
+#: js/admin.js:189
+msgid ""
+"Notify administrators of files that break a rule (at most once an hour per rule)"
+msgstr ""
+"Pranešti administratoriams apie taisykles pažeidžiančius failus (ne daugiau kaip kartą per valandą pagal kiekvieną taisyklę)"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:30
+msgid "ODG drawing"
+msgstr "ODG grafikos dokumentas"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:29
+msgid "ODP presentation"
+msgstr "ODP pateiktis"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:28
+msgid "ODS spreadsheet"
+msgstr "ODS skaičiuoklė"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:27
+msgid "ODT document"
+msgstr "ODT dokumentas"
+
+# DeepL
+#. a button that pages on to the older reports in the list
+#: js/admin.js:1682
+msgid "Older reports"
+msgstr "Senesnės ataskaitos"
+
+# DeepL
+#. column heading of the table of folder rules: whether the rule is switched on; the column holds a switch per rule
+#: js/admin.js:369
+msgid "On"
+msgstr "Įjungta"
+
+# DeepL
+#: templates/admin.php:47
+msgid ""
+"On object storage, an existing file that is overwritten by an upload in pieces is judged by its name only: its new content is neither refused nor reported. Nextcloud takes large files in pieces this way when it has a distributed cache."
+msgstr ""
+"Objektų saugykloje esamas failas, kuris perrašomas dalimis įkeliant naują failą, vertinamas tik pagal jo pavadinimą: jo naujas turinys nei atmetamas, nei apie jį pranešama. Nextcloud tokiu būdu priima didelius failus dalimis, kai turi paskirstytąją talpyklą."
+
+# DeepL
+#: templates/admin.php:29
+msgid ""
+"On the server's command line, the rule's tag can be given to any folder, with the tag's name exactly as the rule shows it:"
+msgstr ""
+"Serverio komandų eilutėje bet kuriam aplankui galima priskirti taisyklės žymę, kurios pavadinimas turi būti lygiai toks, kaip nurodyta taisyklėje:"
+
+# DeepL
+#: lib/Controller/AdminController.php:763
+#, php-format
+msgid "Only an administrator can be exempt from a rule: %s"
+msgstr "Tik administratorius gali būti atleistas nuo taisyklės: %s"
+
+# DeepL
+#. what the rule does with a file that breaks it (it refuses and reports it, or it only reports it); not a command
+#: js/admin.js:374
+msgid "Only reports"
+msgstr "Tik praneša"
+
+# DeepL
+#: js/admin.js:1011
+msgid "Only the first {count} administrators are listed here."
+msgstr "Čia išvardyti tik pirmieji {count} administratoriai."
+
+# DeepL
+#. a link that opens the folder on Nextcloud's Files page
+#: js/admin.js:910
+msgid "Open in Files"
+msgstr "Atidaryti puslapyje „Failai“"
+
+# DeepL
+#: lib/Filter/KindLabels.php:56
+msgid "OpenDocument file"
+msgstr "„OpenDocument“ failas"
+
+# DeepL
+#: js/admin.js:1656
+msgid "Outcome"
+msgstr "Rezultatas"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:32
+msgid "PDF document"
+msgstr "PDF dokumentas"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:34
+msgid "PNG image"
+msgstr "PNG paveikslėlis"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:23
+msgid "PowerPoint 2007 presentation"
+msgstr "„PowerPoint 2007“ pateiktis"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:26
+msgid "PowerPoint presentation"
+msgstr "„PowerPoint“ pateiktis"
+
+# DeepL
+#. a button that shows the files of this folder and which of them break the rule
+#: js/admin.js:763
+msgid "Preview"
+msgstr "Peržiūra"
+
+# DeepL
+#. the heading of the preview; {folder} is the folder's path, {name} the rule's name
+#: js/admin.js:903
+msgid "Preview of \"{folder}\" under the rule \"{name}\""
+msgstr "„{folder}“ peržiūra pagal taisyklę „{name}“"
+
+# DeepL
+#. column heading: what was wrong with the file (a noun)
+#: js/admin.js:1651
+msgid "Problem"
+msgstr "Problema"
+
+# DeepL
+#: lib/Filter/KindLabels.php:71
+msgid "Programs"
+msgstr "Programos"
+
+# DeepL
+#: lib/Filter/KindLabels.php:43
+msgid "RAR archive"
+msgstr "RAR archyvas"
+
+# DeepL
+#. the label of a switch that turns a feature of the app on; before the colon, the feature's name
+#: js/admin.js:26
+msgid "Range hash: the server computes the hash of a byte range of a file"
+msgstr "Range hash: serveris apskaičiuoja failo baitų intervalo hashą"
+
+# DeepL
+#. a button beside the heading "Reports": reads the list of reports from the server again (a verb)
+#: js/admin.js:1372
+msgid "Refresh"
+msgstr "Atnaujinti"
+
+# DeepL
+#. shown after the button "Refresh" was used: when the list of reports was read from the server; {time} is a time of day
+#: js/admin.js:1721
+msgid "Refreshed at {time}."
+msgstr "Atnaujinta {time}."
+
+# DeepL
+#. the label of a checkbox: an option that is on when ticked; not a command
+#: js/admin.js:1090
+msgid ""
+"Refuse a file whose content the check cannot decide on (otherwise it is let through and reported)"
+msgstr ""
+"Atmesti failą, kurio turinio negalima įvertinti (kitu atveju jis praleidžiamas ir apie tai pranešama)"
+
+# DeepL
+#. the outcome of a file that broke a rule: refused, or not refused
+#: js/admin.js:1675
+msgid "Refused"
+msgstr "Atmesta"
+
+# DeepL
+#. what the rule does with a file that breaks it (it refuses and reports it, or it only reports it); not a command
+#: js/admin.js:374
+msgid "Refuses and reports"
+msgstr "Atmeta ir praneša"
+
+# DeepL
+#: js/admin.js:1001
+msgid "Remove from the list"
+msgstr "Pašalinti iš sąrašo"
+
+# DeepL
+#. a button that takes this folder out of the rule; the folder itself stays
+#: js/admin.js:765
+msgid "Remove from the rule"
+msgstr "Pašalinti iš taisyklės"
+
+# Edited by hand, after DeepL
+#. asked before a single file is taken out of a rule; {path} is the file, {rule} the rule's name
+#: js/admin.js:927
+msgid "Remove the file \"{path}\" from the rule \"{rule}\"?"
+msgstr "Pašalinti failą „{path}“ iš taisyklės „{rule}“?"
+
+# DeepL
+#. asked before a folder is taken out of a rule; {path} is the folder, {rule} the rule's name
+#: js/admin.js:925
+msgid "Remove the folder \"{path}\" from the rule \"{rule}\"?"
+msgstr "Pašalinti aplanką „{path}“ iš taisyklės „{rule}“?"
+
+# Edited by hand, after DeepL
+#. asked before a file whose path the page cannot show (shared from another server, or not in the administrator's files) is taken out of a rule
+#: js/admin.js:932
+msgid "Remove this file from the rule \"{rule}\"?"
+msgstr "Pašalinti šį failą iš taisyklės „{rule}“?"
+
+# Edited by hand, after DeepL
+#. asked before a folder whose path the page cannot show (shared from another server, or not in the administrator's files) is taken out of a rule
+#: js/admin.js:930
+msgid "Remove this folder from the rule \"{rule}\"?"
+msgstr "Pašalinti šį aplanką iš taisyklės „{rule}“?"
+
+# DeepL
+#. column heading of the table of folder rules: how many reports of files that broke the rule are kept (within the age limit; an administrator may have deleted some)
+#. a heading: the list of files that broke a rule
+#: js/admin.js:363 templates/admin.php:53
+msgid "Reports"
+msgstr "Ataskaitos"
+
+# DeepL
+#. what a deletion did: how many reports it deleted
+#: js/admin.js:1765
+msgid "Reports deleted: {count}."
+msgstr "Ištrinti pranešimai: {count}."
+
+# DeepL
+#. a line of the question before reports are deleted: how many
+#: js/admin.js:1497 js/admin.js:1778 js/admin.js:1832
+msgid "Reports: {count}"
+msgstr "Ataskaitų: {count}"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:31
+msgid "Rich Text document"
+msgstr "Raiškiojo teksto dokumentas"
+
+# DeepL
+#. column heading of the table of folder rules: the rule's name
+#. column heading: what the rule says of the file
+#. the label of a list to choose which folder rule's reports are shown
+#. column heading: the folder rule the file broke
+#: js/admin.js:355 js/admin.js:894 js/admin.js:1360 js/admin.js:1645
+msgid "Rule"
+msgstr "Taisyklė"
+
+# DeepL
+#. a line of the question before reports are deleted: they are of every rule
+#. a line of the question before reports are deleted: the rule whose reports they are
+#: js/admin.js:1258 js/admin.js:1263
+msgid "Rule: {rule}"
+msgstr "Taisyklė: {rule}"
+
+# DeepL
+#. a line of the question before reports are deleted: the rule whose reports they are, deleted since
+#: js/admin.js:1267
+msgid "Rule: {rule} (deleted)"
+msgstr "Taisyklė: {rule} (ištrinta)"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:47
+msgid "SVG image"
+msgstr "SVG paveikslėlis"
+
+# DeepL
+#. on the settings page; Kraken is an administration tool; "Files" is Nextcloud's Files app
+#: js/admin.js:219
+msgid ""
+"Sandbox tag (Kraken): \"{tag}\". In the Team folders that carry it, Files warns that everything can be deleted for good."
+msgstr ""
+"Sandbox žymė (Kraken): „{tag}“. Komandos aplankuose, kuriuose ji yra, „Files“ įspėja, kad viską galima ištrinti visam laikui."
+
+# Nextcloud settings
+#. a button that saves the age limit chosen in the list before it
+#: js/admin.js:1098 js/admin.js:1348
+msgid "Save"
+msgstr "Įrašyti"
+
+# Nextcloud settings
+#. shown beside the Save button once the age limit was saved
+#: js/admin.js:1441
+msgid "Saved"
+msgstr "Įrašyta"
+
+# DeepL
+#. the tooltip of a number of reports: a click shows them in the list of reports below
+#: js/admin.js:480
+msgid "Show the reports of this rule"
+msgstr "Rodyti šios taisyklės ataskaitas"
+
+# DeepL
+#. column heading: the size of a file
+#: js/admin.js:890
+msgid "Size"
+msgstr "Dydis"
+
+# DeepL
+#. asked before a rule is switched off; {name} is the rule's name
+#: js/admin.js:598 js/admin.js:1136
+msgid ""
+"Switch off the rule \"{name}\"? Files in its folders will be neither refused nor reported until it is switched on again."
+msgstr ""
+"Išjungti taisyklę „{name}“? Failai šiuose aplankuose nebus nei atmesti, nei pranešami, kol taisyklė vėl nebus įjungta."
+
+# DeepL
+#. under a rule's name in the table of folder rules: the rule is switched off
+#. the tooltip of a rule's switch: the rule is switched on, or it is switched off
+#: js/admin.js:464 js/admin.js:495
+msgid "Switched off"
+msgstr "Išjungta"
+
+# DeepL
+#. at the top of a switched-off rule's details and of its folder preview
+#: js/admin.js:699
+msgid ""
+"Switched off: this rule judges and reports nothing until it is switched on again."
+msgstr ""
+"Išjungta: ši taisyklė nieko nevertina ir nepraneša, kol vėl nebus įjungta."
+
+# DeepL
+#. the tooltip of a rule's switch: the rule is switched on, or it is switched off
+#: js/admin.js:495
+msgid "Switched on"
+msgstr "Įjungta"
+
+# DeepL
+#. the label of a checkbox: an option that is on when ticked; not a command
+#: js/admin.js:1095
+msgid "Switched on: the rule judges what is written into its folders"
+msgstr "Įjungta: taisyklė vertina, kas įrašoma į jos aplankus"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:37
+msgid "TIFF image"
+msgstr "TIFF paveikslėlis"
+
+# DeepL
+#. in the column "Folders": the rule's tag was deleted in Nextcloud, so the rule covers no folder
+#: js/admin.js:468
+msgid "Tag deleted"
+msgstr "Žymė ištrinta"
+
+# DeepL
+#. "Files" is the name of Nextcloud's Files app
+#: js/admin.js:721
+msgid "Tag in Files: {tag}"
+msgstr "Žymė programoje „Files“: {tag}"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:45
+msgid "Tar archive"
+msgstr "Tar archyvas"
+
+# DeepL
+#: js/admin.js:227
+msgid "The Sandbox tag \"{tag}\" has no effect while groups may assign it."
+msgstr ""
+"Sandbox žymė „{tag}“ neturi jokio poveikio, nors grupės gali ją priskirti."
+
+# DeepL
+#: js/admin.js:230
+msgid ""
+"The Sandbox tag \"{tag}\" has no effect while users may assign it or cannot see it."
+msgstr ""
+"Sandbox žymė „{tag}“ neturi jokio poveikio, nors vartotojai gali ją priskirti arba jos nemato."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:497
+msgid "The X-CFU-Compose header is empty or too long."
+msgstr "X-CFU-Compose antraštė yra tuščia arba per ilga."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:498
+#, php-format
+msgid "The X-CFU-Compose header may list at most %n range."
+msgid_plural "The X-CFU-Compose header may list at most %n ranges."
+msgstr[0] ""
+"X-CFU-Compose antraštėje gali būti nurodytas ne daugiau kaip %n intervalas."
+msgstr[1] ""
+"Antraštėje X-CFU-Compose gali būti nurodyti ne daugiau kaip %n intervalai."
+msgstr[2] ""
+"X-CFU-Compose antraštėje gali būti nurodyta ne daugiau kaip %n intervalų."
+msgstr[3] ""
+"Antraštėje X-CFU-Compose gali būti nurodyti ne daugiau kaip %n intervalai."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:128
+msgid "The administrator has switched Compose off."
+msgstr "Administratorius išjungė Compose funkciją."
+
+# DeepL
+#: lib/Controller/TailsController.php:81
+msgid "The administrator has switched Folder tails off."
+msgstr "Administratorius išjungė Folder tails funkciją."
+
+# DeepL
+#: lib/Controller/HashController.php:73
+msgid "The administrator has switched Range hash off."
+msgstr "Administratorius išjungė Range hash funkciją."
+
+# DeepL
+#. shown under the age-limit list when the limit stored on the server is not valid (set on the server's command line); {max} is 36500, the highest limit, written as a number
+#: js/admin.js:1426
+msgid ""
+"The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age."
+msgstr ""
+"Serveryje saugoma senumo riba nėra sveikas dienų skaičius nuo 0 iki {max}, todėl kasdieninė užduotis neištrina jokių ataskaitų pagal senumą."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:154
+#, php-format
+msgid "The body may hold at most %n byte."
+msgid_plural "The body may hold at most %n bytes."
+msgstr[0] "Teksto turinys gali būti ne ilgesnis kaip %n baitas."
+msgstr[1] "Teksto turinys gali būti ne ilgesnis kaip %n baitai."
+msgstr[2] "Teksto turinys gali būti ne ilgesnis kaip %n baitų."
+msgstr[3] "Teksto turinys gali būti ne ilgesnis kaip %n baitai."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:236
+#, php-format
+msgid "The body's length (%1$s) is not the one Content-Length gives (%2$s)."
+msgstr "Turinys (%1$s) nesutampa su Content-Length nurodytu ilgiu (%2$s)."
+
+# DeepL
+#: lib/Controller/TailsController.php:87
+msgid ""
+"The extension must be 1 to 32 letters, digits, \"_\" or \"-\", without the dot."
+msgstr ""
+"Plėtinys turi būti sudarytas iš 1–32 raidžių, skaitmenų, simbolių „_“ arba „-“, be taško."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:382 lib/Compose/ComposePlugin.php:462 lib/Controller/HashController.php:162 lib/Controller/HashController.php:166
+msgid "The file changed while it was being read."
+msgstr "Failas buvo pakeistas jo skaitymo metu."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:311
+msgid "The file could not be read to its end; it may have changed."
+msgstr "Nepavyko perskaityti viso failo; galbūt jis buvo pakeistas."
+
+# DeepL
+#: lib/Controller/HashController.php:135
+msgid "The file could not be read."
+msgstr "Nepavyko perskaityti failo."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:284
+msgid "The file has changed since you read its ETag."
+msgstr "Failas pasikeitė nuo to laiko, kai perskaitėte jo ETag."
+
+# DeepL
+#: lib/Controller/HashController.php:118 lib/Controller/HashController.php:164
+msgid "The file is being changed. Try again later."
+msgstr "Failas šiuo metu keičiamas. Bandykite vėliau."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:385
+#, php-format
+msgid "The file is gone after it was replaced: %s"
+msgstr "Failas dingo po to, kai buvo pakeistas: %s"
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:387
+msgid "The file was deleted or replaced."
+msgstr "Failas buvo ištrintas arba pakeistas."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:288
+#, php-format
+msgid "The file's size (%1$s) is not the expected size (%2$s)."
+msgstr "Failo dydis (%1$s) neatitinka numatyto dydžio (%2$s)."
+
+# DeepL
+#: js/admin.js:906
+msgid "The folder is empty."
+msgstr "Aplankas yra tuščias."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:206
+msgid ""
+"The folder of this file is on another storage (a share of a single file)."
+msgstr "Šio failo aplankas yra kitoje saugykloje (vieno failo bendrinimas)."
+
+# DeepL
+#. an error of the API, shown to the administrator of Kraken; %s is the name of a folder rule
+#: lib/Controller/SandboxController.php:69
+#, php-format
+msgid "The folder rule \"%s\" uses this tag, so it cannot be the Sandbox tag."
+msgstr ""
+"Aplanko taisyklė „%s“ naudoja šią žymę, todėl ji negali būti žyma Sandbox."
+
+# DeepL
+#. a warning on the settings page; Kraken is an administration tool; a Sandbox is a Team folder for training whose contents can be deleted; "Files" is Nextcloud's Files app
+#: js/admin.js:210
+msgid ""
+"The folder rule \"{rule}\" uses the Sandbox tag, which no folder rule may use. Delete the rule, or take the tag off its folders in Files."
+msgstr ""
+"Aplanko taisyklė „{rule}“ naudoja žymę Sandbox, kurios negali naudoti jokia aplanko taisyklė. Ištrinkite taisyklę arba pašalinkite šią žymę iš atitinkamų aplankų programoje „Failai“."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:528
+#, php-format
+msgid "The header %s is required."
+msgstr "Reikalingas antraštės laukas %s."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:533
+#, php-format
+msgid "The header %s must be a whole number of 0 or more."
+msgstr "Antraštė %s turi būti sveikas skaičius, lygus 0 arba didesnis."
+
+# DeepL
+#. the app's name stays in its basic form; the word for "app" carries the grammar
+#: lib/Notification/Notifier.php:60
+msgid ""
+"The list is on the administration page of the app CircleTech File Utils."
+msgstr ""
+"Sąrašas pateikiamas programos CircleTech – failų tvarkymo įrankiai administravimo puslapyje."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:373
+msgid "The new version was written, but its record could not be read."
+msgstr ""
+"Naujoji versija buvo sukurta, tačiau jos įrašo nepavyko perskaityti."
+
+# DeepL
+#: lib/Controller/TailsController.php:91
+#, php-format
+msgid "The number of bytes must be between 1 and %d."
+msgstr "Baitų skaičius turi būti nuo 1 iki %d."
+
+# DeepL
+#: lib/Http/Query.php:71
+#, php-format
+msgid "The parameter \"%1$s\" holds more than %2$d ids."
+msgstr "Parametras „%1$s“ turi daugiau nei %2$d identifikatorių."
+
+# DeepL
+#: lib/Http/Query.php:24 lib/Http/Query.php:36
+#, php-format
+msgid "The parameter \"%s\" is missing."
+msgstr "Trūksta parametro „%s“."
+
+# DeepL
+#: lib/Http/Query.php:51
+#, php-format
+msgid "The parameter \"%s\" must be a whole number of 0 or more."
+msgstr ""
+"Parametras „%s“ turi būti sveikas skaičius, lygus 0 arba didesnis."
+
+# DeepL
+#: lib/Http/Query.php:67
+#, php-format
+msgid "The parameter \"%s\" must be file ids separated by commas."
+msgstr ""
+"Parametras „%s“ turi būti failų identifikatoriai, atskirti kableliais."
+
+# DeepL
+#: lib/Controller/HashController.php:94
+msgid "The path is not a file."
+msgstr "Šis kelias nėra failas."
+
+# DeepL
+#: lib/Controller/TailsController.php:100
+msgid "The path is not a folder."
+msgstr "Šis kelias nėra aplankas."
+
+# DeepL
+#: lib/Controller/HashController.php:131
+#, php-format
+msgid "The range ends after the end of the file, whose size is %s."
+msgstr "Diapazonas baigiasi po failo pabaigos, kurio dydis yra %s."
+
+# DeepL
+#. an error of the settings API; %s is the name of a field in the request, not translated
+#: lib/Controller/AdminController.php:487
+#, php-format
+msgid "The request has a field it does not take: %s"
+msgstr "Užklausoje yra laukas, kurio ji nepriima: %s"
+
+# DeepL
+#: js/admin.js:1007
+msgid ""
+"The rule does not judge files that these administrators write into the folders it covers, with any client or app. The app records nothing about such files: no report, no notification, no log line. This is meant for an account that converts files in place, such as a synchronization service. Only an administrator can be exempt, and only while Nextcloud lets the account act as an administrator."
+msgstr ""
+"Taisyklė nevertina failų, kuriuos šie administratoriai įrašo į jos taikymo sričiai priklausančius aplankus, naudodami bet kurį klientą ar programą. Programa apie tokius failus nieko nefiksuoja: nei ataskaitos, nei pranešimų, nei įrašų žurnale. Tai skirta paskyrai, kuri konvertuoja failus vietoje, pavyzdžiui, sinchronizavimo paslaugai. Išimtis gali būti taikoma tik administratoriui ir tik tol, kol Nextcloud leidžia paskyrai veikti kaip administratoriui."
+
+# DeepL
+#: js/admin.js:734
+msgid ""
+"The rule's tag was deleted in Nextcloud, so the rule covers no folder. Delete the rule and create it again."
+msgstr ""
+"Nextcloud sistemoje taisyklės žymė buvo ištrinta, todėl taisyklė netaikoma jokiam aplankui. Ištrinkite taisyklę ir sukurkite ją iš naujo."
+
+# DeepL
+#: lib/Controller/AdminController.php:365
+msgid "The rule's tag was deleted in Nextcloud."
+msgstr "Nextcloud sistemoje taisyklės žymė buvo ištrinta."
+
+# DeepL
+#: js/admin.js:151
+msgid "The server answered with status {status}."
+msgstr "Serveris atsakė su būsena {status}."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:347
+msgid "The server cancelled the write."
+msgstr "Serveris atšaukė įrašymą."
+
+# DeepL
+#. an error: the server answered, but not with what the page expected
+#: js/admin.js:1490
+msgid "The server's answer could not be read."
+msgstr "Nepavyko perskaityti serverio atsakymo."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:381 lib/Controller/HashController.php:159
+msgid "The storage of this file cannot read from the middle of a file."
+msgstr "Šio failo saugykla negali skaityti failo iš vidurio."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:396
+#, php-format
+msgid "The storage of this file is not available: %s"
+msgstr "Šio failo saugykla nėra prieinama: %s"
+
+# DeepL
+#. a warning on the settings page; {value} is what is stored, as it is stored
+#: js/admin.js:222
+msgid ""
+"The stored Sandbox tag \"{value}\" is not a tag id, so Files shows no Sandbox warning."
+msgstr ""
+"Išsaugota Sandbox žyma „{value}“ nėra žymos identifikatorius, todėl „Files“ nerodo jokio Sandbox įspėjimo."
+
+# DeepL
+#. a warning on the settings page; {id} is the number of a tag in Nextcloud
+#: js/admin.js:225
+msgid ""
+"The stored Sandbox tag (id {id}) does not exist in Nextcloud, so Files shows no Sandbox warning."
+msgstr ""
+"Išsaugota Sandbox žymė (id {id}) Nextcloud neegzistuoja, todėl skyriuje „Failai“ nerodomas joks Sandbox įspėjimas."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:334
+msgid "The temporary file does not have the size the manifest gives."
+msgstr "Laikinojo failo dydis neatitinka manifestuose nurodyto dydžio."
+
+# DeepL
+#. App Store: description
+#: appinfo/info.xml
+msgid ""
+"This app adds four tools to a Nextcloud server.\n"
+"\n"
+"- **Folder file-type rules.** An administrator decides which file types a folder accepts: only some, or anything but some. The app checks the file's content, not only its name, so a program renamed to `.pdf` is caught. Each rule either refuses the file or only reports it.\n"
+"- **Folder tails.** One request returns the last bytes of every file of a type in a folder, for clients that keep an index at the end of their files.\n"
+"- **Range hash.** The server computes a hash of a byte range of a file (QuickXorHash, SHA-256, SHA-1), so a client can check a large file without downloading it.\n"
+"- **Compose.** A client builds a new version of a file from byte ranges of the current version plus a few uploaded bytes, without uploading the whole file again.\n"
+"\n"
+"This is an early version for testing."
+msgstr ""
+"Ši programa Nextcloud serveriui suteikia keturis įrankius.\n"
+"\n"
+"- **Aplanko failų tipų taisyklės.** Administratorius nusprendžia, kokių tipų failus aplankas priima: tik tam tikrus arba visus, išskyrus tam tikrus. Programėlė tikrina failo turinį, o ne tik jo pavadinimą, todėl aptinkamas ir failas, pervadintas į `.pdf`. Kiekviena taisyklė arba atmeta failą, arba tik apie jį praneša.\n"
+"- **Folder tails.** Vienas užklausimas grąžina kiekvieno tam tikro tipo failo paskutinius baitus aplanke, skirta klientams, kurie failų gale laiko indeksą.\n"
+"- **Range hash.** Serveris apskaičiuoja failo baitų intervalo hashą (QuickXorHash, SHA-256, SHA-1), todėl klientas gali patikrinti didelį failą jo neatsisiųsdamas.\n"
+"- **Compose.** Klientas sukuria naują failo versiją iš esamos versijos baitų intervalų ir kelių įkeltų baitų, neįkeldamas viso failo iš naujo.\n"
+"\n"
+"Tai yra ankstyva versija, skirta testavimui."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:450
+msgid ""
+"This file has the form of a CryptoCult container: the new file must start with all of its data, unchanged."
+msgstr ""
+"Šis failas turi CryptoCult konteinerio formą: naujas failas turi prasidėti visais jo duomenimis, nepakeistais."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:172
+msgid "This file is outside your files."
+msgstr "Šis failas nepriklauso jūsų failams."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:167 lib/Compose/ComposePlugin.php:279 lib/Controller/HashController.php:123
+msgid "This file is shared with you without the right to download it."
+msgstr "Šis failas jums pateikiamas be teisės jį atsisiųsti."
+
+# DeepL
+#. a heading; the two choices below complete the sentence
+#: js/admin.js:1045
+msgid "This folder accepts"
+msgstr "Šis aplankas priima"
+
+# DeepL
+#: lib/Controller/AdminController.php:385
+msgid "This folder does not carry the rule."
+msgstr "Šioje aplankėje ši taisyklė netaikoma."
+
+# DeepL
+#: lib/Controller/AdminController.php:350
+msgid "This folder is not in your files."
+msgstr "Šių aplankų nėra jūsų failuose."
+
+# DeepL
+#: lib/Controller/AdminController.php:360
+msgid ""
+"This folder is shared from another server, which stores it. A rule here would judge only what is written to it through this server, and uploads by their names only. Choose a folder that this server stores."
+msgstr ""
+"Šis aplankas yra bendrinamas iš kito serverio, kuriame jis saugomas. Čia nustatyta taisyklė vertintų tik tai, kas į jį įrašoma per šį serverį, ir failų įkėlimus tik pagal jų pavadinimus. Pasirinkite aplanką, kurį saugo šis serveris."
+
+# DeepL
+#. an error when a folder rule is created; Kraken is an administration tool; a Sandbox is a Team folder for training whose contents get deleted
+#: lib/Controller/AdminController.php:187
+msgid "This is the Sandbox tag: no folder rule may use it."
+msgstr ""
+"Tai yra žymė Sandbox: nė viena aplanko taisyklė negali jos naudoti."
+
+# DeepL
+#: lib/Controller/AdminController.php:354
+msgid ""
+"This page does not put a rule on the whole of your files. Choose a folder inside them."
+msgstr ""
+"Šis puslapis netaiko taisyklės visiems jūsų failams. Pasirinkite vieną aplanką iš jų."
+
+# DeepL
+#. on a folder rule; Kraken is an administration tool; a Sandbox is a Team folder for training whose contents get deleted
+#. an error on a folder rule's folders; Kraken is an administration tool; a Sandbox is a Team folder for training whose contents get deleted
+#: js/admin.js:717 lib/Controller/AdminController.php:703
+msgid ""
+"This rule uses the Sandbox tag: its folders can no longer be added or removed."
+msgstr ""
+"Ši taisyklė naudoja žymę Sandbox: jos aplankų nebegalima pridėti ar pašalinti."
+
+# DeepL
+#. column heading: the date and time a file broke the rule
+#: js/admin.js:1643
+msgid "Time"
+msgstr "Laikas"
+
+# DeepL
+#. a short mark beside a folder in the Files app: a folder for training whose contents get deleted
+#: src/files.js:101
+msgid "Training Sandbox"
+msgstr "Mokymų Sandbox"
+
+# DeepL
+#. a banner in the Files app, in a folder for training whose contents can be deleted for good (past the trash) at any time
+#: src/files.js:47
+msgid "Training Sandbox: everything here can be deleted for good at any time."
+msgstr ""
+"Mokymų Sandbox: viską, kas čia yra, bet kuriuo metu galima visam laikui ištrinti."
+
+# DeepL
+#: lib/Controller/HashController.php:79
+#, php-format
+msgid "Unknown algorithm. Known: %s."
+msgstr "Nežinomas algoritmas. Žinomas: %s."
+
+# DeepL
+#: lib/Controller/AdminController.php:639
+#, php-format
+msgid "Unknown file type: %s"
+msgstr "Nežinomas failo tipas: %s"
+
+# DeepL
+#. column heading: the user who wrote the file
+#: js/admin.js:1647
+msgid "User"
+msgstr "Vartotojas"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:36
+msgid "WebP image"
+msgstr "WebP paveikslėlis"
+
+# DeepL
+#: templates/admin.php:38
+msgid "What a rule does not do"
+msgstr "Ko taisyklė nedaro"
+
+# DeepL
+#. a heading; the two choices below say what the rule then does with the file
+#: js/admin.js:1071
+msgid "When a file breaks the rule"
+msgstr "Kai failas pažeidžia taisyklę"
+
+# DeepL
+#: templates/admin.php:45
+#, php-format
+msgid ""
+"When a whole folder is moved or copied in, the content of its first %1$d files is checked, within %2$d seconds; after that only the names. Beyond %3$d files the folder is let through and reported."
+msgstr ""
+"Kai perkeliama ar nukopijuojama visa aplankas, per %2$d sekundžių patikrinamas pirmųjų %1$d failų turinys; po to tik pavadinimai. Jei failų skaičius viršija %3$d, aplankas praleidžiamas ir apie tai pranešama."
+
+# DeepL
+#: templates/admin.php:46
+msgid ""
+"Where the storage cannot keep a temporary file next to the file (object storage as the primary storage, or a folder whose storage refuses new files), an existing file that is overwritten is checked only after the write. If the new content breaks the rule, the change is reported, not refused, because the old content is already gone. New files are refused there as everywhere."
+msgstr ""
+"Jei saugykla negali išlaikyti laikinojo failo šalia pagrindinio failo (objektinė saugykla kaip pagrindinė saugykla arba aplankas, kurio saugykla nepriima naujų failų), perrašomas esamas failas patikrinamas tik po įrašymo. Jei naujas turinys pažeidžia taisyklę, apie pakeitimą pranešama, o ne atmetama, nes senasis turinys jau yra ištrintas. Nauji failai čia, kaip ir visur kitur, atmetami."
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:40
+msgid "Windows Installer package"
+msgstr "„Windows“ diegimo programos paketas"
+
+# DeepL
+#: lib/Filter/KindLabels.php:39
+msgid "Windows program"
+msgstr "„Windows“ programa"
+
+# DeepL
+#: lib/Filter/KindLabels.php:58
+msgid "Word 2003 XML document"
+msgstr "„Word 2003“ XML dokumentas"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:21
+msgid "Word 2007 document"
+msgstr "„Word 2007“ dokumentas"
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:519
+msgid "X-OC-Mtime must be a Unix time later than the first day of 1970."
+msgstr ""
+"X-OC-Mtime turi būti Unix laikas, vėlesnis už 1970 m. pirmąją dieną."
+
+# DeepL
+#: lib/Filter/KindLabels.php:53
+msgid "XHTML document"
+msgstr "XHTML dokumentas"
+
+# DeepL
+#: lib/Filter/KindLabels.php:74
+msgid "XML and web"
+msgstr "XML ir žiniatinklis"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:46
+msgid "XML document"
+msgstr "XML dokumentas"
+
+# DeepL
+#: lib/Filter/KindLabels.php:48
+msgid "XML schema"
+msgstr "XML schema"
+
+# DeepL
+#: lib/Filter/KindLabels.php:49
+msgid "XSLT stylesheet"
+msgstr "XSLT stilių lapas"
+
+# DeepL
+#: templates/admin.php:26
+msgid ""
+"You can choose only folders that you can open in your own Files. For a folder of another user, ask the user to share it with you, then choose it: the rule covers the folder itself, for everyone. For a Team Folder, add yourself to one of its groups."
+msgstr ""
+"Galite pasirinkti tik tuos aplankus, kuriuos galite atidaryti savo „Failuose“. Jei norite pasirinkti kito vartotojo aplanką, paprašykite jo, kad jis jį su jumis pasidalintų, tada jį pasirinkite: taisyklė taikoma pačiam aplankui ir visiems vartotojams. Jei norite pasirinkti komandos aplanką, pridėkite save prie vienos iš jo grupių."
+
+# DeepL
+#: lib/Controller/AdminController.php:390
+msgid "You cannot open this folder in your files."
+msgstr "Šio aplanko negalima atidaryti jūsų aplankuose."
+
+# DeepL
+#: lib/Controller/TailsController.php:103
+msgid "You may not read this folder."
+msgstr "Jūs neturite teisės skaityti šio aplanko."
+
+# DeepL
+#: lib/Filter/KindLabels.php:57
+msgid "ZIP-based document of another type"
+msgstr "Kito tipo ZIP pagrindu sukurtas dokumentas"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:41
+msgid "Zip archive"
+msgstr "Zip archyvas"
+
+# DeepL
+#. a choice that completes "This folder accepts"
+#: js/admin.js:1049
+msgid "anything but the types ticked below"
+msgstr "viską, išskyrus žemiau pažymėtus tipus"
+
+# DeepL
+#: lib/Filter/KindLabels.php:85
+msgid "could not be checked"
+msgstr "nebuvo galima patikrinti"
+
+# DeepL
+#: lib/Filter/KindLabels.php:52
+msgid "draw.io diagram"
+msgstr "„draw.io“ diagrama"
+
+# DeepL
+#: lib/Filter/KindLabels.php:61
+msgid "empty file"
+msgstr "tuščias failas"
+
+# DeepL
+#. a choice: what the rule does with the file, said of the rule (it lets the file in all the same and reports it); not a command to the reader
+#: js/admin.js:1075
+msgid "let it through and report it"
+msgstr "leisti jį ir apie tai pranešti"
+
+# DeepL
+#. in the column "Folders": there are more folders than the page counts
+#: js/admin.js:471
+msgid "more than {count}"
+msgstr "daugiau nei {count}"
+
+# DeepL
+#. a choice that completes "This folder accepts"
+#: js/admin.js:1047
+msgid "only the types ticked below"
+msgstr "tik žemiau pažymėtus tipus"
+
+# DeepL
+#: lib/Filter/KindLabels.php:55
+msgid "protected Office document"
+msgstr "apsaugotas „Office“ dokumentas"
+
+# DeepL
+#. a choice: what the rule does with the file, said of the rule (it refuses it and reports it); not a command to the reader
+#: js/admin.js:1073
+msgid "refuse it and report it"
+msgstr "atmesti jį ir pranešti apie jį"
+
+# DeepL
+#: lib/Filter/KindLabels.php:62
+msgid "unrecognised content"
+msgstr "neatpažintas turinys"
+
+# DeepL
+#: js/admin.js:968
+msgid "{name}: not exempt now, the account is no longer an administrator"
+msgstr ""
+"{name}as: dabar nebepriskiriamas išimtims, paskyra nebėra administratoriaus"
+
+# DeepL
+#: js/admin.js:969
+msgid "{name}: not exempt now, the account no longer exists"
+msgstr "{name}as: dabar nebeįtrauktas į išimtis, paskyra nebeegzistuoja"

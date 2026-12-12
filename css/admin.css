@@ -1,0 +1,457 @@
+/*
+ * SPDX-FileCopyrightText: 2026 CircleTech, s.r.o.
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ */
+#cfu-admin .cfu-rule {
+	padding: 4px 8px 8px;
+	max-width: 900px;
+}
+#cfu-admin .cfu-hint,
+#cfu-admin .cfu-ext,
+#cfu-admin .cfu-empty {
+	color: var(--color-text-maxcontrast);
+}
+#cfu-admin .cfu-path {
+	font-family: var(--font-face-monospace, monospace);
+	overflow-wrap: anywhere;
+}
+#cfu-admin .cfu-rule h4 {
+	margin: 12px 0 4px;
+	font-weight: bold;
+}
+#cfu-admin .cfu-folders {
+	max-width: 100%;
+}
+#cfu-admin .cfu-table td.cfu-actions {
+	width: 1%;
+	white-space: nowrap;
+	text-align: end;
+	padding-inline-start: 32px;
+}
+#cfu-admin .cfu-actions button + button,
+#cfu-admin .cfu-rule-actions button + button,
+#cfu-admin .cfu-dialog-actions > * + * {
+	margin-inline-start: 8px;
+}
+#cfu-admin .cfu-scroll {
+	overflow-x: auto;
+	max-width: 100%;
+}
+#cfu-admin .cfu-nowrap {
+	white-space: nowrap;
+}
+/* margin: auto centres the dialog; Nextcloud's reset sets the margin of every dialog to 0 */
+#cfu-admin .cfu-preview {
+	margin: auto;
+	width: min(900px, 95vw);
+	max-height: 85vh;
+	border: none;
+	border-radius: var(--border-radius-large);
+	padding: 16px 24px;
+	background-color: var(--color-main-background);
+	color: var(--color-main-text);
+	box-shadow: 0 0 40px var(--color-box-shadow);
+}
+#cfu-admin .cfu-preview::backdrop {
+	background-color: rgba(0, 0, 0, 0.5);
+}
+#cfu-admin .cfu-preview .cfu-breaks td {
+	color: var(--color-error-text);
+}
+#cfu-admin .cfu-dialog-actions {
+	display: flex;
+	justify-content: flex-end;
+	position: sticky;
+	bottom: 0;
+	margin: 16px 0 0;
+	padding: 8px 0;
+	background-color: var(--color-main-background);
+}
+#cfu-admin .cfu-editor {
+	max-width: 900px;
+	border: 1px solid var(--color-border-dark);
+	border-radius: var(--border-radius-large);
+	padding: 8px 16px;
+	margin: 8px 0 16px;
+}
+#cfu-admin .cfu-editor h3 {
+	margin: 4px 0;
+}
+#cfu-admin .cfu-howto {
+	margin: 12px 0;
+	padding: 8px 12px;
+	border-radius: var(--border-radius-large);
+	background-color: var(--color-background-dark);
+}
+#cfu-admin .cfu-howto p {
+	margin: 0;
+}
+/* a heading as the rule's other blocks have (h4), in the size of the text */
+#cfu-admin .cfu-rule .cfu-howto h4 {
+	margin: 0 0 2px;
+	font-size: var(--default-font-size);
+	font-weight: bold;
+}
+#cfu-admin .cfu-rule .cfu-list {
+	margin: 4px 0 12px;
+}
+#cfu-admin .cfu-editor input[type="text"],
+#cfu-admin .cfu-editor textarea {
+	display: block;
+	width: 100%;
+	max-width: 600px;
+}
+#cfu-admin .cfu-editor fieldset {
+	margin: 8px 0;
+}
+#cfu-admin .cfu-editor legend {
+	font-weight: bold;
+}
+#cfu-admin .cfu-kinds {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 32px;
+}
+#cfu-admin .cfu-list {
+	list-style: disc;
+	padding-inline-start: 20px;
+	max-width: 900px;
+}
+/* Nextcloud's base style keeps table cells on one line (white-space: nowrap); long paths must wrap here */
+#cfu-admin .cfu-table {
+	width: 100%;
+	border-collapse: collapse;
+	white-space: normal;
+}
+#cfu-admin .cfu-table th,
+#cfu-admin .cfu-table td {
+	text-align: start;
+	padding: 4px 8px;
+	border-bottom: 1px solid var(--color-border);
+	vertical-align: top;
+}
+#cfu-admin .cfu-error {
+	position: sticky;
+	top: 0;
+	z-index: 10;
+	margin: 8px 0;
+	padding: 8px 16px;
+	border-radius: var(--border-radius-large);
+	background-color: var(--color-error);
+	color: var(--color-error-text);
+}
+/* the table of rules: header buttons and rule names look like text, and show the focus */
+#cfu-admin .cfu-sort,
+#cfu-admin .cfu-rule-name,
+#cfu-admin .cfu-link-button {
+	min-height: 0;
+	margin: 0;
+	padding: 0;
+	border: none;
+	background: none;
+	color: inherit;
+	font: inherit;
+	text-align: start;
+	cursor: pointer;
+}
+#cfu-admin .cfu-sort {
+	font-weight: bold;
+}
+#cfu-admin .cfu-rule-name,
+#cfu-admin .cfu-link-button {
+	text-decoration: underline;
+	text-underline-offset: 2px;
+}
+#cfu-admin .cfu-rule-name::before {
+	content: "\25B8\00A0" / "";
+}
+#cfu-admin .cfu-rule-name[aria-expanded="true"]::before {
+	content: "\25BE\00A0" / "";
+}
+#cfu-admin .cfu-sort:focus-visible,
+#cfu-admin .cfu-rule-name:focus-visible,
+#cfu-admin .cfu-link-button:focus-visible,
+#cfu-admin .cfu-switch:focus-visible,
+#cfu-admin .cfu-copy:focus-visible {
+	outline: 2px solid var(--color-main-text);
+	outline-offset: 2px;
+}
+#cfu-admin .cfu-rules-table th[scope="row"] {
+	font-weight: normal;
+	/* the table scrolls sideways in a narrow window anyway: the names keep a readable width */
+	min-width: 8em;
+}
+#cfu-admin .cfu-num {
+	white-space: nowrap;
+	font-variant-numeric: tabular-nums;
+}
+#cfu-admin .cfu-sub {
+	display: block;
+	color: var(--color-text-maxcontrast);
+}
+#cfu-admin .cfu-warning {
+	color: var(--color-error-text);
+}
+#cfu-admin .cfu-rules-table .cfu-open > * {
+	border-bottom: none;
+}
+#cfu-admin .cfu-details-row > td {
+	background-color: var(--color-background-hover);
+}
+/* Nextcloud's grey for hints reaches only the minimum contrast on the open rule's grey panel and in its darker how-to
+   box (4.5 : 1 by its theme), too little for lines meant to be read; in the panel all text is in the normal colour,
+   and so is the rule editor's, which reads the same in the panel and, for a new rule, on the page. Nextcloud's
+   settings style gives every paragraph of a settings section that grey; the note of a switched-off rule keeps its own
+   colours. */
+#cfu-admin .cfu-details-row p:not(.cfu-off-note),
+#cfu-admin .cfu-details-row .cfu-hint,
+#cfu-admin .cfu-details-row .cfu-ext,
+#cfu-admin .cfu-details-row .cfu-facts dt,
+#cfu-admin .cfu-editor p,
+#cfu-admin .cfu-editor .cfu-hint,
+#cfu-admin .cfu-editor .cfu-ext {
+	color: var(--color-main-text);
+}
+/* a table wider than the page scrolls sideways; the open rule's details stay where the page is, at its width */
+#cfu-admin .cfu-rules-scroll {
+	container-type: inline-size;
+}
+#cfu-admin .cfu-details-row .cfu-rule {
+	position: sticky;
+	inset-inline-start: 0;
+	box-sizing: border-box;
+	width: calc(100cqw - 16px);
+}
+/* a switched-off rule: its row in the grey of hints, its switch as it is */
+#cfu-admin .cfu-rule-row.cfu-off > :not(:last-child) {
+	color: var(--color-text-maxcontrast);
+}
+/* the stored Sandbox tag's lines, apart from the switches above them; nothing when no tag is stored */
+#cfu-admin #cfu-sandbox:not(:empty) {
+	margin-top: 12px;
+}
+/* --color-warning is a pale background in Nextcloud's themes; --color-warning-text is the text colour that goes with it */
+#cfu-admin .cfu-off-note {
+	margin: 4px 0 8px;
+	padding: 4px 8px;
+	border-radius: var(--border-radius-large);
+	background-color: var(--color-warning);
+	color: var(--color-warning-text);
+}
+#cfu-admin .cfu-facts {
+	display: grid;
+	grid-template-columns: max-content 1fr;
+	gap: 2px 16px;
+	margin: 8px 0;
+	padding: 0;
+}
+/* Nextcloud's core style gives every dt and dd 12px of padding */
+#cfu-admin .cfu-facts dt {
+	grid-column: 1;
+	padding: 0;
+	color: var(--color-text-maxcontrast);
+}
+/* the second fact starts a little apart from the first */
+#cfu-admin .cfu-facts dt:not(:first-child),
+#cfu-admin .cfu-facts dt:not(:first-child) + dd {
+	margin-top: 8px;
+}
+#cfu-admin .cfu-facts dd {
+	grid-column: 2;
+	margin: 0;
+	padding: 0;
+}
+/* the switch of a rule: a track with a knob, on at the end; the off track has an outline for contrast */
+#cfu-admin .cfu-switch {
+	position: relative;
+	width: 36px;
+	min-width: 36px;
+	height: 20px;
+	min-height: 20px;
+	margin: 0;
+	padding: 0;
+	border: none;
+	border-radius: 10px;
+	background-color: var(--color-background-dark);
+	box-shadow: inset 0 0 0 1px var(--color-text-maxcontrast);
+	cursor: pointer;
+}
+#cfu-admin .cfu-switch[aria-checked="true"] {
+	background-color: var(--color-primary-element);
+	box-shadow: none;
+}
+#cfu-admin .cfu-switch[aria-busy="true"] {
+	cursor: progress;
+	opacity: 0.6;
+}
+#cfu-admin .cfu-switch-knob {
+	position: absolute;
+	top: 3px;
+	inset-inline-start: 3px;
+	width: 14px;
+	height: 14px;
+	border-radius: 50%;
+	background-color: var(--color-text-maxcontrast);
+	transition: inset-inline-start 0.1s;
+}
+#cfu-admin .cfu-switch[aria-checked="true"] .cfu-switch-knob {
+	inset-inline-start: 19px;
+	background-color: var(--color-primary-element-text);
+}
+@media (prefers-reduced-motion: reduce) {
+	#cfu-admin .cfu-switch-knob {
+		transition: none;
+	}
+}
+/* contrast themes (forced colours) drop backgrounds and shadows: the switch keeps an outline and a knob in the
+   system's colours, filled when on */
+@media (forced-colors: active) {
+	#cfu-admin .cfu-switch,
+	#cfu-admin .cfu-switch-knob {
+		forced-color-adjust: none;
+	}
+	#cfu-admin .cfu-switch {
+		background-color: Canvas;
+		box-shadow: inset 0 0 0 1px ButtonText;
+	}
+	#cfu-admin .cfu-switch-knob {
+		background-color: ButtonText;
+	}
+	#cfu-admin .cfu-switch[aria-checked="true"] {
+		background-color: Highlight;
+		box-shadow: inset 0 0 0 1px Highlight;
+	}
+	#cfu-admin .cfu-switch[aria-checked="true"] .cfu-switch-knob {
+		background-color: HighlightText;
+	}
+	/* forced-color-adjust: none keeps the theme's colour for the focus ring too; the system's own instead, important
+	   like the ring of Nextcloud's buttons (core/css/inputs.css) */
+	#cfu-admin .cfu-switch:focus-visible {
+		outline-color: Highlight !important;
+	}
+}
+/* A setting's switch with its label after it: the label wraps beside the switch, which stays at its first line */
+#cfu-admin .cfu-setting {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+	margin: 6px 0;
+}
+#cfu-admin .cfu-setting .cfu-switch {
+	flex: none;
+	margin-top: 2px;
+}
+#cfu-admin .cfu-setting label {
+	cursor: pointer;
+}
+/* A command for the server's command line: the command alone in a box, its copy button at its end; a long command
+   wraps inside the box */
+#cfu-admin .cfu-command {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	align-items: center;
+	gap: 4px 8px;
+	width: fit-content;
+	max-width: 100%;
+	box-sizing: border-box;
+	margin: 8px 0 14px;
+	padding-block: 2px;
+	padding-inline: 12px 2px;
+	border-radius: var(--border-radius-large);
+	background-color: var(--color-background-dark);
+}
+#cfu-admin .cfu-command code {
+	padding: 0;
+	background: none;
+	color: var(--color-main-text);
+	font-family: var(--font-face-monospace, monospace);
+	white-space: pre-wrap;
+}
+/* a word of the command moves to the next line whole, not split after a hyphen ("--" / "value="); only a word
+   wider than the box breaks inside */
+#cfu-admin .cfu-command .cfu-word {
+	display: inline-block;
+	max-width: 100%;
+	overflow-wrap: anywhere;
+}
+#cfu-admin .cfu-copy {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: var(--default-clickable-area);
+	min-width: var(--default-clickable-area);
+	height: var(--default-clickable-area);
+	min-height: var(--default-clickable-area);
+	margin: 0;
+	padding: 0;
+	border: none;
+	border-radius: var(--border-radius-large);
+	background-color: transparent;
+	cursor: pointer;
+}
+#cfu-admin .cfu-copy:hover {
+	background-color: var(--color-background-darker);
+}
+#cfu-admin .cfu-copy-icon {
+	width: 16px;
+	height: 16px;
+	filter: var(--background-invert-if-dark);
+}
+/* "copy by hand" under the command, where the clipboard is not available */
+#cfu-admin .cfu-command-note {
+	grid-column: 1 / -1;
+	padding-bottom: 4px;
+}
+#cfu-admin .cfu-command-details {
+	margin: 4px 0 12px;
+}
+#cfu-admin .cfu-command-details summary {
+	width: fit-content;
+	cursor: pointer;
+}
+/* The heading "Reports" with the button "Refresh" beside it */
+#cfu-admin .cfu-heading {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 16px;
+	margin-bottom: 12px;
+}
+#cfu-admin .cfu-heading h2,
+#cfu-admin .cfu-heading button {
+	margin: 0;
+}
+/* The reports' filter: the rule, the date and "Delete all matching reports" on one line where they fit */
+#cfu-admin .cfu-violations-filter,
+#cfu-admin .cfu-violations-chosen-bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+/* the line that tells what a deletion did stays in the page while it is empty, so that screen readers announce it */
+#cfu-admin #cfu-violations-status:empty {
+	margin: 0;
+}
+/* The check boxes that choose reports: the browser's own, larger than its default, in a narrow column of their own,
+   at the top of their row like the text beside them (Nextcloud gives every input the height of a clickable area) */
+#cfu-admin .cfu-table .cfu-choice-cell {
+	width: 1%;
+	text-align: center;
+}
+#cfu-admin input.cfu-choice {
+	width: 20px;
+	height: 20px;
+	min-height: 20px;
+	margin: 0;
+	vertical-align: top;
+	cursor: pointer;
+	accent-color: var(--color-primary-element);
+}
+#cfu-admin #cfu-violations-title:focus {
+	outline: none;
+}
+#cfu-admin #cfu-violations-title:focus-visible {
+	outline: 2px solid var(--color-main-text);
+	outline-offset: 2px;
+}

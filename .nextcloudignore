@@ -1,0 +1,17 @@
+# SPDX-FileCopyrightText: 2026 CircleTech, s.r.o.
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# Files the release archive leaves out (development only, or for the repository's page).
+/.github
+/SECURITY.md
+/screenshots
+/tests
+/translationfiles
+/.nextcloudignore
+/.gitignore
+/composer.json
+/composer.lock
+/vendor-bin
+/.php-cs-fixer.dist.php
+/psalm.xml
+/phpunit.xml

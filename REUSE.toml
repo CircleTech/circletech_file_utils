@@ -1,0 +1,46 @@
+# SPDX-FileCopyrightText: 2026 CircleTech, s.r.o.
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# Licence information for files that cannot carry a header (https://reuse.software).
+version = 1
+
+[[annotations]]
+path = ["LICENSES/AGPL-3.0-or-later.txt"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Free Software Foundation, Inc."
+SPDX-License-Identifier = "AGPL-3.0-or-later"
+
+# The Files script's build (build.mjs): the package lists, which are JSON. The built js/files.js names what it
+# bundles in js/files.js.license, whose licences are in LICENSES/.
+[[annotations]]
+path = ["package.json", "package-lock.json"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 CircleTech, s.r.o."
+SPDX-License-Identifier = "AGPL-3.0-or-later"
+
+# Translations: some strings are Nextcloud's own translations (the names of file types, a few words), whose
+# licence is "AGPL-3.0-only OR AGPL-3.0-or-later" (Nextcloud server, REUSE.toml)
+[[annotations]]
+path = ["l10n/**", "translationfiles/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 CircleTech, s.r.o., 2016 ownCloud, Inc., 2016-2024 Nextcloud translators"
+SPDX-License-Identifier = "AGPL-3.0-or-later"
+
+[[annotations]]
+path = ["l10n/zh_TW.js", "l10n/zh_TW.json", "translationfiles/zh_TW/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 CircleTech, s.r.o., 2016 ownCloud, Inc., 2016-2024 Nextcloud translators, 2024 moda-l10n <https://ocf.tw/>"
+SPDX-License-Identifier = "AGPL-3.0-or-later"
+
+[[annotations]]
+path = ["img/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 CircleTech, s.r.o."
+SPDX-License-Identifier = "AGPL-3.0-or-later"
+
+# The App Store's screenshots: the app in Nextcloud's own interface.
+[[annotations]]
+path = ["screenshots/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 CircleTech, s.r.o., Nextcloud GmbH and Nextcloud contributors"
+SPDX-License-Identifier = "AGPL-3.0-or-later"

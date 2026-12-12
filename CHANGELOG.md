@@ -1,0 +1,26 @@
+<!--
+  - SPDX-FileCopyrightText: 2026 CircleTech, s.r.o.
+  - SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+# Changelog
+
+## 0.7.2 (unreleased)
+
+First public release, for Nextcloud 35. Versions before it were internal test versions.
+
+- Folder file-type rules: an administrator decides which file types a folder accepts, only some or anything but
+  some, and attaches the rule to folders with a restricted system tag. For the types the app knows, it checks the
+  content, not only the name, so a program renamed to `.pdf` is caught. Each rule either refuses a file or only
+  reports it; the settings page lists the reports, and a daily job deletes them after an age limit (90 days unless
+  changed). A rule can exempt administrators; Files tells such an administrator when a rule would have refused a file.
+- Folder tails: one request returns the last bytes of every file of a type in a folder, for clients that keep an
+  index at the end of their files.
+- Range hash: the server computes a hash of a byte range of a file (QuickXorHash, SHA-256 or SHA-1), so a client
+  can check a large file without downloading it.
+- Compose: on local storage, a client builds a new version of a file from byte ranges of the current version plus
+  a few uploaded bytes, without uploading the whole file again.
+- Kraken Sandbox marks: Files marks the Team Folders whose contents Kraken may delete for good ("Training
+  Sandbox").
+- Each of the four tools is switched on or off on the admin settings page; clients find the tools that are on in
+  the capability `circletech_file_utils`.
+- The interface and the App Store texts are translated; the README lists the languages.

@@ -1,0 +1,2156 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: circletech_file_utils\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# DeepL
+#: lib/Filter/Gate.php:467
+#, php-format
+msgid ""
+"\"%1$s\" is not allowed here: its content is not of the type \"%3$s\" (folder rule \"%2$s\")."
+msgstr ""
+"\"%1$s\" không được phép ở đây: nội dung của nó không thuộc loại \"%3$s\" (quy tắc thư mục \"%2$s\")."
+
+# DeepL
+#: lib/Filter/Gate.php:469
+#, php-format
+msgid ""
+"\"%1$s\" is not allowed here: its content is of the type \"%3$s\", but its name suggests the type \"%4$s\" (folder rule \"%2$s\")."
+msgstr ""
+"\"%1$s\" không được phép ở đây: nội dung của nó thuộc loại \"%3$s\", nhưng tên của nó gợi ý loại \"%4$s\" (quy tắc thư mục \"%2$s\")."
+
+# DeepL
+#: lib/Filter/Gate.php:471
+#, php-format
+msgid ""
+"\"%1$s\" is not allowed here: its content is of the type \"%3$s\", which the folder rule \"%2$s\" does not accept."
+msgstr ""
+"\"%1$s\" không được phép ở đây: nội dung của nó thuộc loại \"%3$s\", mà quy tắc thư mục \"%2$s\" không chấp nhận."
+
+# DeepL
+#: lib/Filter/Gate.php:459
+#, php-format
+msgid ""
+"\"%1$s\" is not allowed here: the folder rule \"%2$s\" accepts this name only for small helper files such as lock files, of at most %3$s."
+msgstr ""
+"\"%1$s\" không được phép ở đây: quy tắc thư mục \"%2$s\" chỉ chấp nhận tên này cho các tệp trợ giúp nhỏ như tệp khóa, có kích thước tối đa là %3$s."
+
+# DeepL
+#: lib/Filter/Gate.php:456
+#, php-format
+msgid ""
+"\"%1$s\" is not allowed here: the folder rule \"%2$s\" does not accept this file type."
+msgstr ""
+"\"%1$s\" không được phép ở đây: quy tắc thư mục \"%2$s\" không chấp nhận loại tệp này."
+
+# DeepL
+#: lib/Filter/Gate.php:462
+#, php-format
+msgid ""
+"\"%1$s\" is not allowed here: the folder rule \"%2$s\" needs its content checked, and the check could not decide."
+msgstr ""
+"\"%1$s\" không được phép ở đây: quy tắc thư mục \"%2$s\" yêu cầu kiểm tra nội dung, nhưng quá trình kiểm tra không thể đưa ra kết luận."
+
+# DeepL
+#. an error of the settings API; "ids" is a name in the request, not translated; %s is a number
+#: lib/Controller/AdminController.php:521
+#, php-format
+msgid "\"ids\" must be a list of 1 to %s report ids."
+msgstr "\"ids\" phải là danh sách từ 1 đến %s ID báo cáo."
+
+# DeepL
+#. an error of the settings API; "maxId", "count", "ruleId", "before" and null are names in the request, not translated
+#: lib/Controller/AdminController.php:533
+msgid ""
+"\"maxId\" and \"count\" must be whole numbers from 1; \"ruleId\" and \"before\" whole numbers or null."
+msgstr ""
+"\"maxId\" và \"count\" phải là các số nguyên bắt đầu từ 1; \"ruleId\" và \"before\" có thể là số nguyên hoặc null."
+
+# DeepL
+#. an error of the settings API; "olderThanDays" is a name in the request, not translated; %s is a number
+#: lib/Controller/AdminController.php:467
+#, php-format
+msgid "\"olderThanDays\" must be a whole number from 1 to %s."
+msgstr "\"olderThanDays\" phải là một số nguyên từ 1 đến %s."
+
+# DeepL
+#. an error of the settings API; "reportRetentionDays" is a name in the request, not translated; %s is a number
+#: lib/Controller/AdminController.php:588
+#, php-format
+msgid "\"reportRetentionDays\" must be a whole number from 0 to %s."
+msgstr "\"reportRetentionDays\" phải là một số nguyên từ 0 đến %s."
+
+# DeepL
+#. an error of the API; "tagId" is a name in the request, not translated; %s is a number
+#: lib/Controller/SandboxController.php:56
+#, php-format
+msgid "\"tagId\" must be a whole number from 1 to %s."
+msgstr "\"tagId\" phải là một số nguyên từ 1 đến %s."
+
+# DeepL
+#: js/admin.js:881
+msgid "\"{feature}\" is switched off: no file is checked, so none is marked."
+msgstr ""
+"\"{feature}\" đã bị tắt: không có tệp nào được kiểm tra, do đó không có tệp nào bị đánh dấu."
+
+# DeepL
+#. a warning in the Files app, shown to an administrator after a file or a folder was uploaded, renamed, moved or copied; {item}: its name, {rule}: the name of the folder rule that would have refused it from anyone who is not exempt
+#: js/exempt.js:93
+msgid ""
+"\"{item}\" was accepted only because you are exempt from the folder rule \"{rule}\"."
+msgstr ""
+"\"{item}\" chỉ được chấp nhận vì bạn được miễn trừ khỏi quy tắc thư mục \"{rule}\"."
+
+# DeepL
+#. a choice of the age limit for automatic deletion of reports: reports older than this number of days are deleted
+#: js/admin.js:1390
+#, php-format
+msgid "%n day"
+msgid_plural "%n days"
+msgstr[0] "%n ngày"
+
+# DeepL
+#: lib/Notification/Notifier.php:57
+#, php-format
+msgid "%n file was let through and reported."
+msgid_plural "%n files were let through and reported."
+msgstr[0] "%n tệp đã được cho phép qua và được báo cáo."
+
+# DeepL
+#: lib/Notification/Notifier.php:54
+#, php-format
+msgid "%n file was refused."
+msgid_plural "%n files were refused."
+msgstr[0] "%n tệp đã bị từ chối."
+
+# DeepL
+#. a warning in the Files app, shown to an administrator after several files or folders were uploaded, moved or copied; %n: how many of them the folder rule would have refused from anyone who is not exempt, {rule}: the rule's name
+#: js/exempt.js:95
+#, php-format
+msgid ""
+"%n item was accepted only because you are exempt from the folder rule \"{rule}\"."
+msgid_plural ""
+"%n items were accepted only because you are exempt from the folder rule \"{rule}\"."
+msgstr[0] ""
+"%n mục chỉ được chấp nhận vì bạn được miễn trừ khỏi quy tắc thư mục “{rule}”."
+
+# DeepL
+#. after the path of a folder that another user keeps in their own files; {user} is that user's name
+#: js/admin.js:788
+msgid "(a file of {user})"
+msgstr "(một tệp của {user})"
+
+# DeepL
+#: js/admin.js:785
+msgid "(a file)"
+msgstr "(một tệp)"
+
+# DeepL
+#. after the path of a folder that another user keeps in their own files; {user} is that user's name
+#: js/admin.js:788
+msgid "(a folder of {user})"
+msgstr "(một thư mục của {user})"
+
+# DeepL
+#. after the name of a deleted folder; {user} is the user in whose trash it is
+#: js/admin.js:791
+msgid "(in the trash of {user})"
+msgstr "(trong thùng rác của {user})"
+
+# DeepL
+#. in the list of a rule's folders, for an item that was deleted for good
+#: js/admin.js:803
+msgid "(no longer exists)"
+msgstr "(không còn tồn tại)"
+
+# DeepL
+#: js/admin.js:1669
+msgid "(no user)"
+msgstr "(không có người dùng)"
+
+# DeepL
+#. after a folder that another Nextcloud server shares: the rule sees only what is written to it through this server, and judges uploads by their names, not their content
+#: js/admin.js:794
+msgid ""
+"(shared from another server: the rule judges only what is written through this server, uploads by name only)"
+msgstr ""
+"(được chia sẻ từ một máy chủ khác: quy tắc này chỉ đánh giá những gì được ghi vào thông qua máy chủ này, và chỉ đánh giá các tệp tải lên dựa trên tên của chúng)"
+
+# DeepL
+#: lib/Filter/KindLabels.php:42
+msgid "7-zip archive"
+msgstr "Tệp nén 7-zip"
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:150
+msgid "A Content-Length header is required."
+msgstr "Tiêu đề Content-Length là bắt buộc."
+
+# DeepL
+#: lib/Controller/AdminController.php:226
+msgid "A change of a rule must give all of its settings."
+msgstr ""
+"Khi thay đổi một quy tắc, phải cung cấp tất cả các thiết lập của quy tắc đó."
+
+# DeepL
+#. a line that opens a command for the server's command line that sets an age limit the list does not offer; "different": another value of the same limit, not one more limit
+#: js/admin.js:1354
+msgid "A different age limit, set on the server's command line"
+msgstr ""
+"Một giới hạn thời gian tồn tại khác, được thiết lập trên dòng lệnh của máy chủ"
+
+# DeepL
+#: js/admin.js:797
+msgid "A file shared from another server"
+msgstr "Một tệp được chia sẻ từ một máy chủ khác"
+
+# DeepL
+#: js/admin.js:800
+msgid "A file that you cannot open in your Files"
+msgstr "Một tệp mà bạn không thể mở trong thư mục \"Files\""
+
+# DeepL
+#: templates/admin.php:43
+msgid ""
+"A file whose content the check cannot decide on (damaged, cut short, or laid out unusually) is let through and reported, unless the rule is set to refuse such files."
+msgstr ""
+"Một tệp mà quá trình kiểm tra không thể xác định được nội dung (bị hỏng, bị cắt ngắn hoặc có bố cục bất thường) sẽ được cho qua và báo cáo, trừ khi quy tắc được thiết lập để từ chối các tệp như vậy."
+
+# DeepL
+#. the title of the dialog that chooses a folder for the rule; {name} is the rule's name
+#: js/admin.js:833
+msgid "A folder for the rule \"{name}\""
+msgstr "Một thư mục cho quy tắc “{name}”"
+
+# DeepL
+#: templates/admin.php:44
+msgid ""
+"A folder mounted inside a tagged folder, such as external storage or a share received there, does not follow the rule of the folder around it. It needs the tag itself."
+msgstr ""
+"Một thư mục được gắn vào bên trong một thư mục có nhãn, chẳng hạn như bộ nhớ ngoài hoặc một liên kết chia sẻ nhận được tại đó, sẽ không tuân theo quy tắc thư mục bao quanh nó. Thư mục đó cần phải có chính nhãn đó."
+
+# DeepL
+#: js/admin.js:797
+msgid "A folder shared from another server"
+msgstr "Một thư mục được chia sẻ từ một máy chủ khác"
+
+# DeepL
+#: js/admin.js:800
+msgid "A folder that you cannot open in your Files"
+msgstr ""
+"Một thư mục mà bạn không thể mở trong phần \"Tệp\" của mình"
+
+# DeepL
+#: js/admin.js:35
+msgid ""
+"A name kept for small helper files, on a file too large for a helper file"
+msgstr ""
+"Một tên được giữ lại cho các tệp trợ giúp nhỏ, trên một tệp quá lớn để được coi là tệp trợ giúp"
+
+# DeepL
+#: lib/Controller/AdminController.php:755
+#, php-format
+msgid "A rule can exempt at most %s accounts."
+msgstr "Một quy tắc có thể miễn trừ tối đa %s tài khoản."
+
+# DeepL
+#: lib/Controller/AdminController.php:357
+msgid "A rule can only be put on a folder."
+msgstr ""
+"Một quy tắc chỉ có thể được áp dụng cho một thư mục."
+
+# DeepL
+#: templates/admin.php:20
+msgid ""
+"A rule decides which file types a folder accepts: only the types it lists, or anything but them. It checks the content of a file, not only its name, so a program renamed to \".pdf\" is caught. A rule either refuses such files and reports them, or only reports them."
+msgstr ""
+"Một quy tắc quyết định thư mục sẽ chấp nhận những loại tệp nào: chỉ các loại được liệt kê trong quy tắc, hoặc bất kỳ loại nào ngoại trừ những loại đó. Quy tắc này kiểm tra nội dung của tệp, không chỉ tên tệp, do đó một chương trình được đổi tên thành \".pdf\" cũng sẽ bị phát hiện. Quy tắc này có thể từ chối các tệp như vậy và báo cáo chúng, hoặc chỉ báo cáo chúng mà thôi."
+
+# DeepL
+#: lib/Controller/AdminController.php:631
+msgid "A rule either allows or bans the types it lists."
+msgstr ""
+"Một quy tắc sẽ cho phép hoặc cấm các loại tệp được liệt kê trong đó."
+
+# DeepL
+#: lib/Controller/AdminController.php:634
+msgid "A rule either refuses and reports, or only reports."
+msgstr ""
+"Một quy tắc có thể từ chối và báo cáo, hoặc chỉ báo cáo."
+
+# DeepL
+#: lib/Controller/AdminController.php:628
+msgid "A rule needs a name of at most 200 characters."
+msgstr "Một quy tắc cần có tên dài tối đa 200 ký tự."
+
+# DeepL
+#: lib/Controller/AdminController.php:678
+msgid ""
+"A rule needs a restricted tag: visible to users, assignable by administrators only."
+msgstr ""
+"Một quy tắc cần có nhãn \"hạn chế\": hiển thị cho người dùng, nhưng chỉ quản trị viên mới có thể gán."
+
+# DeepL
+#: lib/Controller/AdminController.php:654
+msgid "A rule needs at least one file type or extension."
+msgstr ""
+"Một quy tắc cần có ít nhất một loại tệp hoặc phần mở rộng tệp."
+
+# DeepL
+#: templates/admin.php:23
+msgid ""
+"A rule reaches a folder through a tag that only administrators can assign. Add a folder to a rule in the list below, or give the folder the rule's tag in Files. The rule covers the folder and everything below it, also what other users write through a share of it."
+msgstr ""
+"Một quy tắc được áp dụng cho một thư mục thông qua một nhãn mà chỉ quản trị viên mới có thể gán. Bạn có thể thêm thư mục vào quy tắc trong danh sách bên dưới, hoặc gán nhãn của quy tắc đó cho thư mục trong phần \"Tệp\". Quy tắc này áp dụng cho thư mục đó và tất cả các thư mục con bên trong, cũng như các tệp mà người dùng khác tải lên thông qua liên kết chia sẻ của thư mục đó."
+
+# DeepL
+#: templates/admin.php:33
+msgid ""
+"A tag whose name contains a comma cannot be given this way. A tag given on the command line can take up to a minute to have an effect."
+msgstr ""
+"Không thể đặt tên nhãn có chứa dấu phẩy theo cách này. Một nhãn được chỉ định trên dòng lệnh có thể mất đến một phút để có hiệu lực."
+
+# DeepL
+#: js/admin.js:293
+msgid "Accepts anything but: {types}"
+msgstr "Chấp nhận mọi thứ trừ: {types}"
+
+# DeepL
+#: js/admin.js:293
+msgid "Accepts only: {types}"
+msgstr "Chỉ chấp nhận: {types}"
+
+# DeepL
+#: js/admin.js:774
+msgid "Actions"
+msgstr "Các thao tác"
+
+# DeepL
+#. a button that opens a dialog to choose one of the user's folders for the rule
+#: js/admin.js:738
+msgid "Add a folder…"
+msgstr "Thêm thư mục…"
+
+# DeepL
+#. the label of a list in the section of reports: reports older than the chosen number of days are deleted automatically, once a day
+#: js/admin.js:1344
+msgid "Age limit for automatic deletion"
+msgstr "Giới hạn thời gian để xóa tự động"
+
+# DeepL
+#. the first choice of the list that chooses whose reports are shown: the reports of every rule
+#. a line of the question before reports are deleted: they are of every rule
+#: js/admin.js:1201 js/admin.js:1258
+msgid "All rules"
+msgstr "Tất cả các quy tắc"
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:144
+msgid "An If-Match header with the file's ETag is required."
+msgstr ""
+"Yêu cầu phải có tiêu đề If-Match kèm theo mã ETag của tệp."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:291
+#, php-format
+msgid "An old range ends after the end of the file, whose size is %s."
+msgstr ""
+"Một phạm vi cũ kết thúc sau khi kết thúc tệp, có kích thước là %s."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:225
+msgid "Another Compose of this file is running."
+msgstr "Một phiên bản Compose khác của tệp này đang chạy."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:217
+msgid "Another Compose of yours is running. Try again when it has finished."
+msgstr ""
+"Một phiên bản Compose khác của bạn đang chạy. Hãy thử lại khi quá trình đó hoàn tất."
+
+# DeepL
+#: lib/Controller/HashController.php:102
+msgid ""
+"Another Range hash request of yours is running. Try again when it has finished."
+msgstr ""
+"Một yêu cầu Range hash khác của bạn đang được xử lý. Vui lòng thử lại khi quá trình này hoàn tất."
+
+# DeepL
+#: lib/Controller/AdminController.php:191
+msgid "Another rule already uses this tag."
+msgstr "Một quy tắc khác đã sử dụng nhãn này."
+
+# DeepL
+#. an error when a folder rule is created; its tag in Files is named after the rule
+#: lib/Controller/AdminController.php:692
+msgid "Another tag already has this name: choose another name for the rule."
+msgstr ""
+"Đã có một nhãn khác mang tên này: hãy chọn một tên khác cho quy tắc."
+
+# DeepL
+#. a group of file types: compressed archives such as ZIP, RAR and 7z (not "files")
+#: lib/Filter/KindLabels.php:73
+msgid "Archives"
+msgstr "Tập tin nén"
+
+# Nextcloud core
+#: js/admin.js:1106
+msgid "Cancel"
+msgstr "Hủy"
+
+# DeepL
+#. asked before the age limit for automatic deletion of reports is changed so that kept reports are older than it; lines with the new limit and their number follow
+#: js/admin.js:1494
+msgid "Change the limit? The daily job will delete the older reports."
+msgstr ""
+"Thay đổi giới hạn? Tác vụ hàng ngày sẽ xóa các báo cáo cũ hơn."
+
+# DeepL
+#. the label of a checkbox: an option that is on when ticked; not a command
+#: js/admin.js:1088
+msgid "Check the content of files of the ticked types, not only their names"
+msgstr ""
+"Kiểm tra nội dung của các tệp thuộc các loại đã được chọn, không chỉ tên của chúng"
+
+# DeepL
+#. the label of a check box that chooses every report shown on this page of the list
+#: js/admin.js:1626
+msgid "Choose all reports on this page"
+msgstr "Chọn tất cả các báo cáo trên trang này"
+
+# DeepL
+#. how many reports are chosen in the list, for deletion
+#: js/admin.js:1301
+msgid "Chosen: {count}"
+msgstr "Đã chọn: {count}"
+
+# DeepL (the name: CircleTech and the translated description)
+#. App Store: name
+#: lib/Notification/Notifier.php:34 lib/Settings/Section.php:30 templates/admin.php:12 appinfo/info.xml
+msgid "CircleTech File Utils"
+msgstr "CircleTech – công cụ quản lý tệp"
+
+# DeepL
+#: js/admin.js:1580
+msgid "Clipboard not available, please copy manually"
+msgstr ""
+"Không có tính năng sao chép tự động, vui lòng sao chép thủ công"
+
+# DeepL
+#: js/admin.js:164 js/admin.js:900
+msgid "Close"
+msgstr "Đóng"
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:191
+msgid "Compose does not work in an end-to-end encrypted folder."
+msgstr ""
+"Tính năng Compose không hoạt động trong thư mục được mã hóa đầu cuối."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:186
+msgid "Compose does not work with server-side encryption."
+msgstr ""
+"Tính năng Compose không hoạt động với mã hóa phía máy chủ."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:183
+msgid "Compose needs file locking, which is off on this server."
+msgstr ""
+"Compose cần tính năng khóa tệp, nhưng tính năng này hiện đang bị tắt trên máy chủ này."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:200
+msgid "Compose needs the right to create and delete files in the folder."
+msgstr ""
+"Tính năng Compose cần quyền tạo và xóa tệp trong thư mục."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:164
+msgid "Compose needs the right to read and to change the file."
+msgstr "Compose cần quyền đọc và sửa đổi tệp."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:133 lib/Compose/ComposePlugin.php:138
+msgid "Compose works on files only."
+msgstr "Compose chỉ hoạt động trên các tệp."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:176
+msgid "Compose works on local storage only."
+msgstr "Compose chỉ hoạt động trên bộ nhớ cục bộ."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:179
+msgid ""
+"Compose writes a temporary file beside the file, which this server is set not to do."
+msgstr ""
+"Compose tạo một tệp tạm thời bên cạnh tệp gốc, nhưng máy chủ này được cấu hình để không thực hiện việc đó."
+
+# DeepL
+#. the label of a switch that turns a feature of the app on; before the colon, the feature's name
+#: js/admin.js:28
+msgid ""
+"Compose: a new version of a file from parts of the current one and a few uploaded bytes"
+msgstr ""
+"Compose: một phiên bản mới của tệp được tạo từ các phần của tệp hiện tại và một số byte đã tải lên"
+
+# DeepL
+#: lib/Filter/KindLabels.php:68
+msgid "Containers"
+msgstr "Container"
+
+# DeepL
+#: js/admin.js:708
+msgid ""
+"Content checked; a file the check cannot decide on is let through and reported."
+msgstr ""
+"Nội dung đã được kiểm tra; các tệp mà quá trình kiểm tra không thể xác định được sẽ được cho qua và báo cáo."
+
+# DeepL
+#: js/admin.js:707
+msgid "Content checked; a file the check cannot decide on is refused."
+msgstr ""
+"Nội dung đã được kiểm tra; tệp mà quá trình kiểm tra không thể xác định được sẽ bị từ chối."
+
+# DeepL
+#. told to screen readers once a command was copied to the clipboard
+#: js/admin.js:1585
+msgid "Copied"
+msgstr "Đã sao chép"
+
+# Nextcloud core
+#. the tooltip and the name of a button that copies a command to the clipboard
+#: js/admin.js:1563
+msgid "Copy"
+msgstr "Sao chép"
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:231
+msgid "Could not buffer the request body."
+msgstr "Không thể lưu trữ tạm thời nội dung yêu cầu."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:316
+msgid "Could not create the temporary file."
+msgstr "Không thể tạo tệp tạm thời."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:304
+msgid "Could not open the file."
+msgstr "Không thể mở tệp."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:355
+msgid "Could not replace the file with the new version."
+msgstr "Không thể thay thế tệp bằng phiên bản mới."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:326
+msgid "Could not write the new file."
+msgstr "Không thể ghi tệp mới."
+
+# DeepL
+#. a label in a rule's details, before when the rule was created
+#: js/admin.js:724
+msgid "Created"
+msgstr "Được tạo"
+
+# DeepL
+#. column heading of the table of folder rules: the administrator who created the rule
+#. a label in a rule's details, before the administrator who created the rule
+#: js/admin.js:365 js/admin.js:726
+msgid "Created by"
+msgstr "Tạo bởi"
+
+# DeepL
+#: lib/Filter/KindLabels.php:20
+msgid "CryptoCult container"
+msgstr "Container CryptoCult"
+
+# DeepL
+#. the last choice of the age-limit list when the limit stored on the server is not valid (set on the command line, and not a whole number of days from 0 to 36500); no report is deleted by age then
+#: js/admin.js:1413
+msgid "Custom: invalid value"
+msgstr "Tùy chỉnh: giá trị không hợp lệ"
+
+# DeepL
+#. the last choice of the age-limit list: a limit set on the server's command line that the list does not offer; {limit} is a number of days, as "45 days"
+#: js/admin.js:1416
+msgid "Custom: {limit}"
+msgstr "Tùy chỉnh: {limit}"
+
+# DeepL
+#. a button that deletes the whole rule
+#: js/admin.js:752
+msgid "Delete"
+msgstr "Xóa"
+
+# DeepL
+#. a button that deletes every report the list's filter (rule, date) matches, on every page
+#: js/admin.js:1366
+msgid "Delete all matching reports"
+msgstr "Xóa tất cả các báo cáo phù hợp"
+
+# DeepL
+#. asked before every report the list's filter matches is deleted; lines with their number, the rule and the date follow
+#: js/admin.js:1831
+msgid "Delete all reports that match?"
+msgstr "Xóa tất cả các báo cáo phù hợp?"
+
+# DeepL
+#. asked before every report of every rule is deleted, with no date; lines with their number and "All rules" follow
+#: js/admin.js:1829
+msgid "Delete all reports?"
+msgstr "Xóa tất cả các báo cáo?"
+
+# DeepL
+#. a button that deletes the reports chosen in the list
+#: js/admin.js:1686
+msgid "Delete the chosen reports"
+msgstr "Xóa các báo cáo đã chọn"
+
+# DeepL
+#. asked before the reports chosen in the list are deleted; a line with their number follows
+#: js/admin.js:1776
+msgid "Delete the chosen reports?"
+msgstr "Xóa các báo cáo đã chọn?"
+
+# DeepL
+#: js/admin.js:947
+msgid "Delete the rule \"{name}\"?"
+msgstr "Xóa quy tắc \"{name}\"?"
+
+# DeepL
+#: js/admin.js:948
+msgid ""
+"Delete the rule \"{name}\"? Its tag stays on the folders, without effect, until you remove it in Files."
+msgstr ""
+"Xóa quy tắc \"{name}\"? Nhãn của quy tắc này vẫn tồn tại trên các thư mục, nhưng không có tác dụng, cho đến khi bạn xóa nó trong phần \"Tệp\"."
+
+# DeepL
+#. a group in the list that chooses whose reports are shown: rules that were deleted but still have reports
+#: js/admin.js:1211
+msgid "Deleted rules"
+msgstr "Các quy tắc đã bị xóa"
+
+# DeepL
+#. shown while reports are being deleted, which can take a while for many
+#: js/admin.js:1740
+msgid "Deleting reports…"
+msgstr "Đang xóa các báo cáo…"
+
+# DeepL
+#. asked before the editor of a new rule closes with what was typed in it
+#: js/admin.js:524
+msgid "Discard the new rule?"
+msgstr "Bỏ quy tắc mới này?"
+
+# DeepL
+#. asked before a rule's editor closes with changes that were not saved
+#: js/admin.js:526
+msgid "Discard what you changed in the rule \"{name}\"?"
+msgstr ""
+"Bạn có muốn hủy bỏ những thay đổi đã thực hiện trong quy tắc \"{name}\" không?"
+
+# Nextcloud files
+#: lib/Filter/KindLabels.php:69
+msgid "Documents"
+msgstr "Tài liệu"
+
+# Nextcloud settings
+#: js/admin.js:749
+msgid "Edit"
+msgstr "Chỉnh sửa"
+
+# DeepL
+#. the heading of the form that changes a rule; not a command
+#: js/admin.js:1081
+msgid "Edit the rule \"{name}\""
+msgstr "Chỉnh sửa quy tắc \"{name}\""
+
+# DeepL
+#. an error: the date field holds a date that is not complete, or one before 1970; {field} is the field's label, "Made before"
+#: js/admin.js:1802
+msgid "Enter a whole date from 1970 on in \"{field}\", or empty the field."
+msgstr ""
+"Vui lòng nhập một ngày tháng đầy đủ từ năm 1970 trở đi vào trường {field}, hoặc để trống trường này."
+
+# DeepL
+#: lib/Filter/KindLabels.php:59
+msgid "Excel 2003 XML spreadsheet"
+msgstr "Bảng tính XML của Excel 2003"
+
+# DeepL
+#: lib/Filter/KindLabels.php:22
+msgid "Excel 2007 spreadsheet"
+msgstr "Bảng tính Excel 2007"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:25
+msgid "Excel spreadsheet"
+msgstr "Bảng tính Excel"
+
+# DeepL
+#: lib/Controller/AdminController.php:744 lib/Controller/AdminController.php:749
+msgid "Exempt accounts are given as a list of user ids."
+msgstr ""
+"Các tài khoản được miễn trừ được liệt kê dưới dạng danh sách các ID người dùng."
+
+# DeepL
+#. column heading of the table of folder rules: how many administrators the rule does not judge
+#. a heading: administrators whose writes the rule does not judge
+#: js/admin.js:361 js/admin.js:740 js/admin.js:1006
+msgid "Exempt administrators"
+msgstr "Quản trị viên được miễn trừ"
+
+# DeepL
+#. column heading: the path of the file
+#: js/admin.js:1649
+msgid "File"
+msgstr "Tệp"
+
+# DeepL
+#. column heading: the file type that the file's content has
+#: js/admin.js:1655
+msgid "File type by content"
+msgstr "Loại tệp theo nội dung"
+
+# DeepL
+#. column heading: the file type that the file's name (its extension) gives
+#: js/admin.js:1653
+msgid "File type by name"
+msgstr "Loại tệp theo tên"
+
+# DeepL
+#. the hint under the heading of the list of files that broke a rule; "loglevel" is the name of a setting, not translated
+#: templates/admin.php:55
+msgid ""
+"Files that broke a rule, newest first. Each report is also written to the Nextcloud log, unless its \"loglevel\" is set above warnings."
+msgstr ""
+"Các tệp vi phạm quy tắc, sắp xếp theo thứ tự từ mới nhất đến cũ nhất. Mỗi báo cáo cũng được ghi vào nhật ký Nextcloud, trừ khi \"loglevel\" của nó được đặt ở mức cao hơn cảnh báo."
+
+# DeepL
+#: js/admin.js:884
+msgid ""
+"Files whose names break this rule are marked. Files that are already here stay as they are."
+msgstr ""
+"Các tệp có tên vi phạm quy tắc này sẽ được đánh dấu. Các tệp đã có sẵn tại đây sẽ được giữ nguyên."
+
+# DeepL
+#: js/admin.js:883
+msgid ""
+"Files whose names break this rule are marked. The preview judges names only; an upload is checked by its content too. Files that are already here stay as they are."
+msgstr ""
+"Các tệp có tên vi phạm quy tắc này sẽ được đánh dấu. Chức năng xem trước chỉ đánh giá tên tệp; quá trình tải lên còn được kiểm tra dựa trên nội dung của tệp. Các tệp đã có sẵn trên máy chủ sẽ được giữ nguyên."
+
+# DeepL
+#. column heading: a folder that the rule covers, and where it is
+#: js/admin.js:773
+msgid "Folder"
+msgstr "Thư mục"
+
+# DeepL
+#. the label of a switch that turns a feature of the app on; the feature's name
+#: js/admin.js:22
+msgid "Folder file-type rules"
+msgstr "Quy tắc loại tệp trong thư mục"
+
+# Edited by hand, after DeepL
+#. App Store: summary
+#: appinfo/info.xml
+msgid ""
+"Folder file-type rules checked by content, and server-side helpers for large files"
+msgstr ""
+"Quy tắc loại tệp cho thư mục, kiểm tra theo nội dung, và công cụ phía máy chủ cho tệp lớn"
+
+# DeepL
+#: lib/Notification/Notifier.php:49
+#, php-format
+msgid "Folder rule \"%1$s\": files that break it were written to %2$s"
+msgstr ""
+"Quy tắc thư mục \"%1$s\": các tệp vi phạm quy tắc này đã được ghi vào %2$s"
+
+# DeepL
+#: lib/Notification/Notifier.php:50
+#, php-format
+msgid "Folder rule \"%1$s\": files that break it were written to %n folder"
+msgid_plural "Folder rule \"%1$s\": files that break it were written to %n folders"
+msgstr[0] ""
+"Quy tắc thư mục \"%1$s\": các tệp vi phạm quy tắc này đã được ghi vào %n thư mục"
+
+# DeepL
+#: templates/admin.php:18
+msgid "Folder rules"
+msgstr "Quy tắc thư mục"
+
+# DeepL
+#. the label of a switch that turns a feature of the app on; before the colon, the feature's name
+#: js/admin.js:24
+msgid "Folder tails: the last bytes of many files of a folder in one request"
+msgstr ""
+"Folder tails: các byte cuối cùng của nhiều tệp trong một thư mục trong một yêu cầu"
+
+# DeepL
+#. column heading of the table of folder rules: how many folders the rule covers
+#. a heading: the folders that the rule covers
+#: js/admin.js:359 js/admin.js:732
+msgid "Folders"
+msgstr "Thư mục"
+
+# DeepL
+#: lib/Filter/KindLabels.php:35
+msgid "GIF image"
+msgstr "Hình ảnh GIF"
+
+# DeepL
+#: lib/Filter/KindLabels.php:51
+msgid "GPX geographic data"
+msgstr "Dữ liệu địa lý GPX"
+
+# DeepL
+#: lib/Controller/AdminController.php:271 lib/Controller/AdminController.php:812
+msgid "Give \"enabled\" as true or false."
+msgstr "Đặt giá trị \"enabled\" là true hoặc false."
+
+# DeepL
+#. an error of the settings API; "ids", "maxId", "count", "ruleId" and "before" are names in the request, not translated
+#: lib/Controller/AdminController.php:513
+msgid "Give either \"ids\" or all of \"maxId\", \"count\", \"ruleId\" and \"before\"."
+msgstr ""
+"Hãy chỉ định \"ids\" hoặc tất cả các trường \"maxId\", \"count\", \"ruleId\" và \"before\"."
+
+# DeepL
+#: lib/Controller/AdminController.php:337
+msgid "Give the folder either by its path or by its file id."
+msgstr ""
+"Chỉ định thư mục bằng đường dẫn hoặc bằng ID tệp."
+
+# DeepL
+#: lib/Filter/KindLabels.php:44
+msgid "Gzip archive"
+msgstr "Tệp nén Gzip"
+
+# DeepL
+#: lib/Filter/KindLabels.php:38
+msgid "HEIC image"
+msgstr "Hình ảnh HEIC"
+
+# DeepL
+#: lib/Filter/KindLabels.php:54
+msgid "HTML document"
+msgstr "Tài liệu HTML"
+
+# DeepL
+#. a small heading above the steps that give a folder this rule's tag in the Files app
+#: js/admin.js:814
+msgid "How to use this rule"
+msgstr "Cách sử dụng quy tắc này"
+
+# Nextcloud lib
+#: lib/Filter/KindLabels.php:70
+msgid "Images"
+msgstr "Hình ảnh"
+
+# DeepL
+#. a hint under a list of administrators whose files the folder rule does not refuse; "Files" is the Nextcloud app
+#: js/admin.js:1009
+msgid ""
+"In Files in the browser, a message tells such an administrator when the rule would have refused a file."
+msgstr ""
+"Trong phần \"Files\" trên trình duyệt, một thông báo sẽ thông báo cho quản trị viên đó khi quy tắc lẽ ra đã từ chối một tệp."
+
+# DeepL
+#. {manage}, {apply} and {filter} are the names of a menu item, a button and a filter on the Files page, {tag} is the rule's tag as the Files page shows it; ⋯ is the menu button of the folder's row
+#: js/admin.js:817
+msgid ""
+"In Files: open the folder's menu (⋯), choose \"{manage}\", tick \"{tag}\" and choose \"{apply}\". This needs the right to change the folder. The \"{filter}\" filter above the list of files only shows tagged files; it does not tag them."
+msgstr ""
+"Trong phần Tệp: mở menu của thư mục (⋯), chọn “{manage}”, đánh dấu vào “{tag}” và chọn “{apply}”. Thao tác này yêu cầu quyền thay đổi thư mục. Bộ lọc “{filter}” phía trên danh sách tệp chỉ hiển thị các tệp đã được gắn nhãn; nó không gắn nhãn cho các tệp đó."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:500
+msgid "In X-CFU-Compose, a range ends before it starts."
+msgstr ""
+"Trong trường X-CFU-Compose, phạm vi kết thúc trước khi bắt đầu."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:499
+#, php-format
+msgid "In X-CFU-Compose, each range must read %1$s or %2$s."
+msgstr ""
+"Trong X-CFU-Compose, mỗi phạm vi phải có dạng %1$s hoặc %2$s."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:503
+msgid "In X-CFU-Compose, the new ranges must cover the body exactly."
+msgstr ""
+"Trong trường X-CFU-Compose, các khoảng giá trị mới phải bao phủ chính xác nội dung của phần thân tin nhắn."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:502
+msgid ""
+"In X-CFU-Compose, the new ranges must take the body in order, without gaps."
+msgstr ""
+"Trong trường X-CFU-Compose, các phạm vi mới phải chứa nội dung theo thứ tự, không được có khoảng trống."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:501
+msgid ""
+"In X-CFU-Compose, the old ranges must be ascending and must not overlap."
+msgstr ""
+"Trong trường X-CFU-Compose, các khoảng giá trị cũ phải được sắp xếp theo thứ tự tăng dần và không được trùng lặp."
+
+# DeepL
+#: templates/admin.php:42
+msgid ""
+"It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only."
+msgstr ""
+"Ứng dụng này phát hiện các tệp bị gắn nhãn sai, chứ không phải dựa trên ý định: một người dùng cố tình ngụy trang tệp, ví dụ bằng cách thêm các phần của định dạng khác vào tệp lưu trữ, có thể vượt qua lệnh cấm. Các định dạng tệp mà ứng dụng không nhận diện được sẽ chỉ được đánh giá dựa trên tên của chúng."
+
+# DeepL
+#: templates/admin.php:40
+msgid ""
+"It does not check files that are already in the folder when the rule is made or the folder is tagged."
+msgstr ""
+"Ứng dụng không kiểm tra các tệp đã có sẵn trong thư mục khi quy tắc được tạo hoặc khi thư mục được gắn nhãn."
+
+# DeepL
+#: templates/admin.php:41
+msgid ""
+"It does not look inside archives: a ZIP file is judged as a ZIP file, whatever it holds."
+msgstr ""
+"Ứng dụng không kiểm tra nội dung bên trong các tệp lưu trữ: một tệp ZIP sẽ được xác định là tệp ZIP, bất kể nó chứa gì bên trong."
+
+# DeepL
+#: js/admin.js:34
+msgid "Its content could not be checked"
+msgstr "Nội dung của nó không thể được kiểm tra"
+
+# DeepL
+#: js/admin.js:33
+msgid "Its content does not fit the rule"
+msgstr "Nội dung của nó không tuân thủ quy tắc"
+
+# DeepL
+#. beside a file in the preview of a folder: the file's name breaks the rule, and the rule only reports such files
+#: js/admin.js:879
+msgid ""
+"Its name breaks the rule: the rule would let an upload of it through and report it"
+msgstr ""
+"Tên của tệp này vi phạm quy tắc: quy tắc sẽ cho phép tải lên tệp này và báo cáo nó"
+
+# DeepL
+#. beside a file in the preview of a folder: the file's name breaks the rule, and the rule refuses such files
+#: js/admin.js:877
+msgid "Its name breaks the rule: the rule would refuse an upload of it"
+msgstr ""
+"Tên của tệp này vi phạm quy tắc: quy tắc sẽ từ chối việc tải lên tệp này"
+
+# DeepL
+#: js/admin.js:32
+msgid "Its type is not accepted here (judged by its name)"
+msgstr ""
+"Loại tệp này không được chấp nhận tại đây (dựa trên tên của nó)"
+
+# DeepL
+#: lib/Filter/KindLabels.php:33
+msgid "JPEG image"
+msgstr "Hình ảnh JPEG"
+
+# DeepL
+#: js/admin.js:705
+msgid "Judged by names only."
+msgstr "Chỉ đánh giá dựa trên tên gọi."
+
+# DeepL
+#: lib/Filter/KindLabels.php:50
+msgid "KML geographic data"
+msgstr "Dữ liệu địa lý KML"
+
+# DeepL
+#. the label of a switch: an option that is on when switched on; not a command
+#: js/admin.js:186
+msgid ""
+"Keep the previous content of a file as a version when Compose replaces it, as an upload does"
+msgstr ""
+"Giữ lại nội dung trước đó của tệp dưới dạng một phiên bản khi Compose thay thế nó, giống như khi tải lên"
+
+# DeepL
+#. column heading of the table of folder rules: when the rule was last changed, and by whom
+#: js/admin.js:367 js/admin.js:730
+msgid "Last changed"
+msgstr "Lần sửa đổi gần nhất"
+
+# DeepL
+#. the label of a text field with one file name pattern per line, such as "~$*" for Office's lock files
+#: js/admin.js:1092
+msgid ""
+"Lock and temporary files that the folder takes even when it accepts only some types: one name pattern per line, where * stands for any text. A pattern ending in * still needs an extension the rule accepts. Such a file passes when its content is of an accepted type, or of no type the app knows and at most 1 MB."
+msgstr ""
+"Các tệp khóa và tệp tạm thời mà thư mục chấp nhận ngay cả khi nó chỉ chấp nhận một số loại nhất định: mỗi dòng chứa một mẫu tên tệp, trong đó * đại diện cho bất kỳ văn bản nào. Một mẫu kết thúc bằng * vẫn cần có phần mở rộng mà quy tắc chấp nhận. Tệp như vậy sẽ được chấp nhận nếu nội dung của nó thuộc loại được chấp nhận, hoặc không thuộc bất kỳ loại nào mà ứng dụng nhận biết và có kích thước tối đa 1 MB."
+
+# DeepL
+#. the label of a date: only reports made before that day are shown (and deleted)
+#. an error: the date field holds a date that is not complete, or one before 1970; {field} is the field's label, "Made before"
+#: js/admin.js:1363 js/admin.js:1802
+msgid "Made before"
+msgstr "Được tạo trước"
+
+# DeepL
+#. a line of the question before reports are deleted: only those made before that day; the day's own reports stay
+#: js/admin.js:1837
+msgid "Made before: {date} (reports made that day stay)"
+msgstr ""
+"Được tạo trước: {date} (các báo cáo được tạo vào chính ngày đó vẫn được giữ lại)"
+
+# DeepL
+#: lib/Filter/KindLabels.php:24
+msgid "Microsoft Word document"
+msgstr "Tài liệu Microsoft Word"
+
+# DeepL
+#: lib/Filter/KindLabels.php:60
+msgid "Microsoft compound file"
+msgstr "Tệp hỗn hợp của Microsoft"
+
+# DeepL
+#. column heading of the table of folder rules: what the rule does with a file that breaks it (it refuses and reports it, or it only reports it)
+#: js/admin.js:357
+msgid "Mode"
+msgstr "Chế độ"
+
+# DeepL
+#. column heading: when a file was last changed
+#: js/admin.js:892
+msgid "Modified"
+msgstr "Đã sửa đổi"
+
+# DeepL
+#. the label of a text field; extensions are file name extensions such as "pdf"
+#: js/admin.js:1086
+msgid "More file extensions, judged by the name only (separated by commas)"
+msgstr ""
+"Các phần mở rộng tệp khác, được xác định chỉ dựa trên tên (cách nhau bằng dấu phẩy)"
+
+# DeepL
+#. an error after the question before reports are deleted: more reports matched by then than the question counted
+#: lib/Controller/AdminController.php:547
+msgid ""
+"More reports match now than when you were asked. Nothing was deleted; please try again."
+msgstr ""
+"Hiện tại có nhiều báo cáo khớp hơn so với thời điểm bạn được hỏi. Không có báo cáo nào bị xóa; vui lòng thử lại."
+
+# Nextcloud files
+#. column heading: the name of a file or folder
+#: js/admin.js:888 js/admin.js:1082
+msgid "Name"
+msgstr "Tên"
+
+# DeepL
+#. a line of that question: the new age limit, as "7 days"
+#: js/admin.js:1496
+msgid "New limit: {limit}"
+msgstr "Giới hạn mới: {limit}"
+
+# DeepL
+#. the heading of the form that changes a rule; not a command
+#: js/admin.js:689 js/admin.js:1081
+msgid "New rule"
+msgstr "Quy tắc mới"
+
+# DeepL
+#. a button that pages back to the newer reports in the list
+#: js/admin.js:1679
+msgid "Newer reports"
+msgstr "Các báo cáo mới hơn"
+
+# DeepL
+#: lib/Controller/HashController.php:155
+msgid "Nextcloud lists this file, but its storage does not have it."
+msgstr ""
+"Nextcloud liệt kê tệp này, nhưng kho lưu trữ của nó không chứa tệp đó."
+
+# DeepL
+#: js/admin.js:829
+msgid "Nextcloud's folder dialog is not available on this page."
+msgstr ""
+"Hộp thoại thư mục của Nextcloud không khả dụng trên trang này."
+
+# DeepL
+#: js/admin.js:735
+msgid "No folder has this rule yet."
+msgstr "Hiện chưa có thư mục nào áp dụng quy tắc thư mục này."
+
+# DeepL
+#: js/admin.js:840
+msgid ""
+"No folder was chosen: open a folder in the dialog, then choose it. This page does not put a rule on the whole of your files."
+msgstr ""
+"Chưa chọn thư mục nào: hãy mở một thư mục trong hộp thoại, sau đó chọn thư mục đó. Trang này không áp dụng quy tắc cho toàn bộ các tệp của bạn."
+
+# DeepL
+#. a choice of the age limit for automatic deletion of reports: reports stay until an administrator deletes them
+#: js/admin.js:1387
+msgid "No limit"
+msgstr "Không có giới hạn"
+
+# DeepL
+#. there was nothing to delete: no report matches the list's filter
+#: js/admin.js:1821
+msgid "No report matches."
+msgstr "Không có báo cáo nào khớp."
+
+# DeepL
+#. the list of reports is empty: no file broke a rule, or the reports were deleted, or none match the filter
+#: js/admin.js:1691
+msgid "No reports."
+msgstr "Không có báo cáo."
+
+# DeepL
+#: js/admin.js:329
+msgid "No rules yet."
+msgstr "Chưa có quy tắc nào."
+
+# DeepL
+#: lib/Controller/AdminController.php:710
+msgid "No such rule."
+msgstr "Không có quy tắc nào như vậy."
+
+# DeepL
+#. an error of the API: no tag in Nextcloud has the id given
+#: lib/Controller/AdminController.php:675 lib/Controller/SandboxController.php:60
+msgid "No such tag."
+msgstr "Không có nhãn nào như vậy."
+
+# DeepL
+#. under the heading "Exempt administrators": no administrator is exempt from this rule
+#: js/admin.js:743
+msgid "None"
+msgstr "Không có"
+
+# DeepL
+#: lib/Controller/AdminController.php:649
+#, php-format
+msgid "Not a file extension: %s"
+msgstr "Không phải là phần mở rộng tệp: %s"
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:296
+msgid "Not enough free space for the new file."
+msgstr "Không đủ dung lượng trống cho tệp mới."
+
+# DeepL
+#. in the column "Created by", for a rule made before the app recorded who made it
+#. in a rule's details after "Created by", for a rule made before the app recorded who made it
+#: js/admin.js:450 js/admin.js:729
+msgid "Not recorded"
+msgstr "Chưa được ghi lại"
+
+# DeepL
+#. the outcome of a file that broke a rule: refused, or not refused
+#: js/admin.js:1675
+msgid "Not refused"
+msgstr "Không bị từ chối"
+
+# DeepL
+#. the outcome of a file that broke a rule: it was not refused; after the colon, why
+#: js/admin.js:45
+msgid ""
+"Not refused: an existing file was overwritten in place, and removing the file would lose it"
+msgstr ""
+"Không bị từ chối: một tệp hiện có đã bị ghi đè tại chỗ, và việc xóa tệp đó sẽ làm mất tệp đó"
+
+# DeepL
+#. the outcome of a file that broke a rule: it was not refused; after the colon, why
+#: js/admin.js:43
+msgid "Not refused: the rule lets such files through"
+msgstr ""
+"Không bị từ chối: quy tắc cho phép các tệp như vậy đi qua"
+
+# DeepL
+#. the outcome of a file that broke a rule: it was not refused; after the colon, why
+#: js/admin.js:41
+msgid "Not refused: the rule only reports"
+msgstr "Không bị từ chối: quy tắc chỉ báo cáo"
+
+# DeepL
+#. the outcome of a file that broke a rule: it was not refused; after the colon, why
+#: js/admin.js:47
+msgid ""
+"Not refused: the storage writes in place, and removing the file would lose it"
+msgstr ""
+"Không bị từ chối: hệ thống lưu trữ ghi đè tại chỗ, và việc xóa tệp sẽ dẫn đến mất dữ liệu"
+
+# DeepL
+#. the outcome of a file that broke a rule: it was not refused; after the colon, why
+#: js/admin.js:49
+msgid "Not refused: too many files were moved in at once to check them all"
+msgstr ""
+"Không bị từ chối: có quá nhiều tệp được di chuyển vào cùng lúc để có thể kiểm tra tất cả"
+
+# DeepL
+#. below a list: how many more items there are that the list does not show
+#: js/admin.js:768
+msgid "Not shown: more than {count}"
+msgstr "Không hiển thị: hơn {count}"
+
+# DeepL
+#. below a list: how many more items there are that the list does not show
+#: js/admin.js:768 js/admin.js:907
+msgid "Not shown: {count}"
+msgstr "Không hiển thị: {count}"
+
+# DeepL
+#: lib/Controller/HashController.php:91 lib/Controller/TailsController.php:205
+msgid "Nothing at this path."
+msgstr "Không có gì tại đường dẫn này."
+
+# DeepL
+#. the label of a switch: an option that is on when switched on; not a command
+#: js/admin.js:189
+msgid ""
+"Notify administrators of files that break a rule (at most once an hour per rule)"
+msgstr ""
+"Thông báo cho quản trị viên về các tệp vi phạm quy tắc (tối đa một lần mỗi giờ cho mỗi quy tắc)"
+
+# DeepL
+#: lib/Filter/KindLabels.php:30
+msgid "ODG drawing"
+msgstr "Bản vẽ ODG"
+
+# DeepL
+#: lib/Filter/KindLabels.php:29
+msgid "ODP presentation"
+msgstr "Bài thuyết trình ODP"
+
+# DeepL
+#: lib/Filter/KindLabels.php:28
+msgid "ODS spreadsheet"
+msgstr "Bảng tính ODS"
+
+# DeepL
+#: lib/Filter/KindLabels.php:27
+msgid "ODT document"
+msgstr "Tài liệu ODT"
+
+# DeepL
+#. a button that pages on to the older reports in the list
+#: js/admin.js:1682
+msgid "Older reports"
+msgstr "Các báo cáo cũ hơn"
+
+# DeepL
+#. column heading of the table of folder rules: whether the rule is switched on; the column holds a switch per rule
+#: js/admin.js:369
+msgid "On"
+msgstr "Bật"
+
+# DeepL
+#: templates/admin.php:47
+msgid ""
+"On object storage, an existing file that is overwritten by an upload in pieces is judged by its name only: its new content is neither refused nor reported. Nextcloud takes large files in pieces this way when it has a distributed cache."
+msgstr ""
+"Trên hệ thống lưu trữ đối tượng, một tệp hiện có bị ghi đè bởi một tệp được tải lên theo từng phần sẽ chỉ được đánh giá dựa trên tên của nó: nội dung mới của tệp đó sẽ không bị từ chối cũng như không bị báo cáo. Nextcloud xử lý các tệp lớn theo từng phần theo cách này khi hệ thống có bộ nhớ đệm phân tán."
+
+# DeepL
+#: templates/admin.php:29
+msgid ""
+"On the server's command line, the rule's tag can be given to any folder, with the tag's name exactly as the rule shows it:"
+msgstr ""
+"Trên dòng lệnh của máy chủ, nhãn quy tắc có thể được gán cho bất kỳ thư mục nào, với tên nhãn phải chính xác như cách quy tắc hiển thị:"
+
+# DeepL
+#: lib/Controller/AdminController.php:763
+#, php-format
+msgid "Only an administrator can be exempt from a rule: %s"
+msgstr ""
+"Chỉ quản trị viên mới có thể được miễn trừ khỏi quy tắc: %s"
+
+# DeepL
+#. what the rule does with a file that breaks it (it refuses and reports it, or it only reports it); not a command
+#: js/admin.js:374
+msgid "Only reports"
+msgstr "Chỉ báo cáo"
+
+# DeepL
+#: js/admin.js:1011
+msgid "Only the first {count} administrators are listed here."
+msgstr "Chỉ liệt kê {count} quản trị viên đầu tiên tại đây."
+
+# DeepL
+#. a link that opens the folder on Nextcloud's Files page
+#: js/admin.js:910
+msgid "Open in Files"
+msgstr "Mở trong \"Tệp\""
+
+# DeepL
+#: lib/Filter/KindLabels.php:56
+msgid "OpenDocument file"
+msgstr "Tệp OpenDocument"
+
+# DeepL
+#: js/admin.js:1656
+msgid "Outcome"
+msgstr "Kết quả"
+
+# Nextcloud core
+#: lib/Filter/KindLabels.php:32
+msgid "PDF document"
+msgstr "Tài liệu PDF"
+
+# DeepL
+#: lib/Filter/KindLabels.php:34
+msgid "PNG image"
+msgstr "Hình ảnh PNG"
+
+# DeepL
+#: lib/Filter/KindLabels.php:23
+msgid "PowerPoint 2007 presentation"
+msgstr "Bản trình bày PowerPoint 2007"
+
+# DeepL
+#: lib/Filter/KindLabels.php:26
+msgid "PowerPoint presentation"
+msgstr "Bài thuyết trình PowerPoint"
+
+# DeepL
+#. a button that shows the files of this folder and which of them break the rule
+#: js/admin.js:763
+msgid "Preview"
+msgstr "Xem trước"
+
+# DeepL
+#. the heading of the preview; {folder} is the folder's path, {name} the rule's name
+#: js/admin.js:903
+msgid "Preview of \"{folder}\" under the rule \"{name}\""
+msgstr "Xem trước \"{folder}\" theo quy tắc \"{name}\""
+
+# DeepL
+#. column heading: what was wrong with the file (a noun)
+#: js/admin.js:1651
+msgid "Problem"
+msgstr "Vấn đề"
+
+# DeepL
+#: lib/Filter/KindLabels.php:71
+msgid "Programs"
+msgstr "Chương trình"
+
+# DeepL
+#: lib/Filter/KindLabels.php:43
+msgid "RAR archive"
+msgstr "Tệp lưu trữ RAR"
+
+# DeepL
+#. the label of a switch that turns a feature of the app on; before the colon, the feature's name
+#: js/admin.js:26
+msgid "Range hash: the server computes the hash of a byte range of a file"
+msgstr ""
+"Range hash (băm phạm vi): máy chủ tính toán băm của một phạm vi byte trong tệp"
+
+# DeepL
+#. a button beside the heading "Reports": reads the list of reports from the server again (a verb)
+#: js/admin.js:1372
+msgid "Refresh"
+msgstr "Làm mới"
+
+# DeepL
+#. shown after the button "Refresh" was used: when the list of reports was read from the server; {time} is a time of day
+#: js/admin.js:1721
+msgid "Refreshed at {time}."
+msgstr "Đã làm mới vào lúc {time}."
+
+# DeepL
+#. the label of a checkbox: an option that is on when ticked; not a command
+#: js/admin.js:1090
+msgid ""
+"Refuse a file whose content the check cannot decide on (otherwise it is let through and reported)"
+msgstr ""
+"Từ chối tệp có nội dung mà hệ thống không thể xác định được (nếu không, tệp đó sẽ được cho qua và được báo cáo)"
+
+# DeepL
+#. the outcome of a file that broke a rule: refused, or not refused
+#: js/admin.js:1675
+msgid "Refused"
+msgstr "Bị từ chối"
+
+# DeepL
+#. what the rule does with a file that breaks it (it refuses and reports it, or it only reports it); not a command
+#: js/admin.js:374
+msgid "Refuses and reports"
+msgstr "Từ chối và báo cáo"
+
+# DeepL
+#: js/admin.js:1001
+msgid "Remove from the list"
+msgstr "Xóa khỏi danh sách"
+
+# DeepL
+#. a button that takes this folder out of the rule; the folder itself stays
+#: js/admin.js:765
+msgid "Remove from the rule"
+msgstr "Loại bỏ khỏi quy tắc"
+
+# Edited by hand, after DeepL
+#. asked before a single file is taken out of a rule; {path} is the file, {rule} the rule's name
+#: js/admin.js:927
+msgid "Remove the file \"{path}\" from the rule \"{rule}\"?"
+msgstr "Loại bỏ tệp \"{path}\" khỏi quy tắc \"{rule}\"?"
+
+# DeepL
+#. asked before a folder is taken out of a rule; {path} is the folder, {rule} the rule's name
+#: js/admin.js:925
+msgid "Remove the folder \"{path}\" from the rule \"{rule}\"?"
+msgstr "Loại bỏ thư mục \"{path}\" khỏi quy tắc \"{rule}\"?"
+
+# Edited by hand, after DeepL
+#. asked before a file whose path the page cannot show (shared from another server, or not in the administrator's files) is taken out of a rule
+#: js/admin.js:932
+msgid "Remove this file from the rule \"{rule}\"?"
+msgstr "Loại bỏ tệp này khỏi quy tắc \"{rule}\"?"
+
+# Edited by hand, after DeepL
+#. asked before a folder whose path the page cannot show (shared from another server, or not in the administrator's files) is taken out of a rule
+#: js/admin.js:930
+msgid "Remove this folder from the rule \"{rule}\"?"
+msgstr "Loại bỏ thư mục này khỏi quy tắc \"{rule}\"?"
+
+# DeepL
+#. column heading of the table of folder rules: how many reports of files that broke the rule are kept (within the age limit; an administrator may have deleted some)
+#. a heading: the list of files that broke a rule
+#: js/admin.js:363 templates/admin.php:53
+msgid "Reports"
+msgstr "Báo cáo"
+
+# DeepL
+#. what a deletion did: how many reports it deleted
+#: js/admin.js:1765
+msgid "Reports deleted: {count}."
+msgstr "Số báo cáo đã xóa: {count}."
+
+# DeepL
+#. a line of the question before reports are deleted: how many
+#: js/admin.js:1497 js/admin.js:1778 js/admin.js:1832
+msgid "Reports: {count}"
+msgstr "Báo cáo: {count}"
+
+# DeepL
+#: lib/Filter/KindLabels.php:31
+msgid "Rich Text document"
+msgstr "Tài liệu văn bản định dạng phong phú"
+
+# DeepL
+#. column heading of the table of folder rules: the rule's name
+#. column heading: what the rule says of the file
+#. the label of a list to choose which folder rule's reports are shown
+#. column heading: the folder rule the file broke
+#: js/admin.js:355 js/admin.js:894 js/admin.js:1360 js/admin.js:1645
+msgid "Rule"
+msgstr "Quy tắc"
+
+# DeepL
+#. a line of the question before reports are deleted: they are of every rule
+#. a line of the question before reports are deleted: the rule whose reports they are
+#: js/admin.js:1258 js/admin.js:1263
+msgid "Rule: {rule}"
+msgstr "Quy tắc: {rule}"
+
+# DeepL
+#. a line of the question before reports are deleted: the rule whose reports they are, deleted since
+#: js/admin.js:1267
+msgid "Rule: {rule} (deleted)"
+msgstr "Quy tắc: {rule} (đã bị xóa)"
+
+# DeepL
+#: lib/Filter/KindLabels.php:47
+msgid "SVG image"
+msgstr "Hình ảnh SVG"
+
+# DeepL
+#. on the settings page; Kraken is an administration tool; "Files" is Nextcloud's Files app
+#: js/admin.js:219
+msgid ""
+"Sandbox tag (Kraken): \"{tag}\". In the Team folders that carry it, Files warns that everything can be deleted for good."
+msgstr ""
+"Nhãn Sandbox (Kraken): \"{tag}\". Trong các thư mục Nhóm có nhãn này, ứng dụng Files sẽ cảnh báo rằng mọi nội dung đều có thể bị xóa vĩnh viễn."
+
+# Nextcloud settings
+#. a button that saves the age limit chosen in the list before it
+#: js/admin.js:1098 js/admin.js:1348
+msgid "Save"
+msgstr "Lưu"
+
+# Nextcloud settings
+#. shown beside the Save button once the age limit was saved
+#: js/admin.js:1441
+msgid "Saved"
+msgstr "Đã lưu"
+
+# DeepL
+#. the tooltip of a number of reports: a click shows them in the list of reports below
+#: js/admin.js:480
+msgid "Show the reports of this rule"
+msgstr "Hiển thị các báo cáo của quy tắc này"
+
+# DeepL
+#. column heading: the size of a file
+#: js/admin.js:890
+msgid "Size"
+msgstr "Kích thước"
+
+# DeepL
+#. asked before a rule is switched off; {name} is the rule's name
+#: js/admin.js:598 js/admin.js:1136
+msgid ""
+"Switch off the rule \"{name}\"? Files in its folders will be neither refused nor reported until it is switched on again."
+msgstr ""
+"Tắt quy tắc “{name}”? Các tệp trong các thư mục của quy tắc này sẽ không bị từ chối cũng như không bị báo cáo cho đến khi quy tắc được bật lại."
+
+# DeepL
+#. under a rule's name in the table of folder rules: the rule is switched off
+#. the tooltip of a rule's switch: the rule is switched on, or it is switched off
+#: js/admin.js:464 js/admin.js:495
+msgid "Switched off"
+msgstr "Đã tắt"
+
+# DeepL
+#. at the top of a switched-off rule's details and of its folder preview
+#: js/admin.js:699
+msgid ""
+"Switched off: this rule judges and reports nothing until it is switched on again."
+msgstr ""
+"Đã tắt: quy tắc này sẽ không đánh giá và báo cáo bất kỳ điều gì cho đến khi được bật lại."
+
+# DeepL
+#. the tooltip of a rule's switch: the rule is switched on, or it is switched off
+#: js/admin.js:495
+msgid "Switched on"
+msgstr "Đã bật"
+
+# DeepL
+#. the label of a checkbox: an option that is on when ticked; not a command
+#: js/admin.js:1095
+msgid "Switched on: the rule judges what is written into its folders"
+msgstr ""
+"Đã bật: quy tắc sẽ đánh giá nội dung được ghi vào các thư mục của nó"
+
+# DeepL
+#: lib/Filter/KindLabels.php:37
+msgid "TIFF image"
+msgstr "Hình ảnh TIFF"
+
+# DeepL
+#. in the column "Folders": the rule's tag was deleted in Nextcloud, so the rule covers no folder
+#: js/admin.js:468
+msgid "Tag deleted"
+msgstr "Nhãn đã bị xóa"
+
+# DeepL
+#. "Files" is the name of Nextcloud's Files app
+#: js/admin.js:721
+msgid "Tag in Files: {tag}"
+msgstr "Nhãn trong Files: {tag}"
+
+# DeepL
+#: lib/Filter/KindLabels.php:45
+msgid "Tar archive"
+msgstr "Tệp lưu trữ Tar"
+
+# DeepL
+#: js/admin.js:227
+msgid "The Sandbox tag \"{tag}\" has no effect while groups may assign it."
+msgstr ""
+"Nhãn Sandbox \"{tag}\" không có tác dụng, mặc dù các nhóm có thể gán nhãn này."
+
+# DeepL
+#: js/admin.js:230
+msgid ""
+"The Sandbox tag \"{tag}\" has no effect while users may assign it or cannot see it."
+msgstr ""
+"Nhãn Sandbox \"{tag}\" không có tác dụng trong khi người dùng có thể gán nó hoặc không thể nhìn thấy nó."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:497
+msgid "The X-CFU-Compose header is empty or too long."
+msgstr "Tiêu đề X-CFU-Compose trống hoặc quá dài."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:498
+#, php-format
+msgid "The X-CFU-Compose header may list at most %n range."
+msgid_plural "The X-CFU-Compose header may list at most %n ranges."
+msgstr[0] "Tiêu đề X-CFU-Compose có thể liệt kê tối đa %n phạm vi."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:128
+msgid "The administrator has switched Compose off."
+msgstr "Quản trị viên đã tắt tính năng Compose."
+
+# DeepL
+#: lib/Controller/TailsController.php:81
+msgid "The administrator has switched Folder tails off."
+msgstr "Quản trị viên đã tắt tính năng Folder tails."
+
+# DeepL
+#: lib/Controller/HashController.php:73
+msgid "The administrator has switched Range hash off."
+msgstr "Quản trị viên đã tắt tính năng Range hash."
+
+# DeepL
+#. shown under the age-limit list when the limit stored on the server is not valid (set on the server's command line); {max} is 36500, the highest limit, written as a number
+#: js/admin.js:1426
+msgid ""
+"The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age."
+msgstr ""
+"Giới hạn thời gian lưu trữ trên máy chủ không phải là số nguyên ngày trong khoảng từ 0 đến {max}, do đó tác vụ hàng ngày sẽ không xóa bất kỳ báo cáo nào dựa trên thời gian lưu trữ."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:154
+#, php-format
+msgid "The body may hold at most %n byte."
+msgid_plural "The body may hold at most %n bytes."
+msgstr[0] "Nội dung thông báo có thể chứa tối đa %n byte."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:236
+#, php-format
+msgid "The body's length (%1$s) is not the one Content-Length gives (%2$s)."
+msgstr ""
+"Độ dài nội dung (%1$s) không khớp với giá trị được chỉ định bởi trường Content-Length (%2$s)."
+
+# DeepL
+#: lib/Controller/TailsController.php:87
+msgid ""
+"The extension must be 1 to 32 letters, digits, \"_\" or \"-\", without the dot."
+msgstr ""
+"Phần mở rộng phải có độ dài từ 1 đến 32 ký tự, bao gồm chữ cái, số, \"_\" hoặc \"-\", không bao gồm dấu chấm."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:382 lib/Compose/ComposePlugin.php:462 lib/Controller/HashController.php:162 lib/Controller/HashController.php:166
+msgid "The file changed while it was being read."
+msgstr "Tệp đã thay đổi trong khi đang được đọc."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:311
+msgid "The file could not be read to its end; it may have changed."
+msgstr ""
+"Không thể đọc tệp đến hết; tệp có thể đã bị thay đổi."
+
+# DeepL
+#: lib/Controller/HashController.php:135
+msgid "The file could not be read."
+msgstr "Không thể đọc tệp."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:284
+msgid "The file has changed since you read its ETag."
+msgstr "Tệp đã thay đổi kể từ khi bạn đọc mã ETag của nó."
+
+# DeepL
+#: lib/Controller/HashController.php:118 lib/Controller/HashController.php:164
+msgid "The file is being changed. Try again later."
+msgstr "Tệp đang được thay đổi. Vui lòng thử lại sau."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:385
+#, php-format
+msgid "The file is gone after it was replaced: %s"
+msgstr "Tệp đã biến mất sau khi bị thay thế: %s"
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:387
+msgid "The file was deleted or replaced."
+msgstr "Tệp đã bị xóa hoặc thay thế."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:288
+#, php-format
+msgid "The file's size (%1$s) is not the expected size (%2$s)."
+msgstr ""
+"Kích thước của tệp (%1$s) không khớp với kích thước dự kiến (%2$s)."
+
+# DeepL
+#: js/admin.js:906
+msgid "The folder is empty."
+msgstr "Thư mục này trống."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:206
+msgid ""
+"The folder of this file is on another storage (a share of a single file)."
+msgstr ""
+"Thư mục chứa tệp này nằm trên một kho lưu trữ khác (một thư mục chia sẻ chứa một tệp duy nhất)."
+
+# DeepL
+#. an error of the API, shown to the administrator of Kraken; %s is the name of a folder rule
+#: lib/Controller/SandboxController.php:69
+#, php-format
+msgid "The folder rule \"%s\" uses this tag, so it cannot be the Sandbox tag."
+msgstr ""
+"Quy tắc thư mục \"%s\" sử dụng nhãn này, do đó nó không thể là nhãn Sandbox."
+
+# DeepL
+#. a warning on the settings page; Kraken is an administration tool; a Sandbox is a Team folder for training whose contents can be deleted; "Files" is Nextcloud's Files app
+#: js/admin.js:210
+msgid ""
+"The folder rule \"{rule}\" uses the Sandbox tag, which no folder rule may use. Delete the rule, or take the tag off its folders in Files."
+msgstr ""
+"Quy tắc thư mục \"{rule}\" sử dụng nhãn Sandbox, mà không quy tắc thư mục nào được phép sử dụng. Hãy xóa quy tắc này hoặc gỡ bỏ nhãn khỏi các thư mục liên quan trong ứng dụng Files."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:528
+#, php-format
+msgid "The header %s is required."
+msgstr "Tiêu đề %s là bắt buộc."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:533
+#, php-format
+msgid "The header %s must be a whole number of 0 or more."
+msgstr ""
+"Tiêu đề %s phải là một số nguyên lớn hơn hoặc bằng 0."
+
+# DeepL
+#. the app's name stays in its basic form; the word for "app" carries the grammar
+#: lib/Notification/Notifier.php:60
+msgid ""
+"The list is on the administration page of the app CircleTech File Utils."
+msgstr ""
+"Danh sách này nằm trên trang quản trị của ứng dụng CircleTech – công cụ quản lý tệp."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:373
+msgid "The new version was written, but its record could not be read."
+msgstr ""
+"Phiên bản mới đã được viết, nhưng không thể đọc được bản ghi của nó."
+
+# DeepL
+#: lib/Controller/TailsController.php:91
+#, php-format
+msgid "The number of bytes must be between 1 and %d."
+msgstr "Số byte phải nằm trong khoảng từ 1 đến %d."
+
+# DeepL
+#: lib/Http/Query.php:71
+#, php-format
+msgid "The parameter \"%1$s\" holds more than %2$d ids."
+msgstr "Tham số \"%1$s\" chứa nhiều hơn %2$d ID."
+
+# DeepL
+#: lib/Http/Query.php:24 lib/Http/Query.php:36
+#, php-format
+msgid "The parameter \"%s\" is missing."
+msgstr "Thiếu tham số \"%s\"."
+
+# DeepL
+#: lib/Http/Query.php:51
+#, php-format
+msgid "The parameter \"%s\" must be a whole number of 0 or more."
+msgstr ""
+"Tham số \"%s\" phải là một số nguyên lớn hơn hoặc bằng 0."
+
+# DeepL
+#: lib/Http/Query.php:67
+#, php-format
+msgid "The parameter \"%s\" must be file ids separated by commas."
+msgstr ""
+"Tham số \"%s\" phải là các ID tệp được phân tách bằng dấu phẩy."
+
+# DeepL
+#: lib/Controller/HashController.php:94
+msgid "The path is not a file."
+msgstr "Đường dẫn không phải là tệp."
+
+# DeepL
+#: lib/Controller/TailsController.php:100
+msgid "The path is not a folder."
+msgstr "Đường dẫn này không phải là một thư mục."
+
+# DeepL
+#: lib/Controller/HashController.php:131
+#, php-format
+msgid "The range ends after the end of the file, whose size is %s."
+msgstr ""
+"Phạm vi kết thúc sau khi kết thúc tệp, có kích thước là %s."
+
+# DeepL
+#. an error of the settings API; %s is the name of a field in the request, not translated
+#: lib/Controller/AdminController.php:487
+#, php-format
+msgid "The request has a field it does not take: %s"
+msgstr "Yêu cầu có một trường mà nó không chấp nhận: %s"
+
+# DeepL
+#: js/admin.js:1007
+msgid ""
+"The rule does not judge files that these administrators write into the folders it covers, with any client or app. The app records nothing about such files: no report, no notification, no log line. This is meant for an account that converts files in place, such as a synchronization service. Only an administrator can be exempt, and only while Nextcloud lets the account act as an administrator."
+msgstr ""
+"Quy tắc này không kiểm tra các tệp mà các quản trị viên này ghi vào các thư mục thuộc phạm vi áp dụng của nó, bất kể sử dụng ứng dụng hoặc khách hàng nào. Ứng dụng không ghi lại bất kỳ thông tin nào về các tệp đó: không có báo cáo, không có thông báo, không có dòng nhật ký. Điều này dành cho tài khoản thực hiện chuyển đổi tệp tại chỗ, chẳng hạn như dịch vụ đồng bộ hóa. Chỉ quản trị viên mới có thể được miễn trừ, và chỉ khi Nextcloud cho phép tài khoản đó hoạt động với tư cách quản trị viên."
+
+# DeepL
+#: js/admin.js:734
+msgid ""
+"The rule's tag was deleted in Nextcloud, so the rule covers no folder. Delete the rule and create it again."
+msgstr ""
+"Nhãn của quy tắc đã bị xóa trong Nextcloud, do đó quy tắc này không áp dụng cho bất kỳ thư mục nào. Hãy xóa quy tắc và tạo lại từ đầu."
+
+# DeepL
+#: lib/Controller/AdminController.php:365
+msgid "The rule's tag was deleted in Nextcloud."
+msgstr "Nhãn của quy tắc đã bị xóa trong Nextcloud."
+
+# DeepL
+#: js/admin.js:151
+msgid "The server answered with status {status}."
+msgstr "Máy chủ đã trả lời với trạng thái {status}."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:347
+msgid "The server cancelled the write."
+msgstr "Máy chủ đã hủy thao tác ghi."
+
+# DeepL
+#. an error: the server answered, but not with what the page expected
+#: js/admin.js:1490
+msgid "The server's answer could not be read."
+msgstr "Không thể đọc được phản hồi từ máy chủ."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:381 lib/Controller/HashController.php:159
+msgid "The storage of this file cannot read from the middle of a file."
+msgstr ""
+"Bộ lưu trữ của tệp này không thể đọc từ giữa tệp."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:396
+#, php-format
+msgid "The storage of this file is not available: %s"
+msgstr "Không thể truy cập vị trí lưu trữ của tệp này: %s"
+
+# DeepL
+#. a warning on the settings page; {value} is what is stored, as it is stored
+#: js/admin.js:222
+msgid ""
+"The stored Sandbox tag \"{value}\" is not a tag id, so Files shows no Sandbox warning."
+msgstr ""
+"Thẻ Sandbox được lưu trữ \"{value}\" không phải là ID nhãn, do đó Files không hiển thị cảnh báo Sandbox."
+
+# DeepL
+#. a warning on the settings page; {id} is the number of a tag in Nextcloud
+#: js/admin.js:225
+msgid ""
+"The stored Sandbox tag (id {id}) does not exist in Nextcloud, so Files shows no Sandbox warning."
+msgstr ""
+"Nhãn Sandbox đã lưu (id {id}) không tồn tại trong Nextcloud, do đó phần \"Tệp\" không hiển thị cảnh báo Sandbox."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:334
+msgid "The temporary file does not have the size the manifest gives."
+msgstr ""
+"Tệp tạm thời không có kích thước như thông tin trong tệp manifest."
+
+# Edited by hand, after DeepL
+#. App Store: description
+#: appinfo/info.xml
+msgid ""
+"This app adds four tools to a Nextcloud server.\n"
+"\n"
+"- **Folder file-type rules.** An administrator decides which file types a folder accepts: only some, or anything but some. The app checks the file's content, not only its name, so a program renamed to `.pdf` is caught. Each rule either refuses the file or only reports it.\n"
+"- **Folder tails.** One request returns the last bytes of every file of a type in a folder, for clients that keep an index at the end of their files.\n"
+"- **Range hash.** The server computes a hash of a byte range of a file (QuickXorHash, SHA-256, SHA-1), so a client can check a large file without downloading it.\n"
+"- **Compose.** A client builds a new version of a file from byte ranges of the current version plus a few uploaded bytes, without uploading the whole file again.\n"
+"\n"
+"This is an early version for testing."
+msgstr ""
+"Ứng dụng này bổ sung bốn công cụ cho máy chủ Nextcloud.\n"
+"\n"
+"- **Quy tắc loại tệp cho thư mục.** Quản trị viên quyết định loại tệp nào thư mục chấp nhận: chỉ một số loại nhất định, hoặc bất kỳ loại nào trừ một số loại cụ thể. Ứng dụng kiểm tra nội dung tệp, không chỉ tên tệp, do đó một chương trình được đổi tên thành `.pdf` vẫn sẽ bị phát hiện. Mỗi quy tắc sẽ từ chối tệp hoặc chỉ báo cáo về tệp đó.\n"
+"- **Folder tails.** Một yêu cầu sẽ trả về các byte cuối cùng của mọi tệp thuộc một loại nhất định trong thư mục, dành cho các client lưu trữ chỉ mục ở cuối tệp của họ.\n"
+"- **Range hash.** Máy chủ tính toán giá trị băm (hash) của một khoảng byte trong tệp (QuickXorHash, SHA-256, SHA-1), giúp client có thể kiểm tra tệp lớn mà không cần tải xuống toàn bộ.\n"
+"- **Compose.** Khách hàng tạo ra một phiên bản mới của tệp từ các khoảng byte của phiên bản hiện tại cộng với một vài byte đã tải lên, mà không cần tải lên toàn bộ tệp một lần nữa.\n"
+"\n"
+"Đây là phiên bản đầu tiên dành cho mục đích thử nghiệm."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:450
+msgid ""
+"This file has the form of a CryptoCult container: the new file must start with all of its data, unchanged."
+msgstr ""
+"Tệp này có dạng container CryptoCult: tệp mới phải bắt đầu bằng toàn bộ dữ liệu của tệp gốc, không được thay đổi."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:172
+msgid "This file is outside your files."
+msgstr "Tệp này nằm ngoài danh sách tệp của bạn."
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:167 lib/Compose/ComposePlugin.php:279 lib/Controller/HashController.php:123
+msgid "This file is shared with you without the right to download it."
+msgstr ""
+"Tệp này được chia sẻ với bạn nhưng bạn không có quyền tải xuống."
+
+# DeepL
+#. a heading; the two choices below complete the sentence
+#: js/admin.js:1045
+msgid "This folder accepts"
+msgstr "Thư mục này chấp nhận"
+
+# DeepL
+#: lib/Controller/AdminController.php:385
+msgid "This folder does not carry the rule."
+msgstr "Thư mục này không áp dụng quy tắc này."
+
+# DeepL
+#: lib/Controller/AdminController.php:350
+msgid "This folder is not in your files."
+msgstr "Thư mục này không có trong các tệp của bạn."
+
+# DeepL
+#: lib/Controller/AdminController.php:360
+msgid ""
+"This folder is shared from another server, which stores it. A rule here would judge only what is written to it through this server, and uploads by their names only. Choose a folder that this server stores."
+msgstr ""
+"Thư mục này được chia sẻ từ một máy chủ khác, nơi lưu trữ nó. Một quy tắc tại đây sẽ chỉ đánh giá những gì được ghi vào thư mục này thông qua máy chủ này, và chỉ dựa trên tên của các tệp được tải lên. Hãy chọn một thư mục mà máy chủ này lưu trữ."
+
+# DeepL
+#. an error when a folder rule is created; Kraken is an administration tool; a Sandbox is a Team folder for training whose contents get deleted
+#: lib/Controller/AdminController.php:187
+msgid "This is the Sandbox tag: no folder rule may use it."
+msgstr ""
+"Đây là nhãn Sandbox: không quy tắc thư mục nào được phép sử dụng nhãn này."
+
+# DeepL
+#: lib/Controller/AdminController.php:354
+msgid ""
+"This page does not put a rule on the whole of your files. Choose a folder inside them."
+msgstr ""
+"Trang này không áp dụng quy tắc cho toàn bộ các tệp của bạn. Hãy chọn một thư mục bên trong đó."
+
+# DeepL
+#. on a folder rule; Kraken is an administration tool; a Sandbox is a Team folder for training whose contents get deleted
+#. an error on a folder rule's folders; Kraken is an administration tool; a Sandbox is a Team folder for training whose contents get deleted
+#: js/admin.js:717 lib/Controller/AdminController.php:703
+msgid ""
+"This rule uses the Sandbox tag: its folders can no longer be added or removed."
+msgstr ""
+"Quy tắc này sử dụng nhãn Sandbox: các thư mục trong đó không thể được thêm vào hoặc xóa bỏ nữa."
+
+# DeepL
+#. column heading: the date and time a file broke the rule
+#: js/admin.js:1643
+msgid "Time"
+msgstr "Thời gian"
+
+# DeepL
+#. a short mark beside a folder in the Files app: a folder for training whose contents get deleted
+#: src/files.js:101
+msgid "Training Sandbox"
+msgstr "Sandbox đào tạo"
+
+# DeepL
+#. a banner in the Files app, in a folder for training whose contents can be deleted for good (past the trash) at any time
+#: src/files.js:47
+msgid "Training Sandbox: everything here can be deleted for good at any time."
+msgstr ""
+"Sandbox đào tạo: mọi thứ ở đây đều có thể bị xóa vĩnh viễn bất cứ lúc nào."
+
+# DeepL
+#: lib/Controller/HashController.php:79
+#, php-format
+msgid "Unknown algorithm. Known: %s."
+msgstr "Thuật toán không xác định. Đã biết: %s."
+
+# DeepL
+#: lib/Controller/AdminController.php:639
+#, php-format
+msgid "Unknown file type: %s"
+msgstr "Loại tệp không xác định: %s"
+
+# DeepL
+#. column heading: the user who wrote the file
+#: js/admin.js:1647
+msgid "User"
+msgstr "Người dùng"
+
+# DeepL
+#: lib/Filter/KindLabels.php:36
+msgid "WebP image"
+msgstr "Hình ảnh WebP"
+
+# DeepL
+#: templates/admin.php:38
+msgid "What a rule does not do"
+msgstr "Những gì một quy tắc không thực hiện"
+
+# DeepL
+#. a heading; the two choices below say what the rule then does with the file
+#: js/admin.js:1071
+msgid "When a file breaks the rule"
+msgstr "Khi một tệp vi phạm quy tắc"
+
+# DeepL
+#: templates/admin.php:45
+#, php-format
+msgid ""
+"When a whole folder is moved or copied in, the content of its first %1$d files is checked, within %2$d seconds; after that only the names. Beyond %3$d files the folder is let through and reported."
+msgstr ""
+"Khi một thư mục toàn bộ được di chuyển hoặc sao chép vào, nội dung của %1$d tệp đầu tiên trong thư mục đó sẽ được kiểm tra trong vòng %2$d giây; sau đó chỉ kiểm tra tên tệp. Nếu số tệp vượt quá %3$d, thư mục sẽ được cho phép qua và được báo cáo."
+
+# DeepL
+#: templates/admin.php:46
+msgid ""
+"Where the storage cannot keep a temporary file next to the file (object storage as the primary storage, or a folder whose storage refuses new files), an existing file that is overwritten is checked only after the write. If the new content breaks the rule, the change is reported, not refused, because the old content is already gone. New files are refused there as everywhere."
+msgstr ""
+"Trong trường hợp hệ thống lưu trữ không thể lưu tệp tạm thời bên cạnh tệp gốc (lưu trữ đối tượng là hệ thống lưu trữ chính, hoặc thư mục mà hệ thống lưu trữ từ chối tệp mới), tệp hiện có bị ghi đè chỉ được kiểm tra sau khi ghi. Nếu nội dung mới vi phạm quy tắc, thay đổi sẽ được báo cáo chứ không bị từ chối, vì nội dung cũ đã bị xóa. Các tệp mới sẽ bị từ chối ở đây cũng như ở mọi nơi khác."
+
+# DeepL
+#: lib/Filter/KindLabels.php:40
+msgid "Windows Installer package"
+msgstr "Gói cài đặt Windows Installer"
+
+# DeepL
+#: lib/Filter/KindLabels.php:39
+msgid "Windows program"
+msgstr "Chương trình Windows"
+
+# DeepL
+#: lib/Filter/KindLabels.php:58
+msgid "Word 2003 XML document"
+msgstr "Tài liệu XML của Word 2003"
+
+# DeepL
+#: lib/Filter/KindLabels.php:21
+msgid "Word 2007 document"
+msgstr "Tài liệu Word 2007"
+
+# DeepL
+#: lib/Compose/ComposePlugin.php:519
+msgid "X-OC-Mtime must be a Unix time later than the first day of 1970."
+msgstr ""
+"X-OC-Mtime phải là thời gian Unix muộn hơn ngày đầu tiên của năm 1970."
+
+# DeepL
+#: lib/Filter/KindLabels.php:53
+msgid "XHTML document"
+msgstr "Tài liệu XHTML"
+
+# DeepL
+#: lib/Filter/KindLabels.php:74
+msgid "XML and web"
+msgstr "XML và web"
+
+# DeepL
+#: lib/Filter/KindLabels.php:46
+msgid "XML document"
+msgstr "Tài liệu XML"
+
+# DeepL
+#: lib/Filter/KindLabels.php:48
+msgid "XML schema"
+msgstr "Lược đồ XML"
+
+# DeepL
+#: lib/Filter/KindLabels.php:49
+msgid "XSLT stylesheet"
+msgstr "Bảng kiểu XSLT"
+
+# DeepL
+#: templates/admin.php:26
+msgid ""
+"You can choose only folders that you can open in your own Files. For a folder of another user, ask the user to share it with you, then choose it: the rule covers the folder itself, for everyone. For a Team Folder, add yourself to one of its groups."
+msgstr ""
+"Bạn chỉ có thể chọn các thư mục mà bạn có thể mở trong phần \"Files\" của chính mình. Đối với thư mục của người dùng khác, hãy yêu cầu người dùng đó chia sẻ thư mục với bạn, sau đó chọn thư mục đó: quy tắc này áp dụng cho chính thư mục đó, đối với tất cả mọi người. Đối với Thư mục Nhóm (Team Folder), hãy thêm chính bạn vào một trong các nhóm của thư mục đó."
+
+# DeepL
+#: lib/Controller/AdminController.php:390
+msgid "You cannot open this folder in your files."
+msgstr ""
+"Bạn không thể mở thư mục này trong danh sách tệp của mình."
+
+# DeepL
+#: lib/Controller/TailsController.php:103
+msgid "You may not read this folder."
+msgstr "Bạn không được phép truy cập thư mục này."
+
+# DeepL
+#: lib/Filter/KindLabels.php:57
+msgid "ZIP-based document of another type"
+msgstr "Tài liệu dựa trên ZIP thuộc loại khác"
+
+# DeepL
+#: lib/Filter/KindLabels.php:41
+msgid "Zip archive"
+msgstr "Tệp nén ZIP"
+
+# DeepL
+#. a choice that completes "This folder accepts"
+#: js/admin.js:1049
+msgid "anything but the types ticked below"
+msgstr ""
+"bất kỳ thứ gì ngoại trừ các loại được đánh dấu bên dưới"
+
+# DeepL
+#: lib/Filter/KindLabels.php:85
+msgid "could not be checked"
+msgstr "không thể kiểm tra được"
+
+# DeepL
+#: lib/Filter/KindLabels.php:52
+msgid "draw.io diagram"
+msgstr "Sơ đồ draw.io"
+
+# DeepL
+#: lib/Filter/KindLabels.php:61
+msgid "empty file"
+msgstr "tệp trống"
+
+# DeepL
+#. a choice: what the rule does with the file, said of the rule (it lets the file in all the same and reports it); not a command to the reader
+#: js/admin.js:1075
+msgid "let it through and report it"
+msgstr "cho phép tệp đi qua và báo cáo nó"
+
+# DeepL
+#. in the column "Folders": there are more folders than the page counts
+#: js/admin.js:471
+msgid "more than {count}"
+msgstr "nhiều hơn {count}"
+
+# DeepL
+#. a choice that completes "This folder accepts"
+#: js/admin.js:1047
+msgid "only the types ticked below"
+msgstr "chỉ các loại được đánh dấu bên dưới"
+
+# DeepL
+#: lib/Filter/KindLabels.php:55
+msgid "protected Office document"
+msgstr "tài liệu Office được bảo vệ"
+
+# DeepL
+#. a choice: what the rule does with the file, said of the rule (it refuses it and reports it); not a command to the reader
+#: js/admin.js:1073
+msgid "refuse it and report it"
+msgstr "từ chối tệp và báo cáo nó"
+
+# DeepL
+#: lib/Filter/KindLabels.php:62
+msgid "unrecognised content"
+msgstr "nội dung không được nhận diện"
+
+# DeepL
+#: js/admin.js:968
+msgid "{name}: not exempt now, the account is no longer an administrator"
+msgstr ""
+"{name}: hiện không còn được miễn trừ, tài khoản này không còn là quản trị viên nữa"
+
+# DeepL
+#: js/admin.js:969
+msgid "{name}: not exempt now, the account no longer exists"
+msgstr ""
+"{name}: hiện không được miễn trừ, tài khoản này không còn tồn tại"

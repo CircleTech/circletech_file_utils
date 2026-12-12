@@ -1,0 +1,10 @@
+# SPDX-FileCopyrightText: 2026 CircleTech, s.r.o.
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# Sample files are generated per machine (tests/standalone/make_samples.ps1 -OutDir <folder>) and contain
+# copied system programs and Office output: they are never committed.
+/samples/
+/tests/samples/
+*.cedc
+# the Files script's build tools (npm ci); the built js/files.js is committed
+/node_modules/
