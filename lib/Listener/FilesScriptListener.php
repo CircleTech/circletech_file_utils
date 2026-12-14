@@ -10,6 +10,7 @@ declare(strict_types=1);
 namespace OCA\CircleTechFileUtils\Listener;
 
 use OCA\CircleTechFileUtils\AppInfo\Application;
+use OCA\CircleTechFileUtils\Filter\FolderMarks;
 use OCA\CircleTechFileUtils\Filter\Gate;
 use OCA\CircleTechFileUtils\Sandbox\SandboxTag;
 use OCA\CircleTechFileUtils\Settings\AppSettings;
@@ -24,10 +25,11 @@ use OCP\Share\IShare;
 use OCP\Util;
 
 /**
- * Loads the Sandbox marks into the Files app, as Group folders loads its own (an init script, so that the list's
- * header and inline action are registered before the list is set up):
- * - on the user's Files, while a Sandbox tag is honoured; each file and folder then says where it is through the
- *   WebDAV property of SandboxPlugin;
+ * Loads the Sandbox marks and the folder rules' marks into the Files app, as Group folders loads its own (an init
+ * script, so that the list's header and actions are registered before the list is set up):
+ * - on the user's Files, while a Sandbox tag is honoured or a switched-on rule that refuses files is on a folder
+ *   (FolderMarks::anyMark()); each file and folder then says where it is through the WebDAV properties of SandboxPlugin
+ *   and FolderMarkPlugin;
  * - on the page of a public link to a folder in a Sandbox or to its root, with the initial state "sandbox": every
  *   folder the page lists is in the Sandbox, and the page has no row for the shared folder itself, which would carry
  *   the badge of a root; a file drop never asks WebDAV for its folder
@@ -50,12 +52,13 @@ class FilesScriptListener implements IEventListener {
 		private IInitialState $initialState,
 		private Gate $gate,
 		private AppSettings $settings,
+		private FolderMarks $marks,
 	) {
 	}
 
 	public function handle(Event $event): void {
 		if ($event instanceof LoadAdditionalScriptsEvent) {
-			if ($this->sandbox->honouredId() !== null) {
+			if ($this->sandbox->honouredId() !== null || $this->anyRuleMark()) {
 				$this->load();
 			}
 			try {
@@ -88,5 +91,14 @@ class FilesScriptListener implements IEventListener {
 	private function load(): void {
 		Util::addInitScript(Application::APP_ID, self::SCRIPT);
 		Util::addStyle(Application::APP_ID, self::SCRIPT);
+	}
+
+	private function anyRuleMark(): bool {
+		try {
+			return $this->marks->anyMark();
+		} catch (\Throwable) {
+			// rules that cannot be read cost the marks, not the Files page
+			return false;
+		}
 	}
 }

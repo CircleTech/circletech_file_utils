@@ -1,6 +1,6 @@
 {
 	"name": "circletech_file_utils",
-	"version": "0.7.2",
+	"version": "0.7.4",
 	"private": true,
 	"description": "Builds the Files app script of CircleTech File Utils (js/files.js) from src/files.js",
 	"license": "AGPL-3.0-or-later",

@@ -17,8 +17,9 @@ app also marks, in Files, the training folders of Kraken that can be emptied for
 An administrator decides which file types a folder accepts: only some, or anything but some. For the types it knows,
 the app checks the content, not only the name, so a program renamed to `.pdf` is caught. Say `/Contracts` takes Office
 documents and PDFs only: whoever uploads `meeting-notes.txt` there is refused with a message that names the rule, and
-the administrators find the attempt in their reports. A rule can also only report. This is protection in depth, not a
-guarantee that a folder holds no unwanted file.
+the administrators find the attempt in their reports. A rule can also only report. In Files, the icons of a rule's
+folders carry a small mark: a filter, or the CryptoCult mark where the rule accepts only CryptoCult containers. This
+is protection in depth, not a guarantee that a folder holds no unwanted file.
 
 More: [Folder file-type rules](docs/folder-rules.md)
 
@@ -50,9 +51,9 @@ More: [Compose](docs/compose.md)
 
 An addition without a switch, for servers that Kraken manages. Kraken, an administration tool by CircleTech, keeps
 Team Folders for training, called Sandboxes, whose contents can be deleted for good at any time. The app warns those
-who open such a folder in Files in the browser: the folder carries a "Training Sandbox" badge, and a banner above its
-list says that everything in it can be deleted. The desktop and mobile clients show no warning. Until Kraken stores
-its tag in the app, nothing is shown.
+who open such a folder in Files in the browser: its icon shows a castle, the folder carries a "Training Sandbox" badge,
+and a banner above its list says that everything in it can be deleted. The desktop and mobile clients show no warning.
+Until Kraken stores its tag in the app, nothing is shown.
 
 More: [Kraken Sandbox marks](docs/sandbox-marks.md)
 
@@ -101,6 +102,7 @@ php tests/standalone/l10n_test.php
 php tests/standalone/settings_test.php
 php tests/standalone/sandbox_test.php
 php tests/standalone/exempt_notes_test.php
+php tests/standalone/marks_test.php
 ```
 
 `tests/standalone/make_samples.ps1` generates the sample files on a Windows PC with Microsoft Office and 7-Zip.
@@ -111,8 +113,8 @@ line that starts with `END` and gives the counts, and exits with the number of f
 
 ## Building the Files script
 
-`js/files.js`, which shows the Kraken Sandbox marks in Files, is built from `src/files.js` with Node.js 24, and the
-built file is part of the app:
+`js/files.js`, which shows the Kraken Sandbox marks and the folder rules' marks in Files, is built from `src/files.js`
+with Node.js 24, and the built file is part of the app:
 
 ```
 npm ci
@@ -132,3 +134,6 @@ arrives here with the next update, and is then closed instead of merged.
 
 AGPL-3.0-or-later. See [LICENSES/AGPL-3.0-or-later.txt](LICENSES/AGPL-3.0-or-later.txt). The bundled packages of
 `js/files.js` keep their own licences (`js/files.js.license`).
+
+CryptoCult and the CryptoCult mark that Files shows on folders are trademarks of CircleTech, s.r.o.; the licence of
+the code does not grant rights to them.

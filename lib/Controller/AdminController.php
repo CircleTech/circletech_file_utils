@@ -18,6 +18,7 @@ use OCA\CircleTechFileUtils\Db\Rule;
 use OCA\CircleTechFileUtils\Db\RuleMapper;
 use OCA\CircleTechFileUtils\Db\ViolationMapper;
 use OCA\CircleTechFileUtils\Filter\ActiveRule;
+use OCA\CircleTechFileUtils\Filter\FolderMarks;
 use OCA\CircleTechFileUtils\Filter\KindLabels;
 use OCA\CircleTechFileUtils\Filter\RuleRepository;
 use OCA\CircleTechFileUtils\Sandbox\SandboxTag;
@@ -96,6 +97,7 @@ class AdminController extends OCSController {
 		private IGroupManager $groupManager,
 		private LoggerInterface $logger,
 		private SandboxTag $sandbox,
+		private FolderMarks $marks,
 	) {
 		parent::__construct(Application::APP_ID, $request);
 	}
@@ -122,7 +124,8 @@ class AdminController extends OCSController {
 	 * "exemptAccountDetails" (the exempt accounts as exemptDetails() gives them), "createdByName" and "updatedByName"
 	 * (the display names of "createdBy" and "updatedBy"; "" when the field is null or the account was deleted, also
 	 * when an account later took the same id),
-	 * "reports" (how many reports the rule has within the age limit).
+	 * "reports" (how many reports the rule has within the age limit),
+	 * "mark" and "markWhy" (the mark the rule gives its folders in Files, and why, as FolderMarks::forRule() gives them).
 	 */
 	#[ApiRoute(verb: 'GET', url: '/api/v1/rules')]
 	public function listRules(): DataResponse {
@@ -147,6 +150,14 @@ class AdminController extends OCSController {
 			$data['foldersMore'] = max(0, min(count($ids), self::FOLDERS_READ) - self::FOLDERS_SHOWN);
 			$data['foldersMoreAtLeast'] = count($ids) > self::FOLDERS_READ;
 			$data['exemptAccountDetails'] = $this->exemptDetails($rule->exemptAccountList());
+			try {
+				$mark = FolderMarks::forRule($rule->isEnabled(), $rule->isEnforced(), $rule->typeList(), $this->marks->tagRestricted($rule->getTagId()));
+			} catch (\InvalidArgumentException) {
+				// a stored list the filter cannot read either: the rule judges nothing, so no mark
+				$mark = ['mark' => null, 'why' => null];
+			}
+			$data['mark'] = $mark['mark'];
+			$data['markWhy'] = $mark['why'];
 			$out[] = $data;
 		}
 		// rules deleted since, whose reports are kept: the list of reports can be filtered by them too

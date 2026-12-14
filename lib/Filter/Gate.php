@@ -52,6 +52,11 @@ class Gate {
 	/** @var array<string, bool> user id => administrator, for the lifetime of this object: a web request, or a whole
 	 *  background-job process (Nextcloud's own group cache lives as long) */
 	private array $adminByUid = [];
+	/** @var array<string, list<ActiveRule>> what governingRules() found above a folder, by storage and parent folder
+	 *  (refusingRulesInto); for one request, which lists folders and writes nothing */
+	private array $rulesAbove = [];
+	/** @var \WeakMap<IStorage, string>|null storageKey() by storage object */
+	private ?\WeakMap $storageKeys = null;
 
 	public function __construct(
 		private RuleRepository $rules,
@@ -101,6 +106,45 @@ class Gate {
 			}
 		}
 		return false;
+	}
+
+	/**
+	 * The rules that refuse files and judge what is written into a folder, whoever writes it: the folder's own tag and
+	 * what governingRules() finds above the folder, as for a file written into it. For the marks in Files, which show what
+	 * a rule enforces to everyone who looks, so the account's exemptions play no part. $storage and $folderPath as
+	 * FilterPlugin::ruleStorage() gives them, $folderId the folder's id; the folders of one listing share the walk above
+	 * them.
+	 *
+	 * @return list<ActiveRule>
+	 */
+	public function refusingRulesInto(IStorage $storage, string $folderPath, int $folderId): array {
+		$tagged = $this->rules->taggedFolders();
+		if ($tagged === []) {
+			return [];
+		}
+		$folderPath = trim($folderPath, '/');
+		// the walk depends on the parent alone (the root's own walk, of '', gives what its children's give). A storage
+		// is named by its id and its root's file id: jails on one storage share its id (Jail::getId(),
+		// NC:lib/private/Files/Storage/Wrapper/Jail.php:78-80), as Team Folders without a storage of their own do.
+		$slash = strrpos($folderPath, '/');
+		$key = $this->storageKey($storage) . "\n" . ($slash === false ? '' : substr($folderPath, 0, $slash));
+		$found = [];
+		foreach ($this->rulesAbove[$key] ??= $this->governingRules($storage, $folderPath) as $rule) {
+			$found[$rule->id] = $rule;
+		}
+		foreach ($tagged[$folderId] ?? [] as $ruleId) {
+			$rule = $this->rules->rule($ruleId);
+			if ($rule !== null) {
+				$found[$ruleId] = $rule;
+			}
+		}
+		return array_values(array_filter($found, static fn (ActiveRule $rule): bool => $rule->enforced));
+	}
+
+	/** A storage as refusingRulesInto() tells storages apart: its id and its root's file id, read once per storage object. */
+	private function storageKey(IStorage $storage): string {
+		$this->storageKeys ??= new \WeakMap();
+		return $this->storageKeys[$storage] ??= $storage->getId() . "\n" . $storage->getCache()->getId('');
 	}
 
 	/** @return list<ActiveRule> every rule whose tag is on a folder above $internalPath */

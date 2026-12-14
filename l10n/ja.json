@@ -132,6 +132,9 @@
     "_Folder rule \"%1$s\": files that break it were written to %n folder_::_Folder rule \"%1$s\": files that break it were written to %n folders_": [
         "フォルダールール「%1$s」：このルールに違反するファイルが %n 個のフォルダーに書き込まれました"
     ],
+    "Folder rule \"{rule}\" accepts only CryptoCult containers.": "フォルダールール「{rule}」は、CryptoCultコンテナのみを受け入れます。",
+    "Folder rule \"{rule}\" accepts only: {types}.": "フォルダールール「{rule}」が許可するファイルは、{types}のみです。",
+    "Folder rule \"{rule}\" refuses: {types}.": "フォルダールール「{rule}」は、{types} を拒否します。",
     "Folder rules": "フォルダールール",
     "Folder tails: the last bytes of many files of a folder in one request": "Folder tails：1回のリクエストでフォルダー内の多数のファイルの最後のバイトを取得する機能",
     "Folders": "フォルダー",
@@ -146,6 +149,12 @@
     "How to use this rule": "このルールの使い方",
     "Images": "画像",
     "In Files in the browser, a message tells such an administrator when the rule would have refused a file.": "ブラウザ上の「ファイル」画面では、ルールによってファイルが拒否されるはずだった場合に、該当する管理者にメッセージが表示されます。",
+    "In Files, its folders show a filter, not the CryptoCult mark, because the content is not checked.": "「Files」では、コンテンツのチェックが行われないため、フォルダーにはCryptoCultのマークではなく、フィルターが表示されます。",
+    "In Files, its folders show a filter, not the CryptoCult mark, because the rule always accepts other files besides the usual lock and temporary files.": "「Files」アプリでは、フォルダーにCryptoCultのマークではなくフィルターアイコンが表示されます。これは、このルールが通常のロックファイルや一時ファイル以外のファイルも常に受け入れるためです。",
+    "In Files, its folders show a filter.": "「Files」では、そのフォルダーにフィルターが表示されます。",
+    "In Files, its folders show no mark, because the rule only reports.": "「Files」内では、このルールは報告のみを行うため、そのフォルダーにはマークが表示されません。",
+    "In Files, its folders show no mark, because the rule's tag is no longer restricted.": "「Files」アプリ内では、ルールのタグが制限対象ではなくなったため、そのフォルダーにはマークが表示されません。",
+    "In Files, its folders show the CryptoCult mark; where an overwrite cannot be refused, they show a filter.": "「Files」アプリでは、フォルダーにCryptoCultマークが表示されます。上書きを拒否できない場合は、フィルターのアイコンが表示されます。",
     "In Files: open the folder's menu (⋯), choose \"{manage}\", tick \"{tag}\" and choose \"{apply}\". This needs the right to change the folder. The \"{filter}\" filter above the list of files only shows tagged files; it does not tag them.": "「ファイル」で：フォルダーのメニュー（⋯）を開き、「{manage}」を選択し、「{tag}」にチェックを入れ、「{apply}」を選択します。これにはフォルダーを変更する権限が必要です。ファイル一覧の上にある「{filter}」フィルターは、タグ付けされたファイルのみを表示するものであり、ファイルにタグを付けるものではありません。",
     "In X-CFU-Compose, a range ends before it starts.": "X-CFU-Compose において、範囲の終了位置が開始位置よりも前になっています。",
     "In X-CFU-Compose, each range must read %1$s or %2$s.": "X-CFU-Compose では、各範囲は %1$s または %2$s である必要があります。",

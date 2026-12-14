@@ -23,6 +23,13 @@ final class TypeList {
 	 */
 	public const DEFAULT_ALWAYS_ALLOWED = ['~$*', '.~lock.*#', '~*.tmp', '._*', '.DS_Store', 'Thumbs.db', 'desktop.ini'];
 
+	/** The kind of CryptoCult containers in FileKinds, and their extension. */
+	public const CONTAINER_KIND = 'cedc';
+
+	/** What lets a file that is not a container into a list that accepts only containers (strictGap()). */
+	public const GAP_NAMES_ONLY = 'names_only';
+	public const GAP_MORE_ALWAYS_ALLOWED = 'more_always_allowed';
+
 	/** @var list<string> */
 	public readonly array $kinds;
 	/** @var list<string> lowercase, without the dot */
@@ -83,5 +90,32 @@ final class TypeList {
 
 	public function isAlwaysAllowed(string $name): bool {
 		return $this->alwaysAllowedPatterns($name) !== [];
+	}
+
+	/** An allow list of CryptoCult containers alone: the kind "cedc", and no extension but "cedc". */
+	public function containersOnly(): bool {
+		return $this->list === self::ALLOW
+			&& $this->kinds === [self::CONTAINER_KIND]
+			&& array_diff($this->extensions, [self::CONTAINER_KIND]) === [];
+	}
+
+	/**
+	 * For a list that accepts only containers, what lets a file that is not one in (a GAP_*); null for its strict form,
+	 * which lets in only the default lock and temporary files besides containers. Judge decides so: with the content
+	 * check off a name alone passes; an always-allowed pattern with its own ending admits a file of no known type up to
+	 * 1 MiB, so a pattern beyond the default list ("*.txt") admits plain files. Patterns are compared as written: one
+	 * that differs from the default only in capitals counts as more. A rule that lets files the check cannot decide on
+	 * through (and reports them) stays in the strict form (user, 2026-12-14, twice: Kraken's rule does so and earns the
+	 * CryptoCult mark): then a .cedc that starts like a ZIP whose directory cannot be read, undecided content of any size
+	 * under an always-allowed name, and an unreadable file pass too, as docs/folder-rules.md says.
+	 */
+	public function strictGap(): ?string {
+		if (!$this->contentCheck) {
+			return self::GAP_NAMES_ONLY;
+		}
+		if (array_diff($this->alwaysAllowed, self::DEFAULT_ALWAYS_ALLOWED) !== []) {
+			return self::GAP_MORE_ALWAYS_ALLOWED;
+		}
+		return null;
 	}
 }

@@ -132,6 +132,9 @@
     "_Folder rule \"%1$s\": files that break it were written to %n folder_::_Folder rule \"%1$s\": files that break it were written to %n folders_": [
         "폴더 규칙 “%1$s”: 이 규칙을 위반하는 파일이 %n개의 폴더에 저장되었습니다."
     ],
+    "Folder rule \"{rule}\" accepts only CryptoCult containers.": "폴더 규칙 “{rule}”은 CryptoCult 컨테이너만 허용합니다.",
+    "Folder rule \"{rule}\" accepts only: {types}.": "폴더 규칙 “{rule}”은 다음만 허용합니다: {types}.",
+    "Folder rule \"{rule}\" refuses: {types}.": "폴더 규칙 \"{rule}\"은 {types}을 허용하지 않습니다.",
     "Folder rules": "폴더 규칙",
     "Folder tails: the last bytes of many files of a folder in one request": "Folder tails: 한 번의 요청으로 폴더 내 여러 파일의 마지막 바이트를 가져오는 기능",
     "Folders": "폴더",
@@ -146,6 +149,12 @@
     "How to use this rule": "이 규칙 사용 방법",
     "Images": "이미지",
     "In Files in the browser, a message tells such an administrator when the rule would have refused a file.": "브라우저의 ‘파일’ 화면에서는 해당 규칙에 따라 파일이 거부되었을 경우, 해당 관리자에게 알림 메시지가 표시됩니다.",
+    "In Files, its folders show a filter, not the CryptoCult mark, because the content is not checked.": "'파일' 앱에서는 콘텐츠가 확인되지 않기 때문에, 해당 폴더에는 CryptoCult 마크 대신 필터 아이콘이 표시됩니다.",
+    "In Files, its folders show a filter, not the CryptoCult mark, because the rule always accepts other files besides the usual lock and temporary files.": "'파일' 앱의 폴더에는 CryptoCult 마크 대신 필터 아이콘이 표시되는데, 이는 해당 규칙이 일반적인 잠금 파일 및 임시 파일 외에도 다른 파일들을 항상 허용하기 때문입니다.",
+    "In Files, its folders show a filter.": "'파일' 앱에서 해당 폴더에는 필터가 표시됩니다.",
+    "In Files, its folders show no mark, because the rule only reports.": "'파일' 앱에서는 해당 폴더에 표시가 나타나지 않습니다. 이는 규칙이 단순히 보고 기능만 수행하기 때문입니다.",
+    "In Files, its folders show no mark, because the rule's tag is no longer restricted.": "'파일' 앱에서는 해당 폴더에 표시가 나타나지 않는데, 이는 규칙의 태그가 더 이상 제한되지 않기 때문입니다.",
+    "In Files, its folders show the CryptoCult mark; where an overwrite cannot be refused, they show a filter.": "'파일' 앱에서 폴더에는 CryptoCult 마크가 표시되며, 덮어쓰기를 거부할 수 없는 경우 필터 아이콘이 표시됩니다.",
     "In Files: open the folder's menu (⋯), choose \"{manage}\", tick \"{tag}\" and choose \"{apply}\". This needs the right to change the folder. The \"{filter}\" filter above the list of files only shows tagged files; it does not tag them.": "'파일'에서: 폴더 메뉴(⋯)를 열고, \"{manage}\"를 선택한 다음, \"{tag}\"에 체크하고 \"{apply}\"를 선택합니다. 이 작업에는 폴더를 변경할 수 있는 권한이 필요합니다. 파일 목록 상단에 있는 \"{filter}\" 필터는 태그가 지정된 파일만 표시할 뿐, 파일에 태그를 지정하지는 않습니다.",
     "In X-CFU-Compose, a range ends before it starts.": "X-CFU-Compose에서 범위가 시작하기도 전에 끝납니다.",
     "In X-CFU-Compose, each range must read %1$s or %2$s.": "X-CFU-Compose에서 각 범위는 %1$s 또는 %2$s 형식이어야 합니다.",

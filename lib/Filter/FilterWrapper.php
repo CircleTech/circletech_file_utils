@@ -314,6 +314,14 @@ class FilterWrapper extends Wrapper {
 		return $storage->isCreatable($slash === false ? '' : substr($path, 0, $slash));
 	}
 
+	/**
+	 * Whether a direct write into the folder goes through a part file, as usesPartFiles() decides for a file in it: then
+	 * an overwrite is judged before it replaces the file, and refused. For the marks in Files (FolderMarks).
+	 */
+	public function takesPartFilesIn(string $folder): bool {
+		return $this->usesPartFiles(rtrim($folder, '/') . '/x');
+	}
+
 	/** A part file beside $path, named as Nextcloud names its own, so the scanner and the trash bin skip it. */
 	private static function partPath(string $path): string {
 		$slash = strrpos($path, '/');

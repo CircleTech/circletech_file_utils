@@ -266,11 +266,11 @@ class FilterPlugin extends ServerPlugin {
 
 	/**
 	 * Where a path's rules are looked up. A share is a window onto its owner's storage, and the folders above
-	 * the shared folder (which may carry the rule's tag) exist only there.
+	 * the shared folder (which may carry the rule's tag) exist only there. Also for the marks in Files (FolderMarks).
 	 *
 	 * @return array{0: IStorage, 1: string}
 	 */
-	private static function ruleStorage(IStorage $storage, string $internalPath): array {
+	public static function ruleStorage(IStorage $storage, string $internalPath): array {
 		if (!$storage->instanceOfStorage(ISharedStorage::class)) {
 			return [$storage, ltrim($internalPath, '/')];
 		}

@@ -699,6 +699,37 @@
 		return t(APP, 'Switched off: this rule judges and reports nothing until it is switched on again.')
 	}
 
+	/**
+	 * The mark the rule gives its folders' icons in Files, and why (the API's "mark" and "markWhy"); null for a rule that
+	 * is switched off or whose tag was deleted, which their own notes explain.
+	 */
+	function markLine(rule) {
+		if (rule.tagMissing || rule.markWhy === 'off') {
+			return null
+		}
+		let text = null
+		if (rule.mark === 'containers') {
+			// TRANSLATORS: in a folder rule's details. "Files" is Nextcloud's Files app; the CryptoCult mark is CryptoCult's logo, a small picture on the icons of the rule's folders; a filter is a funnel picture
+			text = t(APP, 'In Files, its folders show the CryptoCult mark; where an overwrite cannot be refused, they show a filter.')
+		} else if (rule.mark === 'types' && rule.markWhy === 'names_only') {
+			// TRANSLATORS: in a folder rule's details. "Files" is Nextcloud's Files app; a filter is a funnel picture on the icons of the rule's folders, the CryptoCult mark is CryptoCult's logo
+			text = t(APP, 'In Files, its folders show a filter, not the CryptoCult mark, because the content is not checked.')
+		} else if (rule.mark === 'types' && rule.markWhy === 'more_always_allowed') {
+			// TRANSLATORS: in a folder rule's details. "Files" is Nextcloud's Files app; a filter is a funnel picture, the CryptoCult mark is CryptoCult's logo; lock and temporary files are those Office and the systems write beside documents
+			text = t(APP, 'In Files, its folders show a filter, not the CryptoCult mark, because the rule always accepts other files besides the usual lock and temporary files.')
+		} else if (rule.mark === 'types') {
+			// TRANSLATORS: in a folder rule's details. "Files" is Nextcloud's Files app; a filter is a funnel picture on the icons of the rule's folders
+			text = t(APP, 'In Files, its folders show a filter.')
+		} else if (rule.markWhy === 'report') {
+			// TRANSLATORS: in a folder rule's details. "Files" is Nextcloud's Files app; a mark is a small picture on the icons of the rule's folders
+			text = t(APP, 'In Files, its folders show no mark, because the rule only reports.')
+		} else if (rule.markWhy === 'tag') {
+			// TRANSLATORS: in a folder rule's details. "Files" is Nextcloud's Files app; a restricted tag is one that users see and only administrators may assign
+			text = t(APP, 'In Files, its folders show no mark, because the rule\'s tag is no longer restricted.')
+		}
+		return text === null ? null : el('p', { class: 'cfu-hint' }, text)
+	}
+
 	/** The open rule's details, under its row. */
 	function renderRule(rule) {
 		const checks = !rule.contentCheck
@@ -719,6 +750,7 @@
 			el('p', { class: 'cfu-hint' }, checks),
 			// TRANSLATORS: "Files" is the name of Nextcloud's Files app
 			rule.tagMissing ? null : el('p', { class: 'cfu-hint' }, t(APP, 'Tag in Files: {tag}', { tag: rule.tagName || '?' })),
+			markLine(rule),
 			el('dl', { class: 'cfu-facts' },
 				// TRANSLATORS: a label in a rule's details, before when the rule was created
 				el('dt', {}, t(APP, 'Created')), when(rule.createdAt, null, ''),

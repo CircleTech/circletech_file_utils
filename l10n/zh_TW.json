@@ -132,6 +132,9 @@
     "_Folder rule \"%1$s\": files that break it were written to %n folder_::_Folder rule \"%1$s\": files that break it were written to %n folders_": [
         "資料夾規則「%1$s」：有 %n 個資料夾寫入了違反此規則的檔案"
     ],
+    "Folder rule \"{rule}\" accepts only CryptoCult containers.": "資料夾規則「{rule}」僅接受 CryptoCult 容器。",
+    "Folder rule \"{rule}\" accepts only: {types}.": "資料夾規則「{rule}」僅接受：{types}。",
+    "Folder rule \"{rule}\" refuses: {types}.": "資料夾規則「{rule}」會拒絕：{types}。",
     "Folder rules": "資料夾規則",
     "Folder tails: the last bytes of many files of a folder in one request": "Folder tails：單次請求中，某資料夾內多份檔案的最後幾個位元組",
     "Folders": "資料夾",
@@ -146,6 +149,12 @@
     "How to use this rule": "如何使用此規則",
     "Images": "圖片",
     "In Files in the browser, a message tells such an administrator when the rule would have refused a file.": "在瀏覽器中的「檔案」頁面中，當規則本應拒絕某個檔案時，系統會向該管理員顯示一則訊息。",
+    "In Files, its folders show a filter, not the CryptoCult mark, because the content is not checked.": "在「檔案」中，其資料夾顯示的是篩選器圖示，而非CryptoCult標誌，因為系統並未檢查內容。",
+    "In Files, its folders show a filter, not the CryptoCult mark, because the rule always accepts other files besides the usual lock and temporary files.": "在「檔案」應用程式中，其資料夾顯示的是篩選器圖示，而非CryptoCult標誌，因為該規則除了常見的鎖定檔和暫存檔外，始終會接受其他檔案。",
+    "In Files, its folders show a filter.": "在「檔案」應用程式中，其資料夾會顯示一個篩選器。",
+    "In Files, its folders show no mark, because the rule only reports.": "在「檔案」應用程式中，其資料夾不會顯示標記，因為該規則僅具報告功能。",
+    "In Files, its folders show no mark, because the rule's tag is no longer restricted.": "在「檔案」應用程式中，其資料夾不會顯示任何標記，因為該規則的標籤已不再受限。",
+    "In Files, its folders show the CryptoCult mark; where an overwrite cannot be refused, they show a filter.": "在「檔案」應用程式中，其資料夾會顯示CryptoCult標誌；若無法拒絕覆寫操作，則會顯示濾網圖示。",
     "In Files: open the folder's menu (⋯), choose \"{manage}\", tick \"{tag}\" and choose \"{apply}\". This needs the right to change the folder. The \"{filter}\" filter above the list of files only shows tagged files; it does not tag them.": "在「檔案」中：開啟資料夾的選單（⋯），選擇「{manage}」，勾選「{tag}」，然後選擇「{apply}」。此操作需要具備修改該資料夾的權限。位於檔案清單上方的「{filter}」篩選器僅會顯示已標籤的檔案；它並不會對檔案進行標籤。",
     "In X-CFU-Compose, a range ends before it starts.": "在 X-CFU-Compose 中，某個範圍在開始之前就已結束。",
     "In X-CFU-Compose, each range must read %1$s or %2$s.": "在 X-CFU-Compose 中，每個範圍必須為 %1$s 或 %2$s。",

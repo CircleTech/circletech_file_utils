@@ -8,7 +8,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 # DeepL
-#: lib/Filter/Gate.php:467
+#: lib/Filter/Gate.php:512
 #, php-format
 msgid ""
 "\"%1$s\" is not allowed here: its content is not of the type \"%3$s\" (folder rule \"%2$s\")."
@@ -16,7 +16,7 @@ msgstr ""
 "此處不允許存放「%1$s」：其內容並非「%3$s」類型（資料夾規則「%2$s」）。"
 
 # DeepL
-#: lib/Filter/Gate.php:469
+#: lib/Filter/Gate.php:514
 #, php-format
 msgid ""
 "\"%1$s\" is not allowed here: its content is of the type \"%3$s\", but its name suggests the type \"%4$s\" (folder rule \"%2$s\")."
@@ -24,7 +24,7 @@ msgstr ""
 "此處不允許「%1$s」：其內容類型為「%3$s」，但其名稱暗示的類型為「%4$s」（資料夾規則「%2$s」）。"
 
 # DeepL
-#: lib/Filter/Gate.php:471
+#: lib/Filter/Gate.php:516
 #, php-format
 msgid ""
 "\"%1$s\" is not allowed here: its content is of the type \"%3$s\", which the folder rule \"%2$s\" does not accept."
@@ -32,7 +32,7 @@ msgstr ""
 "此處不允許「%1$s」：其內容類型為「%3$s」，而資料夾規則「%2$s」不接受此類型。"
 
 # DeepL
-#: lib/Filter/Gate.php:459
+#: lib/Filter/Gate.php:504
 #, php-format
 msgid ""
 "\"%1$s\" is not allowed here: the folder rule \"%2$s\" accepts this name only for small helper files such as lock files, of at most %3$s."
@@ -40,7 +40,7 @@ msgstr ""
 "此處不允許使用「%1$s」：資料夾規則「%2$s」僅允許此名稱用於大小不超過 %3$s 的小型輔助檔案（例如鎖定檔案）。"
 
 # DeepL
-#: lib/Filter/Gate.php:456
+#: lib/Filter/Gate.php:501
 #, php-format
 msgid ""
 "\"%1$s\" is not allowed here: the folder rule \"%2$s\" does not accept this file type."
@@ -48,7 +48,7 @@ msgstr ""
 "此處不允許「%1$s」：資料夾規則「%2$s」不接受此檔案類型。"
 
 # DeepL
-#: lib/Filter/Gate.php:462
+#: lib/Filter/Gate.php:507
 #, php-format
 msgid ""
 "\"%1$s\" is not allowed here: the folder rule \"%2$s\" needs its content checked, and the check could not decide."
@@ -57,14 +57,14 @@ msgstr ""
 
 # DeepL
 #. an error of the settings API; "ids" is a name in the request, not translated; %s is a number
-#: lib/Controller/AdminController.php:521
+#: lib/Controller/AdminController.php:532
 #, php-format
 msgid "\"ids\" must be a list of 1 to %s report ids."
 msgstr "「ids」必須是 1 至 %s 之間的報告 ID 清單。"
 
 # DeepL
 #. an error of the settings API; "maxId", "count", "ruleId", "before" and null are names in the request, not translated
-#: lib/Controller/AdminController.php:533
+#: lib/Controller/AdminController.php:544
 msgid ""
 "\"maxId\" and \"count\" must be whole numbers from 1; \"ruleId\" and \"before\" whole numbers or null."
 msgstr ""
@@ -72,14 +72,14 @@ msgstr ""
 
 # DeepL
 #. an error of the settings API; "olderThanDays" is a name in the request, not translated; %s is a number
-#: lib/Controller/AdminController.php:467
+#: lib/Controller/AdminController.php:478
 #, php-format
 msgid "\"olderThanDays\" must be a whole number from 1 to %s."
 msgstr "「olderThanDays」必須是介於 1 至 %s 之間的整數。"
 
 # DeepL
 #. an error of the settings API; "reportRetentionDays" is a name in the request, not translated; %s is a number
-#: lib/Controller/AdminController.php:588
+#: lib/Controller/AdminController.php:599
 #, php-format
 msgid "\"reportRetentionDays\" must be a whole number from 0 to %s."
 msgstr "「reportRetentionDays」必須是介於 0 至 %s 之間的整數。"
@@ -92,7 +92,7 @@ msgid "\"tagId\" must be a whole number from 1 to %s."
 msgstr "「tagId」必須是介於 1 至 %s 之間的整數。"
 
 # DeepL
-#: js/admin.js:881
+#: js/admin.js:913
 msgid "\"{feature}\" is switched off: no file is checked, so none is marked."
 msgstr ""
 "「{feature}」已關閉：不會檢查任何檔案，因此也沒有任何檔案被標記。"
@@ -107,7 +107,7 @@ msgstr ""
 
 # Nextcloud dav
 #. a choice of the age limit for automatic deletion of reports: reports older than this number of days are deleted
-#: js/admin.js:1390
+#: js/admin.js:1422
 #, php-format
 msgid "%n day"
 msgid_plural "%n days"
@@ -140,41 +140,41 @@ msgstr[0] ""
 
 # DeepL
 #. after the path of a folder that another user keeps in their own files; {user} is that user's name
-#: js/admin.js:788
+#: js/admin.js:820
 msgid "(a file of {user})"
 msgstr "（{user} 的檔案）"
 
 # DeepL
-#: js/admin.js:785
+#: js/admin.js:817
 msgid "(a file)"
 msgstr "(一個檔案)"
 
 # DeepL
 #. after the path of a folder that another user keeps in their own files; {user} is that user's name
-#: js/admin.js:788
+#: js/admin.js:820
 msgid "(a folder of {user})"
 msgstr "（{user} 的資料夾）"
 
 # DeepL
 #. after the name of a deleted folder; {user} is the user in whose trash it is
-#: js/admin.js:791
+#: js/admin.js:823
 msgid "(in the trash of {user})"
 msgstr "（位於 {user} 的垃圾桶中）"
 
 # DeepL
 #. in the list of a rule's folders, for an item that was deleted for good
-#: js/admin.js:803
+#: js/admin.js:835
 msgid "(no longer exists)"
 msgstr "（已不復存在）"
 
 # DeepL
-#: js/admin.js:1669
+#: js/admin.js:1701
 msgid "(no user)"
 msgstr "(無使用者)"
 
 # DeepL
 #. after a folder that another Nextcloud server shares: the rule sees only what is written to it through this server, and judges uploads by their names, not their content
-#: js/admin.js:794
+#: js/admin.js:826
 msgid ""
 "(shared from another server: the rule judges only what is written through this server, uploads by name only)"
 msgstr ""
@@ -191,23 +191,23 @@ msgid "A Content-Length header is required."
 msgstr "必須提供 Content-Length 標頭。"
 
 # DeepL
-#: lib/Controller/AdminController.php:226
+#: lib/Controller/AdminController.php:237
 msgid "A change of a rule must give all of its settings."
 msgstr "修改規則時，必須提供該規則的所有設定。"
 
 # DeepL
 #. a line that opens a command for the server's command line that sets an age limit the list does not offer; "different": another value of the same limit, not one more limit
-#: js/admin.js:1354
+#: js/admin.js:1386
 msgid "A different age limit, set on the server's command line"
 msgstr "在伺服器命令列上設定的另一種存留期限"
 
 # DeepL
-#: js/admin.js:797
+#: js/admin.js:829
 msgid "A file shared from another server"
 msgstr "從另一台伺服器共享的檔案"
 
 # DeepL
-#: js/admin.js:800
+#: js/admin.js:832
 msgid "A file that you cannot open in your Files"
 msgstr "一個您無法在「檔案」中開啟的檔案"
 
@@ -220,7 +220,7 @@ msgstr ""
 
 # DeepL
 #. the title of the dialog that chooses a folder for the rule; {name} is the rule's name
-#: js/admin.js:833
+#: js/admin.js:865
 msgid "A folder for the rule \"{name}\""
 msgstr "適用於規則「{name}」的資料夾"
 
@@ -232,12 +232,12 @@ msgstr ""
 "若某個資料夾掛載於帶有標籤的資料夾內（例如外部儲存裝置或接收至該處的共享資料夾），則該資料夾不會遵循其外層資料夾的規則，而需自行設定標籤。"
 
 # DeepL
-#: js/admin.js:797
+#: js/admin.js:829
 msgid "A folder shared from another server"
 msgstr "從另一台伺服器共享的資料夾"
 
 # DeepL
-#: js/admin.js:800
+#: js/admin.js:832
 msgid "A folder that you cannot open in your Files"
 msgstr "一個您無法在「檔案」中開啟的資料夾"
 
@@ -249,13 +249,13 @@ msgstr ""
 "此名稱保留給小型輔助檔案使用，但此檔案的體積已超出輔助檔案的範圍"
 
 # DeepL
-#: lib/Controller/AdminController.php:755
+#: lib/Controller/AdminController.php:766
 #, php-format
 msgid "A rule can exempt at most %s accounts."
 msgstr "每項規則最多可豁免 %s 個帳戶。"
 
 # DeepL
-#: lib/Controller/AdminController.php:357
+#: lib/Controller/AdminController.php:368
 msgid "A rule can only be put on a folder."
 msgstr "規則僅能套用至資料夾。"
 
@@ -267,30 +267,30 @@ msgstr ""
 "規則決定資料夾接受哪些檔案類型：僅限清單中列出的類型，或除清單外皆可。該規則會檢查檔案的內容，而不僅是檔案名稱，因此將名稱改為「.pdf」的程式檔案也會被偵測到。規則可選擇拒絕此類檔案並通報，或僅通報而不拒絕。"
 
 # DeepL
-#: lib/Controller/AdminController.php:631
+#: lib/Controller/AdminController.php:642
 msgid "A rule either allows or bans the types it lists."
 msgstr "每項規則會允許或禁止其所列出的檔案類型。"
 
 # DeepL
-#: lib/Controller/AdminController.php:634
+#: lib/Controller/AdminController.php:645
 msgid "A rule either refuses and reports, or only reports."
 msgstr ""
 "每項規則會採取「拒絕並通報」或「僅通報」其中一種動作。"
 
 # DeepL
-#: lib/Controller/AdminController.php:628
+#: lib/Controller/AdminController.php:639
 msgid "A rule needs a name of at most 200 characters."
 msgstr "每項規則的名稱長度不得超過 200 個字元。"
 
 # DeepL
-#: lib/Controller/AdminController.php:678
+#: lib/Controller/AdminController.php:689
 msgid ""
 "A rule needs a restricted tag: visible to users, assignable by administrators only."
 msgstr ""
 "規則需設定「受限」標籤：僅對使用者可見，且僅限管理員設定。"
 
 # DeepL
-#: lib/Controller/AdminController.php:654
+#: lib/Controller/AdminController.php:665
 msgid "A rule needs at least one file type or extension."
 msgstr "每項規則至少需指定一種檔案類型或副檔名。"
 
@@ -319,26 +319,26 @@ msgid "Accepts only: {types}"
 msgstr "僅接受：{types}"
 
 # DeepL
-#: js/admin.js:774
+#: js/admin.js:806
 msgid "Actions"
 msgstr "操作"
 
 # DeepL
 #. a button that opens a dialog to choose one of the user's folders for the rule
-#: js/admin.js:738
+#: js/admin.js:770
 msgid "Add a folder…"
 msgstr "新增資料夾…"
 
 # DeepL
 #. the label of a list in the section of reports: reports older than the chosen number of days are deleted automatically, once a day
-#: js/admin.js:1344
+#: js/admin.js:1376
 msgid "Age limit for automatic deletion"
 msgstr "自動刪除的時限"
 
 # DeepL
 #. the first choice of the list that chooses whose reports are shown: the reports of every rule
 #. a line of the question before reports are deleted: they are of every rule
-#: js/admin.js:1201 js/admin.js:1258
+#: js/admin.js:1233 js/admin.js:1290
 msgid "All rules"
 msgstr "所有規則"
 
@@ -372,13 +372,13 @@ msgstr ""
 "您發出的另一項Range hash請求正在執行中。請待其完成後再試一次。"
 
 # DeepL
-#: lib/Controller/AdminController.php:191
+#: lib/Controller/AdminController.php:202
 msgid "Another rule already uses this tag."
 msgstr "已有另一項規則使用了此標籤。"
 
 # DeepL
 #. an error when a folder rule is created; its tag in Files is named after the rule
-#: lib/Controller/AdminController.php:692
+#: lib/Controller/AdminController.php:703
 msgid "Another tag already has this name: choose another name for the rule."
 msgstr ""
 "已有另一個標籤使用此名稱：請為該規則選擇另一個名稱。"
@@ -390,31 +390,31 @@ msgid "Archives"
 msgstr "壓縮檔"
 
 # Nextcloud core
-#: js/admin.js:1106
+#: js/admin.js:1138
 msgid "Cancel"
 msgstr "取消"
 
 # DeepL
 #. asked before the age limit for automatic deletion of reports is changed so that kept reports are older than it; lines with the new limit and their number follow
-#: js/admin.js:1494
+#: js/admin.js:1526
 msgid "Change the limit? The daily job will delete the older reports."
 msgstr "要更改限制嗎？每日定時任務會刪除較舊的報告。"
 
 # DeepL
 #. the label of a checkbox: an option that is on when ticked; not a command
-#: js/admin.js:1088
+#: js/admin.js:1120
 msgid "Check the content of files of the ticked types, not only their names"
 msgstr "檢查已勾選類型之檔案的內容，而不僅是其名稱"
 
 # DeepL
 #. the label of a check box that chooses every report shown on this page of the list
-#: js/admin.js:1626
+#: js/admin.js:1658
 msgid "Choose all reports on this page"
 msgstr "選取本頁上的所有報告"
 
 # DeepL
 #. how many reports are chosen in the list, for deletion
-#: js/admin.js:1301
+#: js/admin.js:1333
 msgid "Chosen: {count}"
 msgstr "已選取：{count}"
 
@@ -425,12 +425,12 @@ msgid "CircleTech File Utils"
 msgstr "CircleTech – 檔案實用工具"
 
 # Nextcloud core
-#: js/admin.js:1580
+#: js/admin.js:1612
 msgid "Clipboard not available, please copy manually"
 msgstr "無法使用剪貼簿，請手動複製"
 
 # DeepL
-#: js/admin.js:164 js/admin.js:900
+#: js/admin.js:164 js/admin.js:932
 msgid "Close"
 msgstr "關閉"
 
@@ -492,27 +492,27 @@ msgid "Containers"
 msgstr "容器"
 
 # DeepL
-#: js/admin.js:708
+#: js/admin.js:739
 msgid ""
 "Content checked; a file the check cannot decide on is let through and reported."
 msgstr ""
 "內容已通過檢查；若檢查無法判定某檔案的性質，該檔案將被放行並記錄在案。"
 
 # DeepL
-#: js/admin.js:707
+#: js/admin.js:738
 msgid "Content checked; a file the check cannot decide on is refused."
 msgstr ""
 "內容已通過檢查；若檢查無法判定某檔案的性質，該檔案將被拒絕。"
 
 # DeepL
 #. told to screen readers once a command was copied to the clipboard
-#: js/admin.js:1585
+#: js/admin.js:1617
 msgid "Copied"
 msgstr "已複製"
 
 # Nextcloud core
 #. the tooltip and the name of a button that copies a command to the clipboard
-#: js/admin.js:1563
+#: js/admin.js:1595
 msgid "Copy"
 msgstr "複製"
 
@@ -543,14 +543,14 @@ msgstr "無法寫入新檔案。"
 
 # DeepL
 #. a label in a rule's details, before when the rule was created
-#: js/admin.js:724
+#: js/admin.js:756
 msgid "Created"
 msgstr "建立於"
 
 # DeepL
 #. column heading of the table of folder rules: the administrator who created the rule
 #. a label in a rule's details, before the administrator who created the rule
-#: js/admin.js:365 js/admin.js:726
+#: js/admin.js:365 js/admin.js:758
 msgid "Created by"
 msgstr "建立者"
 
@@ -561,59 +561,59 @@ msgstr "CryptoCult容器"
 
 # DeepL
 #. the last choice of the age-limit list when the limit stored on the server is not valid (set on the command line, and not a whole number of days from 0 to 36500); no report is deleted by age then
-#: js/admin.js:1413
+#: js/admin.js:1445
 msgid "Custom: invalid value"
 msgstr "自訂：無效值"
 
 # DeepL
 #. the last choice of the age-limit list: a limit set on the server's command line that the list does not offer; {limit} is a number of days, as "45 days"
-#: js/admin.js:1416
+#: js/admin.js:1448
 msgid "Custom: {limit}"
 msgstr "自訂：{limit}"
 
 # DeepL
 #. a button that deletes the whole rule
-#: js/admin.js:752
+#: js/admin.js:784
 msgid "Delete"
 msgstr "刪除"
 
 # DeepL
 #. a button that deletes every report the list's filter (rule, date) matches, on every page
-#: js/admin.js:1366
+#: js/admin.js:1398
 msgid "Delete all matching reports"
 msgstr "刪除所有符合條件的報告"
 
 # DeepL
 #. asked before every report the list's filter matches is deleted; lines with their number, the rule and the date follow
-#: js/admin.js:1831
+#: js/admin.js:1863
 msgid "Delete all reports that match?"
 msgstr "刪除所有符合條件的報告嗎？"
 
 # DeepL
 #. asked before every report of every rule is deleted, with no date; lines with their number and "All rules" follow
-#: js/admin.js:1829
+#: js/admin.js:1861
 msgid "Delete all reports?"
 msgstr "刪除所有報告？"
 
 # DeepL
 #. a button that deletes the reports chosen in the list
-#: js/admin.js:1686
+#: js/admin.js:1718
 msgid "Delete the chosen reports"
 msgstr "刪除選中的報告"
 
 # DeepL
 #. asked before the reports chosen in the list are deleted; a line with their number follows
-#: js/admin.js:1776
+#: js/admin.js:1808
 msgid "Delete the chosen reports?"
 msgstr "要刪除選定的報告嗎？"
 
 # DeepL
-#: js/admin.js:947
+#: js/admin.js:979
 msgid "Delete the rule \"{name}\"?"
 msgstr "刪除規則「{name}」？"
 
 # DeepL
-#: js/admin.js:948
+#: js/admin.js:980
 msgid ""
 "Delete the rule \"{name}\"? Its tag stays on the folders, without effect, until you remove it in Files."
 msgstr ""
@@ -621,13 +621,13 @@ msgstr ""
 
 # DeepL
 #. a group in the list that chooses whose reports are shown: rules that were deleted but still have reports
-#: js/admin.js:1211
+#: js/admin.js:1243
 msgid "Deleted rules"
 msgstr "已刪除的規則"
 
 # DeepL
 #. shown while reports are being deleted, which can take a while for many
-#: js/admin.js:1740
+#: js/admin.js:1772
 msgid "Deleting reports…"
 msgstr "正在刪除報告……"
 
@@ -649,19 +649,19 @@ msgid "Documents"
 msgstr "文件"
 
 # Nextcloud settings
-#: js/admin.js:749
+#: js/admin.js:781
 msgid "Edit"
 msgstr "編輯"
 
 # DeepL
 #. the heading of the form that changes a rule; not a command
-#: js/admin.js:1081
+#: js/admin.js:1113
 msgid "Edit the rule \"{name}\""
 msgstr "編輯規則「{name}」"
 
 # DeepL
 #. an error: the date field holds a date that is not complete, or one before 1970; {field} is the field's label, "Made before"
-#: js/admin.js:1802
+#: js/admin.js:1834
 msgid "Enter a whole date from 1970 on in \"{field}\", or empty the field."
 msgstr ""
 "請在「{field}」中輸入 1970 年或之後的完整日期，或將該欄位清空。"
@@ -682,32 +682,32 @@ msgid "Excel spreadsheet"
 msgstr "Excel 試算表"
 
 # DeepL
-#: lib/Controller/AdminController.php:744 lib/Controller/AdminController.php:749
+#: lib/Controller/AdminController.php:755 lib/Controller/AdminController.php:760
 msgid "Exempt accounts are given as a list of user ids."
 msgstr "豁免帳戶以使用者 ID 清單的形式列出。"
 
 # DeepL
 #. column heading of the table of folder rules: how many administrators the rule does not judge
 #. a heading: administrators whose writes the rule does not judge
-#: js/admin.js:361 js/admin.js:740 js/admin.js:1006
+#: js/admin.js:361 js/admin.js:772 js/admin.js:1038
 msgid "Exempt administrators"
 msgstr "豁免的管理員"
 
 # DeepL
 #. column heading: the path of the file
-#: js/admin.js:1649
+#: js/admin.js:1681
 msgid "File"
 msgstr "檔案"
 
 # DeepL
 #. column heading: the file type that the file's content has
-#: js/admin.js:1655
+#: js/admin.js:1687
 msgid "File type by content"
 msgstr "依內容判定的檔案類型"
 
 # DeepL
 #. column heading: the file type that the file's name (its extension) gives
-#: js/admin.js:1653
+#: js/admin.js:1685
 msgid "File type by name"
 msgstr "依名稱判別檔案類型"
 
@@ -720,14 +720,14 @@ msgstr ""
 "違反規則的檔案，按時間由新至舊排序。每則報告也會寫入 Nextcloud 日誌，除非其「loglevel」設定高於「警告」等級。"
 
 # DeepL
-#: js/admin.js:884
+#: js/admin.js:916
 msgid ""
 "Files whose names break this rule are marked. Files that are already here stay as they are."
 msgstr ""
 "名稱違反此規則的檔案會被標記。原本已存在的檔案則維持原狀。"
 
 # DeepL
-#: js/admin.js:883
+#: js/admin.js:915
 msgid ""
 "Files whose names break this rule are marked. The preview judges names only; an upload is checked by its content too. Files that are already here stay as they are."
 msgstr ""
@@ -735,7 +735,7 @@ msgstr ""
 
 # DeepL
 #. column heading: a folder that the rule covers, and where it is
-#: js/admin.js:773
+#: js/admin.js:805
 msgid "Folder"
 msgstr "資料夾"
 
@@ -768,6 +768,24 @@ msgstr[0] ""
 "資料夾規則「%1$s」：有 %n 個資料夾寫入了違反此規則的檔案"
 
 # DeepL
+#. in a box on a folder in Files; {rule} is the name an administrator gave a folder rule; CryptoCult containers are files in CryptoCult's own format (.cedc)
+#: src/files.js:322
+msgid "Folder rule \"{rule}\" accepts only CryptoCult containers."
+msgstr "資料夾規則「{rule}」僅接受 CryptoCult 容器。"
+
+# DeepL
+#. in a box on a folder in Files; {rule} is the name an administrator gave a folder rule; {types} is a list of file types, such as "PDF document and Word document"
+#: src/files.js:325
+msgid "Folder rule \"{rule}\" accepts only: {types}."
+msgstr "資料夾規則「{rule}」僅接受：{types}。"
+
+# DeepL
+#. in a box on a folder in Files; {rule} is the name an administrator gave a folder rule; {types} is a list of file types, such as "Windows program and installer"
+#: src/files.js:328
+msgid "Folder rule \"{rule}\" refuses: {types}."
+msgstr "資料夾規則「{rule}」會拒絕：{types}。"
+
+# DeepL
 #: templates/admin.php:18
 msgid "Folder rules"
 msgstr "資料夾規則"
@@ -782,7 +800,7 @@ msgstr ""
 # DeepL
 #. column heading of the table of folder rules: how many folders the rule covers
 #. a heading: the folders that the rule covers
-#: js/admin.js:359 js/admin.js:732
+#: js/admin.js:359 js/admin.js:764
 msgid "Folders"
 msgstr "資料夾"
 
@@ -797,19 +815,19 @@ msgid "GPX geographic data"
 msgstr "GPX 地理資料"
 
 # DeepL
-#: lib/Controller/AdminController.php:271 lib/Controller/AdminController.php:812
+#: lib/Controller/AdminController.php:282 lib/Controller/AdminController.php:823
 msgid "Give \"enabled\" as true or false."
 msgstr "請將「enabled」設為 true 或 false。"
 
 # DeepL
 #. an error of the settings API; "ids", "maxId", "count", "ruleId" and "before" are names in the request, not translated
-#: lib/Controller/AdminController.php:513
+#: lib/Controller/AdminController.php:524
 msgid "Give either \"ids\" or all of \"maxId\", \"count\", \"ruleId\" and \"before\"."
 msgstr ""
 "請提供「ids」，或同時提供「maxId」、「count」、「ruleId」及「before」這四項參數。"
 
 # DeepL
-#: lib/Controller/AdminController.php:337
+#: lib/Controller/AdminController.php:348
 msgid "Give the folder either by its path or by its file id."
 msgstr "請透過路徑或檔案 ID 指定該資料夾。"
 
@@ -830,7 +848,7 @@ msgstr "HTML 文件"
 
 # DeepL
 #. a small heading above the steps that give a folder this rule's tag in the Files app
-#: js/admin.js:814
+#: js/admin.js:846
 msgid "How to use this rule"
 msgstr "如何使用此規則"
 
@@ -841,15 +859,61 @@ msgstr "圖片"
 
 # DeepL
 #. a hint under a list of administrators whose files the folder rule does not refuse; "Files" is the Nextcloud app
-#: js/admin.js:1009
+#: js/admin.js:1041
 msgid ""
 "In Files in the browser, a message tells such an administrator when the rule would have refused a file."
 msgstr ""
 "在瀏覽器中的「檔案」頁面中，當規則本應拒絕某個檔案時，系統會向該管理員顯示一則訊息。"
 
 # DeepL
+#. in a folder rule's details. "Files" is Nextcloud's Files app; a filter is a funnel picture on the icons of the rule's folders, the CryptoCult mark is CryptoCult's logo
+#: js/admin.js:716
+msgid ""
+"In Files, its folders show a filter, not the CryptoCult mark, because the content is not checked."
+msgstr ""
+"在「檔案」中，其資料夾顯示的是篩選器圖示，而非CryptoCult標誌，因為系統並未檢查內容。"
+
+# DeepL
+#. in a folder rule's details. "Files" is Nextcloud's Files app; a filter is a funnel picture, the CryptoCult mark is CryptoCult's logo; lock and temporary files are those Office and the systems write beside documents
+#: js/admin.js:719
+msgid ""
+"In Files, its folders show a filter, not the CryptoCult mark, because the rule always accepts other files besides the usual lock and temporary files."
+msgstr ""
+"在「檔案」應用程式中，其資料夾顯示的是篩選器圖示，而非CryptoCult標誌，因為該規則除了常見的鎖定檔和暫存檔外，始終會接受其他檔案。"
+
+# DeepL
+#. in a folder rule's details. "Files" is Nextcloud's Files app; a filter is a funnel picture on the icons of the rule's folders
+#: js/admin.js:722
+msgid "In Files, its folders show a filter."
+msgstr ""
+"在「檔案」應用程式中，其資料夾會顯示一個篩選器。"
+
+# DeepL
+#. in a folder rule's details. "Files" is Nextcloud's Files app; a mark is a small picture on the icons of the rule's folders
+#: js/admin.js:725
+msgid "In Files, its folders show no mark, because the rule only reports."
+msgstr ""
+"在「檔案」應用程式中，其資料夾不會顯示標記，因為該規則僅具報告功能。"
+
+# DeepL
+#. in a folder rule's details. "Files" is Nextcloud's Files app; a restricted tag is one that users see and only administrators may assign
+#: js/admin.js:728
+msgid ""
+"In Files, its folders show no mark, because the rule's tag is no longer restricted."
+msgstr ""
+"在「檔案」應用程式中，其資料夾不會顯示任何標記，因為該規則的標籤已不再受限。"
+
+# DeepL
+#. in a folder rule's details. "Files" is Nextcloud's Files app; the CryptoCult mark is CryptoCult's logo, a small picture on the icons of the rule's folders; a filter is a funnel picture
+#: js/admin.js:713
+msgid ""
+"In Files, its folders show the CryptoCult mark; where an overwrite cannot be refused, they show a filter."
+msgstr ""
+"在「檔案」應用程式中，其資料夾會顯示CryptoCult標誌；若無法拒絕覆寫操作，則會顯示濾網圖示。"
+
+# DeepL
 #. {manage}, {apply} and {filter} are the names of a menu item, a button and a filter on the Files page, {tag} is the rule's tag as the Files page shows it; ⋯ is the menu button of the folder's row
-#: js/admin.js:817
+#: js/admin.js:849
 msgid ""
 "In Files: open the folder's menu (⋯), choose \"{manage}\", tick \"{tag}\" and choose \"{apply}\". This needs the right to change the folder. The \"{filter}\" filter above the list of files only shows tagged files; it does not tag them."
 msgstr ""
@@ -918,7 +982,7 @@ msgstr "其內容不符合規則"
 
 # DeepL
 #. beside a file in the preview of a folder: the file's name breaks the rule, and the rule only reports such files
-#: js/admin.js:879
+#: js/admin.js:911
 msgid ""
 "Its name breaks the rule: the rule would let an upload of it through and report it"
 msgstr ""
@@ -926,7 +990,7 @@ msgstr ""
 
 # DeepL
 #. beside a file in the preview of a folder: the file's name breaks the rule, and the rule refuses such files
-#: js/admin.js:877
+#: js/admin.js:909
 msgid "Its name breaks the rule: the rule would refuse an upload of it"
 msgstr "其名稱違反了規則：該規則會拒絕上傳此檔案"
 
@@ -941,7 +1005,7 @@ msgid "JPEG image"
 msgstr "JPEG 影像"
 
 # DeepL
-#: js/admin.js:705
+#: js/admin.js:736
 msgid "Judged by names only."
 msgstr "僅從名稱判斷。"
 
@@ -960,13 +1024,13 @@ msgstr ""
 
 # DeepL
 #. column heading of the table of folder rules: when the rule was last changed, and by whom
-#: js/admin.js:367 js/admin.js:730
+#: js/admin.js:367 js/admin.js:762
 msgid "Last changed"
 msgstr "最後修改時間"
 
 # DeepL
 #. the label of a text field with one file name pattern per line, such as "~$*" for Office's lock files
-#: js/admin.js:1092
+#: js/admin.js:1124
 msgid ""
 "Lock and temporary files that the folder takes even when it accepts only some types: one name pattern per line, where * stands for any text. A pattern ending in * still needs an extension the rule accepts. Such a file passes when its content is of an accepted type, or of no type the app knows and at most 1 MB."
 msgstr ""
@@ -975,13 +1039,13 @@ msgstr ""
 # DeepL
 #. the label of a date: only reports made before that day are shown (and deleted)
 #. an error: the date field holds a date that is not complete, or one before 1970; {field} is the field's label, "Made before"
-#: js/admin.js:1363 js/admin.js:1802
+#: js/admin.js:1395 js/admin.js:1834
 msgid "Made before"
 msgstr "「建立於」"
 
 # DeepL
 #. a line of the question before reports are deleted: only those made before that day; the day's own reports stay
-#: js/admin.js:1837
+#: js/admin.js:1869
 msgid "Made before: {date} (reports made that day stay)"
 msgstr "建立於：{date}（當天建立的報告將保留）"
 
@@ -1003,19 +1067,19 @@ msgstr "模式"
 
 # DeepL
 #. column heading: when a file was last changed
-#: js/admin.js:892
+#: js/admin.js:924
 msgid "Modified"
 msgstr "修改日期"
 
 # DeepL
 #. the label of a text field; extensions are file name extensions such as "pdf"
-#: js/admin.js:1086
+#: js/admin.js:1118
 msgid "More file extensions, judged by the name only (separated by commas)"
 msgstr "更多僅根據名稱判斷的檔案副檔名（以逗號分隔）"
 
 # DeepL
 #. an error after the question before reports are deleted: more reports matched by then than the question counted
-#: lib/Controller/AdminController.php:547
+#: lib/Controller/AdminController.php:558
 msgid ""
 "More reports match now than when you were asked. Nothing was deleted; please try again."
 msgstr ""
@@ -1023,25 +1087,25 @@ msgstr ""
 
 # Nextcloud files
 #. column heading: the name of a file or folder
-#: js/admin.js:888 js/admin.js:1082
+#: js/admin.js:920 js/admin.js:1114
 msgid "Name"
 msgstr "名稱"
 
 # DeepL
 #. a line of that question: the new age limit, as "7 days"
-#: js/admin.js:1496
+#: js/admin.js:1528
 msgid "New limit: {limit}"
 msgstr "新限制：{limit}"
 
 # DeepL
 #. the heading of the form that changes a rule; not a command
-#: js/admin.js:689 js/admin.js:1081
+#: js/admin.js:689 js/admin.js:1113
 msgid "New rule"
 msgstr "新增規則"
 
 # DeepL
 #. a button that pages back to the newer reports in the list
-#: js/admin.js:1679
+#: js/admin.js:1711
 msgid "Newer reports"
 msgstr "較新的報告"
 
@@ -1052,17 +1116,17 @@ msgstr ""
 "Nextcloud 列出了此檔案，但其儲存空間中並未存有該檔案。"
 
 # DeepL
-#: js/admin.js:829
+#: js/admin.js:861
 msgid "Nextcloud's folder dialog is not available on this page."
 msgstr "此頁面不提供 Nextcloud 的資料夾對話方塊。"
 
 # DeepL
-#: js/admin.js:735
+#: js/admin.js:767
 msgid "No folder has this rule yet."
 msgstr "目前尚無任何資料夾套用此規則。"
 
 # DeepL
-#: js/admin.js:840
+#: js/admin.js:872
 msgid ""
 "No folder was chosen: open a folder in the dialog, then choose it. This page does not put a rule on the whole of your files."
 msgstr ""
@@ -1070,19 +1134,19 @@ msgstr ""
 
 # DeepL
 #. a choice of the age limit for automatic deletion of reports: reports stay until an administrator deletes them
-#: js/admin.js:1387
+#: js/admin.js:1419
 msgid "No limit"
 msgstr "無限制"
 
 # DeepL
 #. there was nothing to delete: no report matches the list's filter
-#: js/admin.js:1821
+#: js/admin.js:1853
 msgid "No report matches."
 msgstr "沒有任何報告符合條件。"
 
 # DeepL
 #. the list of reports is empty: no file broke a rule, or the reports were deleted, or none match the filter
-#: js/admin.js:1691
+#: js/admin.js:1723
 msgid "No reports."
 msgstr "沒有報告。"
 
@@ -1092,24 +1156,24 @@ msgid "No rules yet."
 msgstr "目前尚無任何規則。"
 
 # DeepL
-#: lib/Controller/AdminController.php:710
+#: lib/Controller/AdminController.php:721
 msgid "No such rule."
 msgstr "沒有這樣的規則。"
 
 # DeepL
 #. an error of the API: no tag in Nextcloud has the id given
-#: lib/Controller/AdminController.php:675 lib/Controller/SandboxController.php:60
+#: lib/Controller/AdminController.php:686 lib/Controller/SandboxController.php:60
 msgid "No such tag."
 msgstr "沒有此標籤。"
 
 # DeepL
 #. under the heading "Exempt administrators": no administrator is exempt from this rule
-#: js/admin.js:743
+#: js/admin.js:775
 msgid "None"
 msgstr "無"
 
 # DeepL
-#: lib/Controller/AdminController.php:649
+#: lib/Controller/AdminController.php:660
 #, php-format
 msgid "Not a file extension: %s"
 msgstr "非檔案副檔名：%s"
@@ -1122,13 +1186,13 @@ msgstr "沒有足夠的可用空間存放新檔案。"
 # DeepL
 #. in the column "Created by", for a rule made before the app recorded who made it
 #. in a rule's details after "Created by", for a rule made before the app recorded who made it
-#: js/admin.js:450 js/admin.js:729
+#: js/admin.js:450 js/admin.js:761
 msgid "Not recorded"
 msgstr "未記錄"
 
 # DeepL
 #. the outcome of a file that broke a rule: refused, or not refused
-#: js/admin.js:1675
+#: js/admin.js:1707
 msgid "Not refused"
 msgstr "未被拒絕"
 
@@ -1168,13 +1232,13 @@ msgstr "未被拒絕：一次移入的檔案數量過多，無法全部檢查"
 
 # DeepL
 #. below a list: how many more items there are that the list does not show
-#: js/admin.js:768
+#: js/admin.js:800
 msgid "Not shown: more than {count}"
 msgstr "未顯示：超過 {count} 項"
 
 # DeepL
 #. below a list: how many more items there are that the list does not show
-#: js/admin.js:768 js/admin.js:907
+#: js/admin.js:800 js/admin.js:939
 msgid "Not shown: {count}"
 msgstr "未顯示：{count}"
 
@@ -1213,7 +1277,7 @@ msgstr "ODT 文件"
 
 # DeepL
 #. a button that pages on to the older reports in the list
-#: js/admin.js:1682
+#: js/admin.js:1714
 msgid "Older reports"
 msgstr "較早的報告"
 
@@ -1238,7 +1302,7 @@ msgstr ""
 "在伺服器的命令列中，可將該規則的標籤套用至任何資料夾，且標籤名稱必須與規則中顯示的完全一致："
 
 # DeepL
-#: lib/Controller/AdminController.php:763
+#: lib/Controller/AdminController.php:774
 #, php-format
 msgid "Only an administrator can be exempt from a rule: %s"
 msgstr "僅有管理員可豁免於規則之外：%s"
@@ -1250,13 +1314,13 @@ msgid "Only reports"
 msgstr "僅進行通報"
 
 # DeepL
-#: js/admin.js:1011
+#: js/admin.js:1043
 msgid "Only the first {count} administrators are listed here."
 msgstr "此處僅列出前 {count} 位管理員。"
 
 # DeepL
 #. a link that opens the folder on Nextcloud's Files page
-#: js/admin.js:910
+#: js/admin.js:942
 msgid "Open in Files"
 msgstr "在「檔案」中開啟"
 
@@ -1266,7 +1330,7 @@ msgid "OpenDocument file"
 msgstr "OpenDocument 檔案"
 
 # DeepL
-#: js/admin.js:1656
+#: js/admin.js:1688
 msgid "Outcome"
 msgstr "結果"
 
@@ -1292,19 +1356,19 @@ msgstr "PowerPoint 簡報"
 
 # DeepL
 #. a button that shows the files of this folder and which of them break the rule
-#: js/admin.js:763
+#: js/admin.js:795
 msgid "Preview"
 msgstr "預覽"
 
 # DeepL
 #. the heading of the preview; {folder} is the folder's path, {name} the rule's name
-#: js/admin.js:903
+#: js/admin.js:935
 msgid "Preview of \"{folder}\" under the rule \"{name}\""
 msgstr "規則「{name}」下「{folder}」的預覽"
 
 # DeepL
 #. column heading: what was wrong with the file (a noun)
-#: js/admin.js:1651
+#: js/admin.js:1683
 msgid "Problem"
 msgstr "問題"
 
@@ -1327,19 +1391,19 @@ msgstr ""
 
 # DeepL
 #. a button beside the heading "Reports": reads the list of reports from the server again (a verb)
-#: js/admin.js:1372
+#: js/admin.js:1404
 msgid "Refresh"
 msgstr "重新整理"
 
 # Edited by hand, after DeepL
 #. shown after the button "Refresh" was used: when the list of reports was read from the server; {time} is a time of day
-#: js/admin.js:1721
+#: js/admin.js:1753
 msgid "Refreshed at {time}."
 msgstr "已於 {time} 重新整理。"
 
 # DeepL
 #. the label of a checkbox: an option that is on when ticked; not a command
-#: js/admin.js:1090
+#: js/admin.js:1122
 msgid ""
 "Refuse a file whose content the check cannot decide on (otherwise it is let through and reported)"
 msgstr ""
@@ -1347,7 +1411,7 @@ msgstr ""
 
 # DeepL
 #. the outcome of a file that broke a rule: refused, or not refused
-#: js/admin.js:1675
+#: js/admin.js:1707
 msgid "Refused"
 msgstr "遭拒絕"
 
@@ -1358,37 +1422,37 @@ msgid "Refuses and reports"
 msgstr "拒絕並通報"
 
 # DeepL
-#: js/admin.js:1001
+#: js/admin.js:1033
 msgid "Remove from the list"
 msgstr "從清單中移除"
 
 # DeepL
 #. a button that takes this folder out of the rule; the folder itself stays
-#: js/admin.js:765
+#: js/admin.js:797
 msgid "Remove from the rule"
 msgstr "從規則中移除"
 
 # DeepL
 #. asked before a single file is taken out of a rule; {path} is the file, {rule} the rule's name
-#: js/admin.js:927
+#: js/admin.js:959
 msgid "Remove the file \"{path}\" from the rule \"{rule}\"?"
 msgstr "是否要將檔案「{path}」從規則「{rule}」中移除？"
 
 # DeepL
 #. asked before a folder is taken out of a rule; {path} is the folder, {rule} the rule's name
-#: js/admin.js:925
+#: js/admin.js:957
 msgid "Remove the folder \"{path}\" from the rule \"{rule}\"?"
 msgstr "是否要將資料夾「{path}」從規則「{rule}」中移除？"
 
 # DeepL
 #. asked before a file whose path the page cannot show (shared from another server, or not in the administrator's files) is taken out of a rule
-#: js/admin.js:932
+#: js/admin.js:964
 msgid "Remove this file from the rule \"{rule}\"?"
 msgstr "是否要將此檔案從規則「{rule}」中移除？"
 
 # Edited by hand, after DeepL
 #. asked before a folder whose path the page cannot show (shared from another server, or not in the administrator's files) is taken out of a rule
-#: js/admin.js:930
+#: js/admin.js:962
 msgid "Remove this folder from the rule \"{rule}\"?"
 msgstr "是否要將此資料夾從規則「{rule}」中移除？"
 
@@ -1401,13 +1465,13 @@ msgstr "報告"
 
 # DeepL
 #. what a deletion did: how many reports it deleted
-#: js/admin.js:1765
+#: js/admin.js:1797
 msgid "Reports deleted: {count}."
 msgstr "已刪除的報告：{count}。"
 
 # DeepL
 #. a line of the question before reports are deleted: how many
-#: js/admin.js:1497 js/admin.js:1778 js/admin.js:1832
+#: js/admin.js:1529 js/admin.js:1810 js/admin.js:1864
 msgid "Reports: {count}"
 msgstr "報告：{count}"
 
@@ -1421,20 +1485,20 @@ msgstr "RTF 文件"
 #. column heading: what the rule says of the file
 #. the label of a list to choose which folder rule's reports are shown
 #. column heading: the folder rule the file broke
-#: js/admin.js:355 js/admin.js:894 js/admin.js:1360 js/admin.js:1645
+#: js/admin.js:355 js/admin.js:926 js/admin.js:1392 js/admin.js:1677
 msgid "Rule"
 msgstr "規則"
 
 # DeepL
 #. a line of the question before reports are deleted: they are of every rule
 #. a line of the question before reports are deleted: the rule whose reports they are
-#: js/admin.js:1258 js/admin.js:1263
+#: js/admin.js:1290 js/admin.js:1295
 msgid "Rule: {rule}"
 msgstr "規則：{rule}"
 
 # DeepL
 #. a line of the question before reports are deleted: the rule whose reports they are, deleted since
-#: js/admin.js:1267
+#: js/admin.js:1299
 msgid "Rule: {rule} (deleted)"
 msgstr "規則：{rule}（已刪除）"
 
@@ -1453,13 +1517,13 @@ msgstr ""
 
 # Nextcloud settings
 #. a button that saves the age limit chosen in the list before it
-#: js/admin.js:1098 js/admin.js:1348
+#: js/admin.js:1130 js/admin.js:1380
 msgid "Save"
 msgstr "儲存"
 
 # Nextcloud settings
 #. shown beside the Save button once the age limit was saved
-#: js/admin.js:1441
+#: js/admin.js:1473
 msgid "Saved"
 msgstr "已儲存"
 
@@ -1471,13 +1535,13 @@ msgstr "顯示此規則的報告"
 
 # DeepL
 #. column heading: the size of a file
-#: js/admin.js:890
+#: js/admin.js:922
 msgid "Size"
 msgstr "大小"
 
 # DeepL
 #. asked before a rule is switched off; {name} is the rule's name
-#: js/admin.js:598 js/admin.js:1136
+#: js/admin.js:598 js/admin.js:1168
 msgid ""
 "Switch off the rule \"{name}\"? Files in its folders will be neither refused nor reported until it is switched on again."
 msgstr ""
@@ -1506,7 +1570,7 @@ msgstr "已啟用"
 
 # DeepL
 #. the label of a checkbox: an option that is on when ticked; not a command
-#: js/admin.js:1095
+#: js/admin.js:1127
 msgid "Switched on: the rule judges what is written into its folders"
 msgstr "已啟用：該規則會對寫入其資料夾的內容進行判斷"
 
@@ -1523,7 +1587,7 @@ msgstr "標籤已刪除"
 
 # DeepL
 #. "Files" is the name of Nextcloud's Files app
-#: js/admin.js:721
+#: js/admin.js:752
 msgid "Tag in Files: {tag}"
 msgstr "「檔案」中的標籤：{tag}"
 
@@ -1574,7 +1638,7 @@ msgstr "管理員已關閉Range hash功能。"
 
 # DeepL
 #. shown under the age-limit list when the limit stored on the server is not valid (set on the server's command line); {max} is 36500, the highest limit, written as a number
-#: js/admin.js:1426
+#: js/admin.js:1458
 msgid ""
 "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age."
 msgstr ""
@@ -1644,7 +1708,7 @@ msgid "The file's size (%1$s) is not the expected size (%2$s)."
 msgstr "該檔案的大小 (%1$s) 與預期大小 (%2$s) 不符。"
 
 # DeepL
-#: js/admin.js:906
+#: js/admin.js:938
 msgid "The folder is empty."
 msgstr "該資料夾目前為空。"
 
@@ -1745,27 +1809,27 @@ msgstr ""
 
 # DeepL
 #. an error of the settings API; %s is the name of a field in the request, not translated
-#: lib/Controller/AdminController.php:487
+#: lib/Controller/AdminController.php:498
 #, php-format
 msgid "The request has a field it does not take: %s"
 msgstr "該請求包含一個未被接受的欄位：%s"
 
 # DeepL
-#: js/admin.js:1007
+#: js/admin.js:1039
 msgid ""
 "The rule does not judge files that these administrators write into the folders it covers, with any client or app. The app records nothing about such files: no report, no notification, no log line. This is meant for an account that converts files in place, such as a synchronization service. Only an administrator can be exempt, and only while Nextcloud lets the account act as an administrator."
 msgstr ""
 "該規則不會對這些管理員透過任何客戶端或應用程式寫入其所涵蓋資料夾的檔案進行判斷。此應用程式不會記錄此類檔案的任何資訊：無報告、無通知、無日誌記錄。此功能旨在供可就地轉換檔案的帳戶使用，例如同步服務。 僅有管理員可獲豁免，且僅在Nextcloud允許該帳戶以管理員身分運作期間方適用。"
 
 # DeepL
-#: js/admin.js:734
+#: js/admin.js:766
 msgid ""
 "The rule's tag was deleted in Nextcloud, so the rule covers no folder. Delete the rule and create it again."
 msgstr ""
 "該規則的標籤已在 Nextcloud 中被刪除，因此該規則目前未套用至任何資料夾。請刪除該規則並重新建立。"
 
 # DeepL
-#: lib/Controller/AdminController.php:365
+#: lib/Controller/AdminController.php:376
 msgid "The rule's tag was deleted in Nextcloud."
 msgstr "該規則的標籤已在 Nextcloud 中被刪除。"
 
@@ -1781,7 +1845,7 @@ msgstr "伺服器已取消寫入操作。"
 
 # DeepL
 #. an error: the server answered, but not with what the page expected
-#: js/admin.js:1490
+#: js/admin.js:1522
 msgid "The server's answer could not be read."
 msgstr "無法讀取伺服器的回應。"
 
@@ -1858,22 +1922,22 @@ msgstr "此檔案雖已與您共享，但您無權下載它。"
 
 # DeepL
 #. a heading; the two choices below complete the sentence
-#: js/admin.js:1045
+#: js/admin.js:1077
 msgid "This folder accepts"
 msgstr "此資料夾僅接受"
 
 # DeepL
-#: lib/Controller/AdminController.php:385
+#: lib/Controller/AdminController.php:396
 msgid "This folder does not carry the rule."
 msgstr "此資料夾未套用該規則。"
 
 # DeepL
-#: lib/Controller/AdminController.php:350
+#: lib/Controller/AdminController.php:361
 msgid "This folder is not in your files."
 msgstr "此資料夾不在您的檔案中。"
 
 # DeepL
-#: lib/Controller/AdminController.php:360
+#: lib/Controller/AdminController.php:371
 msgid ""
 "This folder is shared from another server, which stores it. A rule here would judge only what is written to it through this server, and uploads by their names only. Choose a folder that this server stores."
 msgstr ""
@@ -1881,12 +1945,12 @@ msgstr ""
 
 # DeepL
 #. an error when a folder rule is created; Kraken is an administration tool; a Sandbox is a Team folder for training whose contents get deleted
-#: lib/Controller/AdminController.php:187
+#: lib/Controller/AdminController.php:198
 msgid "This is the Sandbox tag: no folder rule may use it."
 msgstr "此為Sandbox標籤：任何資料夾規則均不得使用此標籤。"
 
 # DeepL
-#: lib/Controller/AdminController.php:354
+#: lib/Controller/AdminController.php:365
 msgid ""
 "This page does not put a rule on the whole of your files. Choose a folder inside them."
 msgstr ""
@@ -1895,7 +1959,7 @@ msgstr ""
 # DeepL
 #. on a folder rule; Kraken is an administration tool; a Sandbox is a Team folder for training whose contents get deleted
 #. an error on a folder rule's folders; Kraken is an administration tool; a Sandbox is a Team folder for training whose contents get deleted
-#: js/admin.js:717 lib/Controller/AdminController.php:703
+#: js/admin.js:748 lib/Controller/AdminController.php:714
 msgid ""
 "This rule uses the Sandbox tag: its folders can no longer be added or removed."
 msgstr ""
@@ -1903,19 +1967,19 @@ msgstr ""
 
 # DeepL
 #. column heading: the date and time a file broke the rule
-#: js/admin.js:1643
+#: js/admin.js:1675
 msgid "Time"
 msgstr "時間"
 
 # DeepL
 #. a short mark beside a folder in the Files app: a folder for training whose contents get deleted
-#: src/files.js:101
+#: src/files.js:107
 msgid "Training Sandbox"
 msgstr "訓練用Sandbox"
 
 # DeepL
 #. a banner in the Files app, in a folder for training whose contents can be deleted for good (past the trash) at any time
-#: src/files.js:47
+#: src/files.js:53
 msgid "Training Sandbox: everything here can be deleted for good at any time."
 msgstr "訓練用Sandbox：此處的所有內容皆可隨時永久刪除。"
 
@@ -1926,14 +1990,14 @@ msgid "Unknown algorithm. Known: %s."
 msgstr "未知演算法。已知演算法：%s。"
 
 # DeepL
-#: lib/Controller/AdminController.php:639
+#: lib/Controller/AdminController.php:650
 #, php-format
 msgid "Unknown file type: %s"
 msgstr "未知檔案類型：%s"
 
 # DeepL
 #. column heading: the user who wrote the file
-#: js/admin.js:1647
+#: js/admin.js:1679
 msgid "User"
 msgstr "使用者"
 
@@ -1949,7 +2013,7 @@ msgstr "規則無法做到的事"
 
 # DeepL
 #. a heading; the two choices below say what the rule then does with the file
-#: js/admin.js:1071
+#: js/admin.js:1103
 msgid "When a file breaks the rule"
 msgstr "當檔案違反規則時"
 
@@ -2026,7 +2090,7 @@ msgstr ""
 "您只能選擇能在您自己的「檔案」中開啟的資料夾。若為其他使用者的資料夾，請先請該使用者與您分享，然後再進行選擇：此規則將適用於該資料夾本身，且對所有使用者皆然。若為「團隊資料夾」，請將自己加入其中一個群組。"
 
 # DeepL
-#: lib/Controller/AdminController.php:390
+#: lib/Controller/AdminController.php:401
 msgid "You cannot open this folder in your files."
 msgstr "您無法在您的檔案中開啟此資料夾。"
 
@@ -2047,7 +2111,7 @@ msgstr "Zip 封存檔"
 
 # DeepL
 #. a choice that completes "This folder accepts"
-#: js/admin.js:1049
+#: js/admin.js:1081
 msgid "anything but the types ticked below"
 msgstr "除下方勾選的類型以外的所有檔案"
 
@@ -2068,7 +2132,7 @@ msgstr "空檔案"
 
 # DeepL
 #. a choice: what the rule does with the file, said of the rule (it lets the file in all the same and reports it); not a command to the reader
-#: js/admin.js:1075
+#: js/admin.js:1107
 msgid "let it through and report it"
 msgstr "放行並進行通報"
 
@@ -2080,7 +2144,7 @@ msgstr "超過 {count}"
 
 # DeepL
 #. a choice that completes "This folder accepts"
-#: js/admin.js:1047
+#: js/admin.js:1079
 msgid "only the types ticked below"
 msgstr "僅接受下方勾選的類型"
 
@@ -2091,7 +2155,7 @@ msgstr "受保護的 Office 文件"
 
 # DeepL
 #. a choice: what the rule does with the file, said of the rule (it refuses it and reports it); not a command to the reader
-#: js/admin.js:1073
+#: js/admin.js:1105
 msgid "refuse it and report it"
 msgstr "拒絕該檔案並通報"
 
@@ -2101,12 +2165,12 @@ msgid "unrecognised content"
 msgstr "無法識別的內容"
 
 # DeepL
-#: js/admin.js:968
+#: js/admin.js:1000
 msgid "{name}: not exempt now, the account is no longer an administrator"
 msgstr ""
 "{name}：目前不再享有豁免權，該帳戶已不再具備管理員身分"
 
 # DeepL
-#: js/admin.js:969
+#: js/admin.js:1001
 msgid "{name}: not exempt now, the account no longer exists"
 msgstr "{name}：目前不適用豁免，該帳戶已不存在"

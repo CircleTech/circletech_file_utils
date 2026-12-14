@@ -11,8 +11,9 @@
 Kraken, an administration tool by CircleTech, keeps Team Folders for training. It calls them Sandboxes, and their
 contents can be deleted for good at any time. That is a bad surprise for anyone who keeps real work there.
 
-So the app warns whoever opens such a folder in Files in the browser: a Sandbox carries a badge, "Training Sandbox",
-and a banner above its list says: "Training Sandbox: everything here can be deleted for good at any time."
+So the app warns whoever opens such a folder in Files in the browser: a Sandbox's folder is brown with a castle, it
+carries a badge, "Training Sandbox", and a banner above its list says: "Training Sandbox: everything here can be deleted for good
+at any time."
 
 This is for servers that Kraken manages, and it is not one of the four switchable tools: it has no switch. The app
 itself deletes nothing.
@@ -26,16 +27,23 @@ itself deletes nothing.
 Kraken puts a restricted system tag on the folder of each Sandbox and stores the tag's id in this app. The app then
 warns those who work there in Files:
 
-- In Files, the folder of a Sandbox carries the badge beside its tags.
+- In Files, the icon of a Sandbox's folder is brown, as Sandboxes are in Kraken, and shows a castle in place of
+  Nextcloud's Team Folder icon (or its link or share icon), in list and grid view. Resting the pointer on it, or reaching
+  its row with the Tab key, shows the warning in a box, with the folder rules that refuse files there.
+- In list view, the folder of a Sandbox carries the badge beside its tags.
 - In the Sandbox and in every folder below it, the banner stands above the list. A screen reader is told once, on
   entering the Sandbox.
 - Shared with a user or a group, a Sandbox's folder carries the badge there too, and a folder shared out of a Sandbox
   shows the banner. So do a public link and a file drop into one, after their password.
 
 Some places show no mark. The desktop and mobile clients show none: the marks are part of the Files web page.
-Nextcloud draws such badges in the list only: not in grid view, the folder tree or the folder dialog. A single file
-shared or linked on its own has none (its page has no list), nor do the trash, versions, and a share to another
-server.
+Nextcloud draws such badges in the list only, not in grid view, where the castle shows. Neither shows in the folder
+tree, the folder dialog, the Team folders view or the Shares views. A single file shared or linked on its own has none
+(its page has no list), nor do the trash, versions, and a share to another server.
+
+Nextcloud has no interface for marks on folder icons, so the app draws the castle with the page's style, keyed to
+attributes of Files' own rows. A Nextcloud version that changes those shows its own icon instead; the badge and the
+banner keep working.
 
 ### What makes a Sandbox
 

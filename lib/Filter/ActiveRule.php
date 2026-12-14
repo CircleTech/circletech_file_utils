@@ -22,6 +22,8 @@ final class ActiveRule {
 		public readonly TypeList $types,
 		/** @var list<string> the user ids whose writes the rule does not judge while they are administrators */
 		public readonly array $exemptAccounts = [],
+		/** the restricted system tag that puts the rule on folders; 0 when not known */
+		public readonly int $tagId = 0,
 	) {
 	}
 
@@ -35,6 +37,7 @@ final class ActiveRule {
 				($data['mode'] ?? '') === Rule::MODE_ENFORCE,
 				new TypeList((string)$data['list'], $kinds, (array)($data['extensions'] ?? []), (bool)$data['contentCheck'], (bool)$data['refuseCannotTell'], (array)($data['alwaysAllowed'] ?? [])),
 				array_values(array_filter((array)($data['exemptAccounts'] ?? []), 'is_string')),
+				(int)($data['tagId'] ?? 0),
 			);
 		} catch (\InvalidArgumentException) {
 			return null;

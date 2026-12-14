@@ -132,6 +132,9 @@
     "_Folder rule \"%1$s\": files that break it were written to %n folder_::_Folder rule \"%1$s\": files that break it were written to %n folders_": [
         "Aturan folder \"%1$s\": file yang melanggar aturan tersebut telah disimpan ke %n folder"
     ],
+    "Folder rule \"{rule}\" accepts only CryptoCult containers.": "Aturan folder \"{rule}\" hanya menerima kontainer CryptoCult.",
+    "Folder rule \"{rule}\" accepts only: {types}.": "Aturan folder \"{rule}\" hanya menerima: {types}.",
+    "Folder rule \"{rule}\" refuses: {types}.": "Aturan folder \"{rule}\" menolak: {types}.",
     "Folder rules": "Aturan folder",
     "Folder tails: the last bytes of many files of a folder in one request": "Folder tails: byte terakhir dari banyak file dalam sebuah folder dalam satu permintaan",
     "Folders": "Folder",
@@ -146,6 +149,12 @@
     "How to use this rule": "Cara menggunakan aturan ini",
     "Images": "Gambar",
     "In Files in the browser, a message tells such an administrator when the rule would have refused a file.": "Di bagian \"File\" di browser, sebuah pesan akan memberi tahu administrator tersebut ketika aturan tersebut seharusnya menolak sebuah file.",
+    "In Files, its folders show a filter, not the CryptoCult mark, because the content is not checked.": "Di \"Files\", folder-foldernya menampilkan filter, bukan tanda CryptoCult, karena isinya tidak diperiksa.",
+    "In Files, its folders show a filter, not the CryptoCult mark, because the rule always accepts other files besides the usual lock and temporary files.": "Di \"Files\", folder-foldernya menampilkan filter, bukan tanda CryptoCult, karena aturan tersebut selalu menerima file lain selain file kunci dan file sementara yang biasa.",
+    "In Files, its folders show a filter.": "Di aplikasi Files, folder-foldernya menampilkan filter.",
+    "In Files, its folders show no mark, because the rule only reports.": "Di aplikasi \"Files\", folder-foldernya tidak menampilkan tanda apa pun, karena aturan tersebut hanya berfungsi sebagai pelapor.",
+    "In Files, its folders show no mark, because the rule's tag is no longer restricted.": "Di aplikasi Files, folder-foldernya tidak menampilkan tanda apa pun, karena tag aturan tersebut tidak lagi dibatasi.",
+    "In Files, its folders show the CryptoCult mark; where an overwrite cannot be refused, they show a filter.": "Di aplikasi \"Files\", folder-foldernya menampilkan tanda CryptoCult; jika penimpaan tidak dapat ditolak, folder tersebut menampilkan gambar corong.",
     "In Files: open the folder's menu (⋯), choose \"{manage}\", tick \"{tag}\" and choose \"{apply}\". This needs the right to change the folder. The \"{filter}\" filter above the list of files only shows tagged files; it does not tag them.": "Di halaman Files: buka menu folder (⋯), pilih \"{manage}\", centang \"{tag}\", dan pilih \"{apply}\". Tindakan ini memerlukan hak akses untuk mengubah folder. Filter \"{filter}\" di atas daftar file hanya menampilkan file yang diberi tag; filter ini tidak memberi tag pada file tersebut.",
     "In X-CFU-Compose, a range ends before it starts.": "Dalam X-CFU-Compose, rentang berakhir sebelum dimulai.",
     "In X-CFU-Compose, each range must read %1$s or %2$s.": "Dalam X-CFU-Compose, setiap rentang harus berbunyi %1$s atau %2$s.",

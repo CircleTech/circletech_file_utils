@@ -232,6 +232,11 @@ For administrators only, with a JSON body. The settings page uses it.
   `id`). Either way the folder must be one the calling administrator sees in their Files. The answer's `path` says
   what was tagged.
 - `DELETE /rules/{id}/folders/{fileId}`.
+- `GET /rules` also gives each rule's `mark`, the mark it gives its folders in Files: `containers` (the CryptoCult
+  mark), `types` (a filter) or null; and `markWhy`, null or why: `off` (switched off), `report` (it only reports),
+  `tag` (its tag is no longer restricted: hidden from users, or assignable by users or by a group), or for `types` on
+  a rule that accepts only containers, what lets other files in: `names_only` (no content check),
+  `more_always_allowed` (more than the default always-accepted patterns).
 - The stored Sandbox tag is refused with 409 and `reason: "sandbox_tag"`: a new rule on it, and a folder added to or
   removed from a rule that uses it.
 - `GET /administrators`: the members of the group `admin` (`id`, `name`), at most 200. An administrator by a user
@@ -256,6 +261,21 @@ For administrators only, with a JSON body. The settings page uses it.
   leaves it as it is. Another value or type is answered with 400 and changes nothing. They also give and take
   `features` (`folder_filter`, `tails`, `range_hash`, `compose`: true or false), `notifyAdmins` and
   `composeStoresVersion`. The answer is the settings.
+
+### A folder's mark
+
+The WebDAV property `{http://nextcloud.org/ns}circletech-folder-rule` of a folder, given when a client asks for it
+(PROPFIND, SEARCH, REPORT), says which mark Files shows on it ([Marks in Files](folder-rules.md#marks-in-files)):
+`containers` or `types`, absent when none and on files. It describes the form of the rules over the folder, as the
+account that asks sees them (a Team Folder's advanced permissions can give one account the filter where another sees
+the CryptoCult mark), not what the folder holds. It is given while the folder rules are switched on, through the
+WebDAV endpoint of accounts, not through public links.
+
+`{http://nextcloud.org/ns}circletech-folder-rules`, beside it, names the rules that give the mark, for the box Files
+shows on the folder: a JSON list of objects with `name`, `list` (`allow` or `deny`), `containers` (true for a rule that
+accepts only CryptoCult containers, in the strict form that earns the CryptoCult mark) and `types` (the type names in
+the language of the account that asks, an extension as `.ext`; empty when `containers` is true). Absent where the folder
+has no mark.
 
 ## Sandbox API
 

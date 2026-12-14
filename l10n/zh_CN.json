@@ -132,6 +132,9 @@
     "_Folder rule \"%1$s\": files that break it were written to %n folder_::_Folder rule \"%1$s\": files that break it were written to %n folders_": [
         "文件夹规则“%1$s”：有 %n 个文件夹中写入了违反该规则的文件"
     ],
+    "Folder rule \"{rule}\" accepts only CryptoCult containers.": "文件夹规则“{rule}”仅接受CryptoCult容器。",
+    "Folder rule \"{rule}\" accepts only: {types}.": "文件夹规则“{rule}”仅接受：{types}。",
+    "Folder rule \"{rule}\" refuses: {types}.": "文件夹规则“{rule}”拒绝：{types}。",
     "Folder rules": "文件夹规则",
     "Folder tails: the last bytes of many files of a folder in one request": "Folder tails：通过单次请求获取文件夹中多个文件的最后几个字节",
     "Folders": "文件夹",
@@ -146,6 +149,12 @@
     "How to use this rule": "如何使用此规则",
     "Images": "图片",
     "In Files in the browser, a message tells such an administrator when the rule would have refused a file.": "在浏览器的“文件”页面中，当规则本应拒绝某个文件时，系统会向相关管理员显示一条提示信息。",
+    "In Files, its folders show a filter, not the CryptoCult mark, because the content is not checked.": "在“文件”应用中，其文件夹显示的是过滤器图标，而非CryptoCult标志，因为系统不会检查文件内容。",
+    "In Files, its folders show a filter, not the CryptoCult mark, because the rule always accepts other files besides the usual lock and temporary files.": "在“文件”应用中，其文件夹显示的是过滤器图标，而非CryptoCult标志，因为该规则除了常规的锁定文件和临时文件外，始终允许其他文件存在。",
+    "In Files, its folders show a filter.": "在“文件”应用中，其文件夹上会显示一个过滤器图标。",
+    "In Files, its folders show no mark, because the rule only reports.": "在“文件”应用中，其文件夹不会显示标记，因为该规则仅起报告作用。",
+    "In Files, its folders show no mark, because the rule's tag is no longer restricted.": "在“文件”应用中，其文件夹未显示任何标记，因为该规则的标签已不再受限。",
+    "In Files, its folders show the CryptoCult mark; where an overwrite cannot be refused, they show a filter.": "在“文件”应用中，其文件夹会显示CryptoCult标志；若无法拒绝覆盖操作，则会显示漏斗图标。",
     "In Files: open the folder's menu (⋯), choose \"{manage}\", tick \"{tag}\" and choose \"{apply}\". This needs the right to change the folder. The \"{filter}\" filter above the list of files only shows tagged files; it does not tag them.": "在“文件”中：打开文件夹菜单（⋯），选择“{manage}”，勾选“{tag}”，然后选择“{apply}”。此操作需要修改文件夹的权限。文件列表上方的“{filter}”筛选器仅显示已标记的文件；它不会对文件进行标记。",
     "In X-CFU-Compose, a range ends before it starts.": "在X-CFU-Compose中，一个范围在开始之前就结束了。",
     "In X-CFU-Compose, each range must read %1$s or %2$s.": "在 X-CFU-Compose 中，每个范围必须为 %1$s 或 %2$s。",

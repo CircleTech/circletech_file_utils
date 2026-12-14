@@ -52,8 +52,9 @@ and reported, unless the rule is set to refuse it.
 A folder that accepts only some types still takes the lock and temporary files that Office, LibreOffice, Windows and
 macOS write beside documents (`~$*`, `.~lock.*#`, `~*.tmp`, `._*`, `.DS_Store`, `Thumbs.db`, `desktop.ini`; the rule's
 list can be changed). With the content check on, such a file passes when its content is of an accepted type, or of no
-type the app knows and at most 1 MiB; with the check off, the name alone decides. A pattern ending in `*` still needs
-an extension the rule accepts.
+type the app knows and at most 1 MiB; content the check cannot decide on passes at any size when the rule lets such
+files through, and is reported. With the check off, the name alone decides. A pattern ending in `*` still needs an
+extension the rule accepts.
 
 ### Refuse, or only report
 
@@ -124,6 +125,48 @@ last entry of a container. Empty files named `.cedc` pass, and so do the lock an
 That is protection in depth, not proof that the folder holds no plaintext. A container passes by its form: the check
 does not decrypt it, so a ZIP of plain files that also lists `header.pgp` passes too.
 
+### Marks in Files
+
+Files in the browser marks the icons of folders under a rule that refuses files, in list and grid view, so that people
+see before an upload that a folder takes only some files. The mark sits at the folder's lower right corner:
+
+- The CryptoCult mark, a double loop: the rule accepts only CryptoCult containers. It refuses files, accepts only the
+  type "CryptoCult container" (the extension `cedc` may be ticked as well), checks the content, and always accepts no
+  more than the default lock and temporary files. It wins over the filter of any other rule there. The folder must also
+  refuse an overwrite, not only report it. Where it cannot, the folder shows the filter: on object storage, in a folder
+  shared from another server, and to someone whom a Team Folder's advanced permissions let edit files there but not
+  create them.
+- A filter: any other rule that refuses files.
+
+A rule that only reports, a switched-off rule and a rule whose tag is no longer restricted mark nothing. A mark covers
+every folder the rule judges: the folder with the tag and the folders below it, not a folder mounted below it (another
+share, a Team Folder). The open rule on the settings page says which mark its folders get, and why.
+
+A mark says what the folder accepts from now on, not what it holds. The CryptoCult mark does not cover what
+[What a rule does not do](#what-a-rule-does-not-do) lists, such as files there before the rule or a folder moved in
+beyond its first 500 files, nor what exempt administrators write, the lock and temporary files every rule accepts, or a
+container made on purpose to pass the check. Where the rule lets files the check cannot decide on through (and reports
+them), as Kraken's rule does, the mark does not cover these either:
+- a file named `.cedc` that starts like a ZIP whose directory cannot be read, such as a ZIP of plain files with a byte
+  added at its end;
+- content the check cannot decide on, of any size, under a name every rule accepts (`~*.tmp`, `desktop.ini`,
+  `Thumbs.db`, `.DS_Store`, an Office lock name), such as an HTML fragment or a damaged PDF;
+- a file the server cannot read.
+
+The mark never says that the folder's files are encrypted.
+
+Resting the pointer on a marked folder's icon, or reaching its row with the Tab key, shows a box with every switched-on
+rule whose tag is restricted and that refuses files there: its name and what it accepts, or refuses. Rules that only
+report are not named. Whoever sees the folder can read these names and types; a refused upload names the rule anyway.
+The arrow keys, which move Files' own selection, do not open the box, and screen readers do not read it.
+
+No mark shows in the folder tree, the breadcrumbs, the recommended files above the list, the move and copy dialog, the
+sidebar, the Team folders view, the Shares views, the list of tags (a tag's own contents show their marks), on public
+link pages, or in the desktop and mobile clients. A screen reader gets the rule's tag in list view, as before.
+
+Nextcloud has no interface for marks on folder icons, so the app draws them with the page's style, keyed to attributes
+of Files' own rows. A Nextcloud version that changes those shows its own icons instead; the rules keep working.
+
 ## What a rule does not do
 
 - It does not scan the files that were in the folder before the rule.
@@ -138,6 +181,7 @@ does not decrypt it, so a ZIP of plain files that also lists `header.pgp` passes
 - Object storage as the primary storage, or a folder where the writer may change files but not create them: an
   overwrite that breaks a rule is reported, not refused. On object storage, an overwrite uploaded in pieces is judged
   by its name only.
+- An app that changes a file in place, appending to it or writing within it, is reported, not refused.
 - What its exempt administrators write is not judged. Files does not show its message for every such write, so a
   missing message does not mean that the file fits the rule.
 - Another server of a cluster, or a server without a distributed cache, can apply a change of a rule up to a minute

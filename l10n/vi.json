@@ -132,6 +132,9 @@
     "_Folder rule \"%1$s\": files that break it were written to %n folder_::_Folder rule \"%1$s\": files that break it were written to %n folders_": [
         "Quy tắc thư mục \"%1$s\": các tệp vi phạm quy tắc này đã được ghi vào %n thư mục"
     ],
+    "Folder rule \"{rule}\" accepts only CryptoCult containers.": "Quy tắc thư mục \"{rule}\" chỉ chấp nhận các container CryptoCult.",
+    "Folder rule \"{rule}\" accepts only: {types}.": "Quy tắc thư mục \"{rule}\" chỉ chấp nhận: {types}.",
+    "Folder rule \"{rule}\" refuses: {types}.": "Quy tắc thư mục “{rule}” từ chối: {types}.",
     "Folder rules": "Quy tắc thư mục",
     "Folder tails: the last bytes of many files of a folder in one request": "Folder tails: các byte cuối cùng của nhiều tệp trong một thư mục trong một yêu cầu",
     "Folders": "Thư mục",
@@ -146,6 +149,12 @@
     "How to use this rule": "Cách sử dụng quy tắc này",
     "Images": "Hình ảnh",
     "In Files in the browser, a message tells such an administrator when the rule would have refused a file.": "Trong phần \"Files\" trên trình duyệt, một thông báo sẽ thông báo cho quản trị viên đó khi quy tắc lẽ ra đã từ chối một tệp.",
+    "In Files, its folders show a filter, not the CryptoCult mark, because the content is not checked.": "Trong ứng dụng Files, các thư mục của nó hiển thị biểu tượng bộ lọc, không phải biểu tượng CryptoCult, vì nội dung không được kiểm tra.",
+    "In Files, its folders show a filter, not the CryptoCult mark, because the rule always accepts other files besides the usual lock and temporary files.": "Trong ứng dụng \"Files\", các thư mục hiển thị biểu tượng bộ lọc chứ không phải biểu tượng CryptoCult, vì quy tắc này luôn chấp nhận các tệp khác ngoài các tệp khóa và tệp tạm thời thông thường.",
+    "In Files, its folders show a filter.": "Trong ứng dụng Files, các thư mục của nó hiển thị biểu tượng bộ lọc.",
+    "In Files, its folders show no mark, because the rule only reports.": "Trong ứng dụng \"Files\", các thư mục của nó không hiển thị dấu hiệu nào, vì quy tắc này chỉ có chức năng báo cáo.",
+    "In Files, its folders show no mark, because the rule's tag is no longer restricted.": "Trong ứng dụng Files, các thư mục không hiển thị bất kỳ dấu hiệu nào, vì nhãn của quy tắc này không còn bị hạn chế nữa.",
+    "In Files, its folders show the CryptoCult mark; where an overwrite cannot be refused, they show a filter.": "Trong ứng dụng Files, các thư mục của nó hiển thị biểu tượng CryptoCult; trong trường hợp không thể từ chối ghi đè, chúng sẽ hiển thị hình ảnh cái phễu.",
     "In Files: open the folder's menu (⋯), choose \"{manage}\", tick \"{tag}\" and choose \"{apply}\". This needs the right to change the folder. The \"{filter}\" filter above the list of files only shows tagged files; it does not tag them.": "Trong phần Tệp: mở menu của thư mục (⋯), chọn “{manage}”, đánh dấu vào “{tag}” và chọn “{apply}”. Thao tác này yêu cầu quyền thay đổi thư mục. Bộ lọc “{filter}” phía trên danh sách tệp chỉ hiển thị các tệp đã được gắn nhãn; nó không gắn nhãn cho các tệp đó.",
     "In X-CFU-Compose, a range ends before it starts.": "Trong trường X-CFU-Compose, phạm vi kết thúc trước khi bắt đầu.",
     "In X-CFU-Compose, each range must read %1$s or %2$s.": "Trong X-CFU-Compose, mỗi phạm vi phải có dạng %1$s hoặc %2$s.",

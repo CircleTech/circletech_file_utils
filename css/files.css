@@ -56,7 +56,42 @@
 	fill: var(--color-warning-text);
 }
 
+/* The box on a marked folder in Files (src/files.js): the Sandbox's warning and the rules that refuse files there.
+   The app's own element, outside Nextcloud's rows, styled as Nextcloud's popovers. */
+.cfu-folder-tip {
+	position: fixed;
+	z-index: 10000;
+	box-sizing: border-box;
+	max-width: min(420px, calc(100vw - 16px));
+	padding: calc(2 * var(--default-grid-baseline, 4px)) calc(3 * var(--default-grid-baseline, 4px));
+	border: 1px solid var(--color-border, #dbdbdb);
+	border-radius: var(--border-radius-large, 8px);
+	background-color: var(--color-main-background);
+	box-shadow: 0 0 10px var(--color-box-shadow, rgba(0, 0, 0, 0.2));
+	color: var(--color-main-text);
+	font-size: var(--default-font-size, 15px);
+	line-height: 1.4;
+	pointer-events: none;
+}
+
+.cfu-folder-tip[hidden] {
+	display: none;
+}
+
+.cfu-folder-tip p {
+	margin: 0;
+	overflow-wrap: anywhere;
+}
+
+.cfu-folder-tip p + p {
+	margin-top: var(--default-grid-baseline, 4px);
+}
+
 @media (forced-colors: active) {
+	.cfu-folder-tip {
+		border-color: CanvasText;
+	}
+
 	.cfu-sandbox-banner {
 		border: 1px solid CanvasText;
 		border-inline-start-width: var(--default-grid-baseline, 4px);
