@@ -335,7 +335,7 @@ Bu, test amaçlı erken bir sürümdür.]]></description>
 - **Compose。** 客戶端可透過當前版本的位元組範圍加上少量上傳的位元組，來建構檔案的新版本，無需再次上傳整個檔案。
 
 此為測試用的早期版本。]]></description>
-	<version>0.7.4</version>
+	<version>0.7.5</version>
 	<licence>AGPL-3.0-or-later</licence>
 	<author mail="info@circletech.net">CircleTech, s.r.o.</author>
 	<namespace>CircleTechFileUtils</namespace>

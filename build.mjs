@@ -34,7 +34,8 @@ const result = await esbuild.build({
 /** A package's author as a name: package.json gives a string ("Name <mail> (url)") or an object. */
 function authorOf(pkg) {
 	const author = typeof pkg.author === 'string' ? pkg.author : pkg.author?.name
-	return author ? author.replace(/\s*<[^>]*>/g, '').replace(/\s*\([^)]*\)/g, '').trim() : ''
+	// the name is what stands before the first "<" or "("
+	return author ? author.split(/[<(]/, 1)[0].trim() : ''
 }
 
 /**
