@@ -4,7 +4,7 @@
 -->
 # Changelog
 
-## 0.7.4 (unreleased)
+## 0.7.4 – 2026-12-15
 
 First public release, for Nextcloud 35. Versions before it were internal test versions.
 
