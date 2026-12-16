@@ -15,6 +15,40 @@
 	</div>
 
 	<div class="section">
+		<?php /* TRANSLATORS: the name of a feature, as a heading: a file is deleted together with its versions and previews */ ?>
+		<h2 id="cfu-delete-title"><?php p($l->t('Delete with versions and previews')); ?></h2>
+		<p class="settings-hint">
+			<?php p($l->t('Deletes a file together with its versions and previews. They do not go to the trash, so Nextcloud cannot restore them. On the server\'s local storage, copies are overwritten with random bytes before their space is freed.')); ?>
+		</p>
+		<h3><?php p($l->t('Who can use it')); ?></h3>
+		<p class="settings-hint">
+			<?php p($l->t('Members of these groups, on their own files and on files in Team Folders and on external storage that they may delete, also in the trash. Not on files that were shared with them. They can then delete files for good, also where "files.trash.delete" keeps users from deleting in the trash.')); ?>
+		</p>
+		<div id="cfu-delete-groups"></div>
+		<h3><?php p($l->t('What it does not reach')); ?></h3>
+		<ul class="cfu-list">
+			<li><?php p($l->t('Other devices and servers: copies that sync clients, document servers and the servers it was shared with keep.')); ?></li>
+			<li><?php p($l->t('Backups and snapshots of the server.')); ?></li>
+			<li><?php p($l->t('Unfinished uploads, temporary files, and the copy in the trash of a person who deleted the file from a share.')); ?></li>
+			<li><?php p($l->t('Files that belong to it, such as the video of a Live Photo or the attachments of a text document: they go to the trash.')); ?></li>
+			<li><?php p($l->t('On external storage that several people use: the versions that Nextcloud keeps for the others.')); ?></li>
+			<li><?php p($l->t('A copy that has another name on the disk, such as in a backup made with hard links, or that the server cannot write to: it is deleted, not overwritten.')); ?></li>
+			<li><?php p($l->t('In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.')); ?></li>
+			<li><?php p($l->t('The file\'s name in logs and in the activity list, and its text in a full-text index.')); ?></li>
+			<li><?php p($l->t('Old data on the disk: each time the file was saved, the space of its previous content was freed, but not overwritten. And on SSDs, copy-on-write file systems and virtual disks, an overwrite can leave old data, too. The server cannot tell.')); ?></li>
+		</ul>
+		<h3><?php p($l->t('Where the files are')); ?></h3>
+		<p class="settings-hint">
+			<?php p($l->t('As the server reports it: in a container or a virtual machine, this describes the virtual disk. A file on external storage is deleted, not overwritten.')); ?>
+		</p>
+		<div id="cfu-delete-disks"></div>
+		<?php /* TRANSLATORS: a heading: Nextcloud's record of who did what */ ?>
+		<h3><?php p($l->t('Audit log')); ?></h3>
+		<div id="cfu-delete-audit"></div>
+		<div id="cfu-delete-waiting"></div>
+	</div>
+
+	<div class="section">
 		<h2 id="cfu-rules-title"><?php p($l->t('Folder rules')); ?></h2>
 		<p class="settings-hint">
 			<?php p($l->t('A rule decides which file types a folder accepts: only the types it lists, or anything but them. It checks the content of a file, not only its name, so a program renamed to ".pdf" is caught. A rule either refuses such files and reports them, or only reports them.')); ?>

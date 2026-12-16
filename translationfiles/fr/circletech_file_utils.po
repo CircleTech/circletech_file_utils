@@ -56,6 +56,20 @@ msgstr ""
 "« %1$s » n'est pas autorisé ici : la règle de dossier « %2$s » nécessite une vérification de son contenu, et cette vérification n'a pas pu aboutir à une conclusion."
 
 # DeepL
+#. an error of the settings API; "deleteWithVersionsGroups" is a name in the request, not translated
+#: lib/Controller/AdminController.php:684
+msgid "\"deleteWithVersionsGroups\" must be a list of distinct group ids."
+msgstr ""
+"« deleteWithVersionsGroups » doit être une liste d’identifiants de groupes distincts."
+
+# DeepL
+#. an error of the settings API; "features", "true" and "false" are words of the request, not translated
+#: lib/Controller/AdminController.php:629
+msgid "\"features\" must give true or false for each feature."
+msgstr ""
+"« features » doit prendre la valeur « true » ou « false » pour chaque fonctionnalité."
+
+# DeepL
 #. an error of the settings API; "ids" is a name in the request, not translated; %s is a number
 #: lib/Controller/AdminController.php:532
 #, php-format
@@ -79,7 +93,7 @@ msgstr "« olderThanDays » doit être un nombre entier compris entre 1 et %s."
 
 # DeepL
 #. an error of the settings API; "reportRetentionDays" is a name in the request, not translated; %s is a number
-#: lib/Controller/AdminController.php:599
+#: lib/Controller/AdminController.php:624
 #, php-format
 msgid "\"reportRetentionDays\" must be a whole number from 0 to %s."
 msgstr ""
@@ -93,7 +107,7 @@ msgid "\"tagId\" must be a whole number from 1 to %s."
 msgstr "« tagId » doit être un nombre entier compris entre 1 et %s."
 
 # DeepL
-#: js/admin.js:913
+#: js/admin.js:1233
 msgid "\"{feature}\" is switched off: no file is checked, so none is marked."
 msgstr ""
 "La fonction « {feature} » est désactivée : aucun fichier n'est vérifié, donc aucun n'est marqué."
@@ -106,9 +120,16 @@ msgid ""
 msgstr ""
 "« {item} » n’a été accepté que parce que vous êtes exempté de la règle de dossier « {rule} »."
 
+# DeepL
+#. {name} is the name of a file
+#: src/delete.js:175
+msgid "\"{name}\" will be deleted for good, with its versions and previews."
+msgstr ""
+"« {name} » sera définitivement supprimé, ainsi que ses versions et ses aperçus."
+
 # Nextcloud dav
 #. a choice of the age limit for automatic deletion of reports: reports older than this number of days are deleted
-#: js/admin.js:1422
+#: js/admin.js:1742
 #, php-format
 msgid "%n day"
 msgid_plural "%n days"
@@ -149,43 +170,52 @@ msgstr[1] ""
 msgstr[2] ""
 "%n éléments n’ont été acceptés que parce que vous êtes exempté de la règle de dossier « {rule} »."
 
+# DeepL
+#: lib/Controller/DeleteController.php:151
+#, php-format
+msgid "%n of its older versions is already deleted."
+msgid_plural "%n of its older versions are already deleted."
+msgstr[0] "L'une de ses anciennes versions a déjà été supprimée."
+msgstr[1] "%n de ses anciennes versions ont déjà été supprimées."
+msgstr[2] "%n de ses anciennes versions ont déjà été supprimées."
+
 # Edited by hand, after DeepL
 #. after the path of a folder that another user keeps in their own files; {user} is that user's name
-#: js/admin.js:820
+#: js/admin.js:1140
 msgid "(a file of {user})"
 msgstr "(un fichier de {user})"
 
 # DeepL
-#: js/admin.js:817
+#: js/admin.js:1137
 msgid "(a file)"
 msgstr "(un fichier)"
 
 # DeepL
 #. after the path of a folder that another user keeps in their own files; {user} is that user's name
-#: js/admin.js:820
+#: js/admin.js:1140
 msgid "(a folder of {user})"
 msgstr "(un dossier de {user})"
 
 # DeepL
 #. after the name of a deleted folder; {user} is the user in whose trash it is
-#: js/admin.js:823
+#: js/admin.js:1143
 msgid "(in the trash of {user})"
 msgstr "(dans la corbeille de {user})"
 
 # DeepL
 #. in the list of a rule's folders, for an item that was deleted for good
-#: js/admin.js:835
+#: js/admin.js:1155
 msgid "(no longer exists)"
 msgstr "(qui n'existe plus)"
 
 # DeepL
-#: js/admin.js:1701
+#: js/admin.js:2021
 msgid "(no user)"
 msgstr "(aucun utilisateur)"
 
 # Edited by hand, after DeepL
 #. after a folder that another Nextcloud server shares: the rule sees only what is written to it through this server, and judges uploads by their names, not their content
-#: js/admin.js:826
+#: js/admin.js:1146
 msgid ""
 "(shared from another server: the rule judges only what is written through this server, uploads by name only)"
 msgstr ""
@@ -208,24 +238,31 @@ msgstr ""
 "Toute modification d'une règle doit inclure l'ensemble de ses paramètres."
 
 # DeepL
+#: templates/admin.php:35
+msgid ""
+"A copy that has another name on the disk, such as in a backup made with hard links, or that the server cannot write to: it is deleted, not overwritten."
+msgstr ""
+"Une copie portant un autre nom sur le disque, par exemple dans une sauvegarde réalisée à l'aide de liens physiques, ou sur laquelle le serveur ne peut pas écrire : elle est supprimée, et non écrasée."
+
+# DeepL
 #. a line that opens a command for the server's command line that sets an age limit the list does not offer; "different": another value of the same limit, not one more limit
-#: js/admin.js:1386
+#: js/admin.js:1706
 msgid "A different age limit, set on the server's command line"
 msgstr ""
 "Une limite d’âge différente, définie via la ligne de commande du serveur"
 
 # DeepL
-#: js/admin.js:829
+#: js/admin.js:1149
 msgid "A file shared from another server"
 msgstr "Un fichier partagé depuis un autre serveur"
 
 # DeepL
-#: js/admin.js:832
+#: js/admin.js:1152
 msgid "A file that you cannot open in your Files"
 msgstr "Un fichier que vous ne pouvez pas ouvrir dans vos « Fichiers »"
 
 # DeepL
-#: templates/admin.php:43
+#: templates/admin.php:77
 msgid ""
 "A file whose content the check cannot decide on (damaged, cut short, or laid out unusually) is let through and reported, unless the rule is set to refuse such files."
 msgstr ""
@@ -233,36 +270,36 @@ msgstr ""
 
 # DeepL
 #. the title of the dialog that chooses a folder for the rule; {name} is the rule's name
-#: js/admin.js:865
+#: js/admin.js:1185
 msgid "A folder for the rule \"{name}\""
 msgstr "Un dossier pour la règle « {name} »"
 
 # DeepL
-#: templates/admin.php:44
+#: templates/admin.php:78
 msgid ""
 "A folder mounted inside a tagged folder, such as external storage or a share received there, does not follow the rule of the folder around it. It needs the tag itself."
 msgstr ""
 "Un dossier monté à l’intérieur d’un dossier balisé, tel qu’un périphérique de stockage externe ou un partage reçu à cet endroit, n’est pas soumis à la règle du dossier qui l’entoure. Il doit disposer lui-même des étiquettes."
 
 # DeepL
-#: js/admin.js:829
+#: js/admin.js:1149
 msgid "A folder shared from another server"
 msgstr "Un dossier partagé depuis un autre serveur"
 
 # DeepL
-#: js/admin.js:832
+#: js/admin.js:1152
 msgid "A folder that you cannot open in your Files"
 msgstr "Un dossier que vous ne pouvez pas ouvrir dans vos « Fichiers »"
 
 # Edited by hand, after DeepL
-#: js/admin.js:35
+#: js/admin.js:37
 msgid ""
 "A name kept for small helper files, on a file too large for a helper file"
 msgstr ""
 "Un nom réservé aux petits fichiers auxiliaires, utilisé pour un fichier trop volumineux pour un fichier auxiliaire"
 
 # DeepL
-#: lib/Controller/AdminController.php:766
+#: lib/Controller/AdminController.php:855
 #, php-format
 msgid "A rule can exempt at most %s accounts."
 msgstr "Une règle peut exempter au maximum %s comptes."
@@ -273,85 +310,96 @@ msgid "A rule can only be put on a folder."
 msgstr "Une règle ne peut être appliquée qu’à un dossier."
 
 # DeepL
-#: templates/admin.php:20
+#: templates/admin.php:54
 msgid ""
 "A rule decides which file types a folder accepts: only the types it lists, or anything but them. It checks the content of a file, not only its name, so a program renamed to \".pdf\" is caught. A rule either refuses such files and reports them, or only reports them."
 msgstr ""
 "Une règle détermine les types de fichiers qu’un dossier accepte : soit uniquement ceux qu’elle répertorie, soit tous les autres. Elle vérifie le contenu d’un fichier, et pas seulement son nom ; ainsi, un programme renommé en « .pdf » est détecté. Une règle peut soit refuser ces fichiers et les signaler, soit se contenter de les signaler."
 
 # DeepL
-#: lib/Controller/AdminController.php:642
+#: lib/Controller/AdminController.php:731
 msgid "A rule either allows or bans the types it lists."
 msgstr "Une règle autorise ou interdit les types qu’elle répertorie."
 
 # DeepL
-#: lib/Controller/AdminController.php:645
+#: lib/Controller/AdminController.php:734
 msgid "A rule either refuses and reports, or only reports."
 msgstr "Une règle peut soit refuser et signaler, soit uniquement signaler."
 
 # DeepL
-#: lib/Controller/AdminController.php:639
+#: lib/Controller/AdminController.php:728
 msgid "A rule needs a name of at most 200 characters."
 msgstr "Une règle doit porter un nom ne dépassant pas 200 caractères."
 
 # Edited by hand, after DeepL
-#: lib/Controller/AdminController.php:689
+#: lib/Controller/AdminController.php:778
 msgid ""
 "A rule needs a restricted tag: visible to users, assignable by administrators only."
 msgstr ""
 "Une règle doit comporter une étiquette restreinte : visible par les utilisateurs, mais attribuable uniquement par les administrateurs."
 
 # DeepL
-#: lib/Controller/AdminController.php:665
+#: lib/Controller/AdminController.php:754
 msgid "A rule needs at least one file type or extension."
 msgstr ""
 "Une règle doit comporter au moins un type de fichier ou une extension."
 
 # DeepL
-#: templates/admin.php:23
+#: templates/admin.php:57
 msgid ""
 "A rule reaches a folder through a tag that only administrators can assign. Add a folder to a rule in the list below, or give the folder the rule's tag in Files. The rule covers the folder and everything below it, also what other users write through a share of it."
 msgstr ""
 "Une règle s'applique à un dossier via une étiquette que seuls les administrateurs peuvent attribuer. Ajoutez un dossier à une règle dans la liste ci-dessous, ou attribuez à ce dossier l'étiquette de la règle dans « Fichiers ». La règle s'applique au dossier et à tout ce qu'il contient, ainsi qu'aux éléments que d'autres utilisateurs y enregistrent via un partage."
 
 # DeepL
-#: templates/admin.php:33
+#: templates/admin.php:67
 msgid ""
 "A tag whose name contains a comma cannot be given this way. A tag given on the command line can take up to a minute to have an effect."
 msgstr ""
 "Une étiquette dont le nom contient une virgule ne peut pas être attribuée de cette manière. Une étiquette attribuée en ligne de commande peut mettre jusqu’à une minute pour prendre effet."
 
 # DeepL
-#: js/admin.js:293
+#: js/admin.js:613
 msgid "Accepts anything but: {types}"
 msgstr "Accepte tout sauf : {types}"
 
 # DeepL
-#: js/admin.js:293
+#: js/admin.js:613
 msgid "Accepts only: {types}"
 msgstr "N'accepte que : {types}"
 
 # DeepL
-#: js/admin.js:806
+#: js/admin.js:1126
 msgid "Actions"
 msgstr "Actions"
 
 # DeepL
 #. a button that opens a dialog to choose one of the user's folders for the rule
-#: js/admin.js:770
+#: js/admin.js:1090
 msgid "Add a folder…"
 msgstr "Ajouter un dossier…"
 
 # DeepL
+#: js/admin.js:345
+msgid "Add a group"
+msgstr "Ajouter un groupe"
+
+# DeepL
+#. the name of a button, for screen readers: {group} is the name of a group found by a search
+#: js/admin.js:387
+msgid "Add {group}"
+msgstr "Ajouter {group}"
+
+# DeepL
 #. the label of a list in the section of reports: reports older than the chosen number of days are deleted automatically, once a day
-#: js/admin.js:1376
+#: js/admin.js:1696
 msgid "Age limit for automatic deletion"
 msgstr "Délai de suppression automatique"
 
 # DeepL
 #. the first choice of the list that chooses whose reports are shown: the reports of every rule
 #. a line of the question before reports are deleted: they are of every rule
-#: js/admin.js:1233 js/admin.js:1290
+#: js/admin.js:1553 js/admin.js:1610
 msgid "All rules"
 msgstr "Toutes les règles"
 
@@ -361,11 +409,29 @@ msgid "An If-Match header with the file's ETag is required."
 msgstr "Un en-tête If-Match contenant l'ETag du fichier est obligatoire."
 
 # DeepL
+#. under "No" in the column "Rotating disk"
+#: js/admin.js:542
+msgid "An SSD can keep the old data after an overwrite."
+msgstr "Un SSD peut conserver les anciennes données après un écrasement."
+
+# DeepL
+#. under the heading "Unfinished deletions"
+#: js/admin.js:478
+msgid "An hourly job tries to finish them."
+msgstr "Une tâche exécutée toutes les heures tente de les mener à bien."
+
+# DeepL
 #: lib/Compose/ComposePlugin.php:291
 #, php-format
 msgid "An old range ends after the end of the file, whose size is %s."
 msgstr ""
 "Une ancienne plage se termine après la fin du fichier, dont la taille est de %s."
+
+# DeepL
+#. below a list that shows only the first entries; {count} is how many more there are
+#: js/admin.js:490
+msgid "And {count} more."
+msgstr "Et {count} autres encore."
 
 # DeepL
 #: lib/Compose/ComposePlugin.php:225
@@ -386,13 +452,20 @@ msgstr ""
 "Une autre de vos requêtes Range hash est en cours d'exécution. Veuillez réessayer une fois qu'elle sera terminée."
 
 # DeepL
+#: lib/Controller/DeleteController.php:140
+msgid ""
+"Another deletion of this file has not finished. If it was interrupted, try again in an hour."
+msgstr ""
+"Une autre suppression de ce fichier n'est pas terminée. Si elle a été interrompue, veuillez réessayer dans une heure."
+
+# DeepL
 #: lib/Controller/AdminController.php:202
 msgid "Another rule already uses this tag."
 msgstr "Une autre règle utilise déjà cette étiquette."
 
 # DeepL
 #. an error when a folder rule is created; its tag in Files is named after the rule
-#: lib/Controller/AdminController.php:703
+#: lib/Controller/AdminController.php:792
 msgid "Another tag already has this name: choose another name for the rule."
 msgstr ""
 "Une autre étiquette porte déjà ce nom : veuillez choisir un autre nom pour la règle."
@@ -403,34 +476,52 @@ msgstr ""
 msgid "Archives"
 msgstr "Archives"
 
+# DeepL
+#: templates/admin.php:42
+msgid ""
+"As the server reports it: in a container or a virtual machine, this describes the virtual disk. A file on external storage is deleted, not overwritten."
+msgstr ""
+"Comme l'indique le serveur : dans un conteneur ou une machine virtuelle, cela décrit le disque virtuel. Un fichier stocké sur un périphérique de stockage externe est supprimé, et non écrasé."
+
+# DeepL
+#. a heading: Nextcloud's record of who did what
+#: templates/admin.php:46
+msgid "Audit log"
+msgstr "Journal d'audit"
+
+# DeepL
+#: templates/admin.php:31
+msgid "Backups and snapshots of the server."
+msgstr "Sauvegardes et instantanés du serveur."
+
 # Nextcloud core
-#: js/admin.js:1138
+#: js/admin.js:1458 src/delete.js:181
 msgid "Cancel"
 msgstr "Annuler"
 
 # DeepL
 #. asked before the age limit for automatic deletion of reports is changed so that kept reports are older than it; lines with the new limit and their number follow
-#: js/admin.js:1526
+#: js/admin.js:1846
 msgid "Change the limit? The daily job will delete the older reports."
 msgstr ""
 "Modifier la limite ? La tâche quotidienne supprimera les rapports les plus anciens."
 
 # Edited by hand, after DeepL
 #. the label of a checkbox: an option that is on when ticked; not a command
-#: js/admin.js:1120
+#: js/admin.js:1440
 msgid "Check the content of files of the ticked types, not only their names"
 msgstr ""
 "Vérifier le contenu des fichiers des types cochés, et pas seulement leur nom"
 
 # DeepL
 #. the label of a check box that chooses every report shown on this page of the list
-#: js/admin.js:1658
+#: js/admin.js:1978
 msgid "Choose all reports on this page"
 msgstr "Sélectionner tous les rapports de cette page"
 
 # DeepL
 #. how many reports are chosen in the list, for deletion
-#: js/admin.js:1333
+#: js/admin.js:1653
 msgid "Chosen: {count}"
 msgstr "Sélectionnés : {count}"
 
@@ -440,13 +531,18 @@ msgstr "Sélectionnés : {count}"
 msgid "CircleTech File Utils"
 msgstr "CircleTech – utilitaires de fichiers"
 
+# DeepL
+#: js/admin.js:354
+msgid "Clear the list"
+msgstr "Effacer la liste"
+
 # Nextcloud core
-#: js/admin.js:1612
+#: js/admin.js:1932
 msgid "Clipboard not available, please copy manually"
 msgstr "Le presse-papier n'est pas disponible, veuillez copier manuellement"
 
 # DeepL
-#: js/admin.js:164 js/admin.js:932
+#: js/admin.js:176 js/admin.js:1252 src/delete.js:245
 msgid "Close"
 msgstr "Fermer"
 
@@ -508,29 +604,37 @@ msgid "Containers"
 msgstr "Conteneurs"
 
 # DeepL
-#: js/admin.js:739
+#: js/admin.js:1059
 msgid ""
 "Content checked; a file the check cannot decide on is let through and reported."
 msgstr ""
 "Le contenu est vérifié ; un fichier pour lequel la vérification ne parvient pas à se prononcer est autorisé et signalé."
 
 # DeepL
-#: js/admin.js:738
+#: js/admin.js:1058
 msgid "Content checked; a file the check cannot decide on is refused."
 msgstr ""
 "Le contenu est vérifié ; tout fichier pour lequel la vérification ne parvient pas à se prononcer est refusé."
 
 # DeepL
 #. told to screen readers once a command was copied to the clipboard
-#: js/admin.js:1617
+#: js/admin.js:1937
 msgid "Copied"
 msgstr "Copié"
 
 # Nextcloud core
 #. the tooltip and the name of a button that copies a command to the clipboard
-#: js/admin.js:1595
+#: js/admin.js:1915
 msgid "Copy"
 msgstr "Copier"
+
+# DeepL
+#. under the name of a file system such as btrfs or ZFS, which writes changes to a new place on the disk
+#: js/admin.js:537
+msgid ""
+"Copy-on-write: an overwrite can leave the old data on the disk until its space is used again."
+msgstr ""
+"Copie à l'écriture : une écrasement peut laisser les anciennes données sur le disque jusqu'à ce que l'espace qu'elles occupent soit réutilisé."
 
 # DeepL
 #: lib/Compose/ComposePlugin.php:231
@@ -559,14 +663,14 @@ msgstr "Impossible d'écrire le nouveau fichier."
 
 # DeepL
 #. a label in a rule's details, before when the rule was created
-#: js/admin.js:756
+#: js/admin.js:1076
 msgid "Created"
 msgstr "Créé"
 
 # DeepL
 #. column heading of the table of folder rules: the administrator who created the rule
 #. a label in a rule's details, before the administrator who created the rule
-#: js/admin.js:365 js/admin.js:758
+#: js/admin.js:685 js/admin.js:1078
 msgid "Created by"
 msgstr "Créé par"
 
@@ -577,85 +681,129 @@ msgstr "Conteneur CryptoCult"
 
 # DeepL
 #. the last choice of the age-limit list when the limit stored on the server is not valid (set on the command line, and not a whole number of days from 0 to 36500); no report is deleted by age then
-#: js/admin.js:1445
+#: js/admin.js:1765
 msgid "Custom: invalid value"
 msgstr "Personnalisé : valeur non valide"
 
 # DeepL
 #. the last choice of the age-limit list: a limit set on the server's command line that the list does not offer; {limit} is a number of days, as "45 days"
-#: js/admin.js:1448
+#: js/admin.js:1768
 msgid "Custom: {limit}"
 msgstr "Personnalisé : {limit}"
 
 # DeepL
 #. a button that deletes the whole rule
-#: js/admin.js:784
+#: js/admin.js:1104 src/delete.js:182
 msgid "Delete"
 msgstr "Supprimer"
 
 # DeepL
 #. a button that deletes every report the list's filter (rule, date) matches, on every page
-#: js/admin.js:1398
+#: js/admin.js:1718
 msgid "Delete all matching reports"
 msgstr "Supprimer tous les rapports correspondants"
 
 # DeepL
 #. asked before every report the list's filter matches is deleted; lines with their number, the rule and the date follow
-#: js/admin.js:1863
+#: js/admin.js:2183
 msgid "Delete all reports that match?"
 msgstr "Supprimer tous les rapports correspondant au filtre ?"
 
 # DeepL
 #. asked before every report of every rule is deleted, with no date; lines with their number and "All rules" follow
-#: js/admin.js:1861
+#: js/admin.js:2181
 msgid "Delete all reports?"
 msgstr "Supprimer tous les rapports ?"
 
 # DeepL
 #. a button that deletes the reports chosen in the list
-#: js/admin.js:1718
+#: js/admin.js:2038
 msgid "Delete the chosen reports"
 msgstr "Supprimer les rapports sélectionnés"
 
 # DeepL
 #. asked before the reports chosen in the list are deleted; a line with their number follows
-#: js/admin.js:1808
+#: js/admin.js:2128
 msgid "Delete the chosen reports?"
 msgstr "Souhaitez-vous supprimer les rapports sélectionnés ?"
 
 # DeepL
-#: js/admin.js:979
+#: js/admin.js:1299
 msgid "Delete the rule \"{name}\"?"
 msgstr "Supprimer la règle « {name} » ?"
 
 # DeepL
-#: js/admin.js:980
+#: js/admin.js:1300
 msgid ""
 "Delete the rule \"{name}\"? Its tag stays on the folders, without effect, until you remove it in Files."
 msgstr ""
 "Supprimer la règle « {name} » ? Son étiquette reste associée aux dossiers, sans effet, jusqu’à ce que vous la supprimiez dans « Fichiers »."
 
 # DeepL
+#. the name of a feature, as a heading: a file is deleted together with its versions and previews
+#: src/delete.js:130 src/delete.js:259 templates/admin.php:19
+msgid "Delete with versions and previews"
+msgstr "Supprimer avec les versions et les aperçus"
+
+# DeepL
+#. the label of a switch that turns a feature of the app on; before the colon, the feature's name
+#: js/admin.js:30
+msgid ""
+"Delete with versions and previews: a file is deleted together with its versions and previews, not moved to the trash"
+msgstr ""
+"Supprimer avec les versions et les aperçus : un fichier est supprimé avec ses versions et ses aperçus ; il n’est pas déplacé vers la corbeille"
+
+# DeepL
+#: js/admin.js:487
+msgid "Delete without overwriting"
+msgstr "Supprimer sans écraser"
+
+# DeepL
 #. a group in the list that chooses whose reports are shown: rules that were deleted but still have reports
-#: js/admin.js:1243
+#: js/admin.js:1563
 msgid "Deleted rules"
 msgstr "Règles supprimées"
 
 # DeepL
+#. the outcome of a deletion of several files: {deleted} of {count} files were deleted
+#: src/delete.js:240
+msgid "Deleted: {deleted} of {count} files."
+msgstr "Supprimés : {deleted} sur {count} fichiers."
+
+# DeepL
+#: templates/admin.php:21
+msgid ""
+"Deletes a file together with its versions and previews. They do not go to the trash, so Nextcloud cannot restore them. On the server's local storage, copies are overwritten with random bytes before their space is freed."
+msgstr ""
+"Supprime un fichier ainsi que ses versions et ses aperçus. Ceux-ci ne sont pas placés dans la corbeille ; Nextcloud ne peut donc pas les restaurer. Sur le stockage local du serveur, les copies sont écrasées par des octets aléatoires avant que l'espace qu'elles occupaient ne soit libéré."
+
+# DeepL
+#. how far a deletion of several files is: file number {number} of {count}
+#: src/delete.js:211
+msgid "Deleting file {number} of {count} …"
+msgstr "Suppression du fichier {number} sur {count}…"
+
+# DeepL
 #. shown while reports are being deleted, which can take a while for many
-#: js/admin.js:1772
+#: js/admin.js:2092
 msgid "Deleting reports…"
 msgstr "Suppression des rapports…"
 
 # DeepL
+#. how far a deletion of several files is: file number {number} of {count}
+#: src/delete.js:211
+msgid "Deleting …"
+msgstr "Suppression en cours…"
+
+# DeepL
 #. asked before the editor of a new rule closes with what was typed in it
-#: js/admin.js:524
+#: js/admin.js:844
 msgid "Discard the new rule?"
 msgstr "Souhaitez-vous abandonner la nouvelle règle ?"
 
 # DeepL
 #. asked before a rule's editor closes with changes that were not saved
-#: js/admin.js:526
+#: js/admin.js:846
 msgid "Discard what you changed in the rule \"{name}\"?"
 msgstr ""
 "Souhaitez-vous annuler les modifications que vous avez apportées à la règle « {name} » ?"
@@ -666,19 +814,32 @@ msgid "Documents"
 msgstr "Documents"
 
 # Nextcloud settings
-#: js/admin.js:781
+#: js/admin.js:1101
 msgid "Edit"
 msgstr "Modifier"
 
 # DeepL
 #. the heading of the form that changes a rule; not a command
-#: js/admin.js:1113
+#: js/admin.js:1433
 msgid "Edit the rule \"{name}\""
 msgstr "Modifier la règle « {name} »"
 
 # DeepL
+#. an error of the API; "fileId" and "trashFileId" are names in the request, not translated
+#: lib/Controller/DeleteController.php:72
+msgid "Either \"fileId\" or \"trashFileId\" must be the number of a file."
+msgstr ""
+"Soit « fileId », soit « trashFileId » doit correspondre au numéro d’un fichier."
+
+# DeepL
+#. kept beside a file by Nextcloud's server-side encryption: the key that the file is read with
+#: js/admin.js:462
+msgid "Encryption key"
+msgstr "Clé de chiffrement"
+
+# DeepL
 #. an error: the date field holds a date that is not complete, or one before 1970; {field} is the field's label, "Made before"
-#: js/admin.js:1834
+#: js/admin.js:2154
 msgid "Enter a whole date from 1970 on in \"{field}\", or empty the field."
 msgstr ""
 "Veuillez saisir une date complète à partir de 1970 dans « {field} », ou laissez le champ vide."
@@ -699,7 +860,7 @@ msgid "Excel spreadsheet"
 msgstr "Feuille de calcul Excel"
 
 # DeepL
-#: lib/Controller/AdminController.php:755 lib/Controller/AdminController.php:760
+#: lib/Controller/AdminController.php:844 lib/Controller/AdminController.php:849
 msgid "Exempt accounts are given as a list of user ids."
 msgstr ""
 "Les comptes exemptés sont indiqués sous la forme d’une liste d’identifiants utilisateur."
@@ -707,45 +868,59 @@ msgstr ""
 # DeepL
 #. column heading of the table of folder rules: how many administrators the rule does not judge
 #. a heading: administrators whose writes the rule does not judge
-#: js/admin.js:361 js/admin.js:772 js/admin.js:1038
+#: js/admin.js:681 js/admin.js:1092 js/admin.js:1358
 msgid "Exempt administrators"
 msgstr "Administrateurs exemptés"
 
 # DeepL
+#. one of the copies Nextcloud keeps of a file: the file itself
 #. column heading: the path of the file
-#: js/admin.js:1681
+#: js/admin.js:454 js/admin.js:2001
 msgid "File"
 msgstr "Fichier"
 
 # DeepL
+#. column heading: the kind of file system a folder is on, such as ext4
+#: js/admin.js:548
+msgid "File system"
+msgstr "Système de fichiers"
+
+# DeepL
 #. column heading: the file type that the file's content has
-#: js/admin.js:1687
+#: js/admin.js:2007
 msgid "File type by content"
 msgstr "Type de fichier en fonction du contenu"
 
 # DeepL
 #. column heading: the file type that the file's name (its extension) gives
-#: js/admin.js:1685
+#: js/admin.js:2005
 msgid "File type by name"
 msgstr "Type de fichier par nom"
 
+# DeepL
+#: templates/admin.php:33
+msgid ""
+"Files that belong to it, such as the video of a Live Photo or the attachments of a text document: they go to the trash."
+msgstr ""
+"Les fichiers qui en font partie, tels que la vidéo d’une Live Photo ou les pièces jointes d’un document texte, sont envoyés à la corbeille."
+
 # Edited by hand, after DeepL
 #. the hint under the heading of the list of files that broke a rule; "loglevel" is the name of a setting, not translated
-#: templates/admin.php:55
+#: templates/admin.php:89
 msgid ""
 "Files that broke a rule, newest first. Each report is also written to the Nextcloud log, unless its \"loglevel\" is set above warnings."
 msgstr ""
 "Fichiers ayant enfreint une règle, classés par ordre chronologique décroissant. Chaque rapport est également consigné dans le journal de Nextcloud, sauf si son « loglevel » est défini à un niveau supérieur à celui des avertissements."
 
 # Edited by hand, after DeepL
-#: js/admin.js:916
+#: js/admin.js:1236
 msgid ""
 "Files whose names break this rule are marked. Files that are already here stay as they are."
 msgstr ""
 "Les fichiers dont le nom enfreint cette règle sont marqués. Les fichiers déjà présents restent tels quels."
 
 # Edited by hand, after DeepL
-#: js/admin.js:915
+#: js/admin.js:1235
 msgid ""
 "Files whose names break this rule are marked. The preview judges names only; an upload is checked by its content too. Files that are already here stay as they are."
 msgstr ""
@@ -753,7 +928,7 @@ msgstr ""
 
 # DeepL
 #. column heading: a folder that the rule covers, and where it is
-#: js/admin.js:805
+#: js/admin.js:546 js/admin.js:1125
 msgid "Folder"
 msgstr "Dossier"
 
@@ -792,24 +967,25 @@ msgstr[2] ""
 
 # DeepL
 #. in a box on a folder in Files; {rule} is the name an administrator gave a folder rule; CryptoCult containers are files in CryptoCult's own format (.cedc)
-#: src/files.js:322
+#: src/files.js:323
 msgid "Folder rule \"{rule}\" accepts only CryptoCult containers."
-msgstr "La règle de dossier « {rule} » n’accepte que les conteneurs CryptoCult."
+msgstr ""
+"La règle de dossier « {rule} » n’accepte que les conteneurs CryptoCult."
 
 # DeepL
 #. in a box on a folder in Files; {rule} is the name an administrator gave a folder rule; {types} is a list of file types, such as "PDF document and Word document"
-#: src/files.js:325
+#: src/files.js:326
 msgid "Folder rule \"{rule}\" accepts only: {types}."
 msgstr "La règle de dossier « {rule} » n’accepte que : {types}."
 
 # DeepL
 #. in a box on a folder in Files; {rule} is the name an administrator gave a folder rule; {types} is a list of file types, such as "Windows program and installer"
-#: src/files.js:328
+#: src/files.js:329
 msgid "Folder rule \"{rule}\" refuses: {types}."
 msgstr "La règle de dossier « {rule} » refuse : {types}."
 
 # DeepL
-#: templates/admin.php:18
+#: templates/admin.php:52
 msgid "Folder rules"
 msgstr "Règles de dossier"
 
@@ -823,7 +999,7 @@ msgstr ""
 # DeepL
 #. column heading of the table of folder rules: how many folders the rule covers
 #. a heading: the folders that the rule covers
-#: js/admin.js:359 js/admin.js:764
+#: js/admin.js:679 js/admin.js:1084
 msgid "Folders"
 msgstr "Dossiers"
 
@@ -838,7 +1014,14 @@ msgid "GPX geographic data"
 msgstr "Données géographiques GPX"
 
 # DeepL
-#: lib/Controller/AdminController.php:282 lib/Controller/AdminController.php:823
+#. an error of the settings API; %s is a name in the request, "true" and "false" are its values: none is translated
+#: lib/Controller/AdminController.php:637
+#, php-format
+msgid "Give \"%s\" as true or false."
+msgstr "Indiquez « %s » comme vrai ou faux."
+
+# DeepL
+#: lib/Controller/AdminController.php:282 lib/Controller/AdminController.php:912
 msgid "Give \"enabled\" as true or false."
 msgstr "Indiquez « enabled » comme vrai ou faux."
 
@@ -854,6 +1037,12 @@ msgstr ""
 msgid "Give the folder either by its path or by its file id."
 msgstr ""
 "Indiquez le dossier soit par son chemin d'accès, soit par son identifiant de fichier."
+
+# DeepL
+#. under a search field for groups, below the groups it found
+#: js/admin.js:393
+msgid "Groups found: {count}"
+msgstr "Groupes trouvés : {count}"
 
 # Nextcloud core
 #: lib/Filter/KindLabels.php:44
@@ -872,9 +1061,16 @@ msgstr "Document HTML"
 
 # DeepL
 #. a small heading above the steps that give a folder this rule's tag in the Files app
-#: js/admin.js:846
+#: js/admin.js:1166
 msgid "How to use this rule"
 msgstr "Comment utiliser cette règle"
+
+# DeepL
+#: src/delete.js:86
+msgid ""
+"If it was ever restored from the trash, versions and previews from before that can still be on the server."
+msgstr ""
+"S’il a déjà été restauré depuis la corbeille, les versions et aperçus antérieurs à cette restauration peuvent toujours se trouver sur le serveur."
 
 # DeepL
 #: lib/Filter/KindLabels.php:70
@@ -883,7 +1079,7 @@ msgstr "Images"
 
 # DeepL
 #. a hint under a list of administrators whose files the folder rule does not refuse; "Files" is the Nextcloud app
-#: js/admin.js:1041
+#: js/admin.js:1361
 msgid ""
 "In Files in the browser, a message tells such an administrator when the rule would have refused a file."
 msgstr ""
@@ -891,7 +1087,7 @@ msgstr ""
 
 # Edited by hand, after DeepL
 #. in a folder rule's details. "Files" is Nextcloud's Files app; a filter is a funnel picture on the icons of the rule's folders, the CryptoCult mark is CryptoCult's logo
-#: js/admin.js:716
+#: js/admin.js:1036
 msgid ""
 "In Files, its folders show a filter, not the CryptoCult mark, because the content is not checked."
 msgstr ""
@@ -899,7 +1095,7 @@ msgstr ""
 
 # Edited by hand, after DeepL
 #. in a folder rule's details. "Files" is Nextcloud's Files app; a filter is a funnel picture, the CryptoCult mark is CryptoCult's logo; lock and temporary files are those Office and the systems write beside documents
-#: js/admin.js:719
+#: js/admin.js:1039
 msgid ""
 "In Files, its folders show a filter, not the CryptoCult mark, because the rule always accepts other files besides the usual lock and temporary files."
 msgstr ""
@@ -907,20 +1103,20 @@ msgstr ""
 
 # Edited by hand, after DeepL
 #. in a folder rule's details. "Files" is Nextcloud's Files app; a filter is a funnel picture on the icons of the rule's folders
-#: js/admin.js:722
+#: js/admin.js:1042
 msgid "In Files, its folders show a filter."
 msgstr "Dans dans « Fichiers », ses dossiers portent un filtre."
 
 # Edited by hand, after DeepL
 #. in a folder rule's details. "Files" is Nextcloud's Files app; a mark is a small picture on the icons of the rule's folders
-#: js/admin.js:725
+#: js/admin.js:1045
 msgid "In Files, its folders show no mark, because the rule only reports."
 msgstr ""
 "Dans dans « Fichiers », ses dossiers ne portent aucune marque, car la règle se contente de signaler."
 
 # Edited by hand, after DeepL
 #. in a folder rule's details. "Files" is Nextcloud's Files app; a restricted tag is one that users see and only administrators may assign
-#: js/admin.js:728
+#: js/admin.js:1048
 msgid ""
 "In Files, its folders show no mark, because the rule's tag is no longer restricted."
 msgstr ""
@@ -928,7 +1124,7 @@ msgstr ""
 
 # Edited by hand, after DeepL
 #. in a folder rule's details. "Files" is Nextcloud's Files app; the CryptoCult mark is CryptoCult's logo, a small picture on the icons of the rule's folders; a filter is a funnel picture
-#: js/admin.js:713
+#: js/admin.js:1033
 msgid ""
 "In Files, its folders show the CryptoCult mark; where an overwrite cannot be refused, they show a filter."
 msgstr ""
@@ -936,7 +1132,7 @@ msgstr ""
 
 # DeepL
 #. {manage}, {apply} and {filter} are the names of a menu item, a button and a filter on the Files page, {tag} is the rule's tag as the Files page shows it; ⋯ is the menu button of the folder's row
-#: js/admin.js:849
+#: js/admin.js:1169
 msgid ""
 "In Files: open the folder's menu (⋯), choose \"{manage}\", tick \"{tag}\" and choose \"{apply}\". This needs the right to change the folder. The \"{filter}\" filter above the list of files only shows tagged files; it does not tag them."
 msgstr ""
@@ -976,39 +1172,59 @@ msgstr ""
 "Dans X-CFU-Compose, les anciennes plages doivent être ascendantes et ne doivent pas se chevaucher."
 
 # DeepL
-#: templates/admin.php:42
+#: templates/admin.php:36
+msgid ""
+"In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made."
+msgstr ""
+"Dans un dossier d'équipe avec chiffrement côté serveur : les versions et les aperçus antérieurs à la restauration du fichier depuis la corbeille, ainsi que les clés des versions créées par d'autres utilisateurs."
+
+# DeepL
+#: lib/Controller/DeleteController.php:155
+msgid ""
+"It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log."
+msgstr ""
+"Il ne peut pas être ouvert pour le moment, car sa clé de chiffrement est manquante. Le serveur tente toutes les heures de la restaurer ; l’administrateur peut trouver la raison de cet échec dans le journal du serveur."
+
+# DeepL
+#: templates/admin.php:76
 msgid ""
 "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only."
 msgstr ""
 "Elle détecte les fichiers mal étiquetés, et non les intentions : un utilisateur qui dissimule délibérément un fichier, par exemple en ajoutant des éléments d’un autre format à une archive, peut ainsi contourner l’interdiction. Les types de fichiers que l’application ne reconnaît pas sont évalués uniquement en fonction de leur nom."
 
 # DeepL
-#: templates/admin.php:40
+#: templates/admin.php:74
 msgid ""
 "It does not check files that are already in the folder when the rule is made or the folder is tagged."
 msgstr ""
 "Elle ne vérifie pas les fichiers qui se trouvent déjà dans le dossier au moment de la création de la règle de dossier ou de l'attribution d'une étiquette au dossier."
 
 # DeepL
-#: templates/admin.php:41
+#: templates/admin.php:75
 msgid ""
 "It does not look inside archives: a ZIP file is judged as a ZIP file, whatever it holds."
 msgstr ""
 "Elle n'examine pas le contenu des archives : un fichier ZIP est considéré comme un fichier ZIP, quel que soit son contenu."
 
 # DeepL
-#: js/admin.js:34
+#: js/admin.js:36
 msgid "Its content could not be checked"
 msgstr "Son contenu n'a pas pu être vérifié"
 
 # DeepL
-#: js/admin.js:33
+#: js/admin.js:35
 msgid "Its content does not fit the rule"
 msgstr "Son contenu ne respecte pas la règle"
 
+# DeepL
+#. why a copy of a deleted file could not be overwritten
+#: js/admin.js:470
+msgid "Its hidden folder is missing or cannot be read."
+msgstr "Son dossier caché est manquant ou illisible."
+
 # Edited by hand, after DeepL
 #. beside a file in the preview of a folder: the file's name breaks the rule, and the rule only reports such files
-#: js/admin.js:911
+#: js/admin.js:1231
 msgid ""
 "Its name breaks the rule: the rule would let an upload of it through and report it"
 msgstr ""
@@ -1016,12 +1232,12 @@ msgstr ""
 
 # Edited by hand, after DeepL
 #. beside a file in the preview of a folder: the file's name breaks the rule, and the rule refuses such files
-#: js/admin.js:909
+#: js/admin.js:1229
 msgid "Its name breaks the rule: the rule would refuse an upload of it"
 msgstr "Son nom enfreint la règle : la règle refuserait son téléversement"
 
 # DeepL
-#: js/admin.js:32
+#: js/admin.js:34
 msgid "Its type is not accepted here (judged by its name)"
 msgstr "Son type n'est pas accepté ici (à en juger par son nom)"
 
@@ -1031,7 +1247,7 @@ msgid "JPEG image"
 msgstr "Image JPEG"
 
 # Edited by hand, after DeepL
-#: js/admin.js:736
+#: js/admin.js:1056
 msgid "Judged by names only."
 msgstr "Seul le nom est pris en compte."
 
@@ -1042,7 +1258,7 @@ msgstr "Données géographiques KML"
 
 # Edited by hand, after DeepL
 #. the label of a switch: an option that is on when switched on; not a command
-#: js/admin.js:186
+#: js/admin.js:201
 msgid ""
 "Keep the previous content of a file as a version when Compose replaces it, as an upload does"
 msgstr ""
@@ -1050,13 +1266,13 @@ msgstr ""
 
 # DeepL
 #. column heading of the table of folder rules: when the rule was last changed, and by whom
-#: js/admin.js:367 js/admin.js:762
+#: js/admin.js:687 js/admin.js:1082
 msgid "Last changed"
 msgstr "Dernière modification"
 
 # DeepL
 #. the label of a text field with one file name pattern per line, such as "~$*" for Office's lock files
-#: js/admin.js:1124
+#: js/admin.js:1444
 msgid ""
 "Lock and temporary files that the folder takes even when it accepts only some types: one name pattern per line, where * stands for any text. A pattern ending in * still needs an extension the rule accepts. Such a file passes when its content is of an accepted type, or of no type the app knows and at most 1 MB."
 msgstr ""
@@ -1065,16 +1281,23 @@ msgstr ""
 # DeepL
 #. the label of a date: only reports made before that day are shown (and deleted)
 #. an error: the date field holds a date that is not complete, or one before 1970; {field} is the field's label, "Made before"
-#: js/admin.js:1395 js/admin.js:1834
+#: js/admin.js:1715 js/admin.js:2154
 msgid "Made before"
 msgstr "Créé avant"
 
 # DeepL
 #. a line of the question before reports are deleted: only those made before that day; the day's own reports stay
-#: js/admin.js:1869
+#: js/admin.js:2189
 msgid "Made before: {date} (reports made that day stay)"
 msgstr ""
 "Créés avant : {date} (les rapports créés ce jour-là sont conservés)"
+
+# DeepL
+#: templates/admin.php:25
+msgid ""
+"Members of these groups, on their own files and on files in Team Folders and on external storage that they may delete, also in the trash. Not on files that were shared with them. They can then delete files for good, also where \"files.trash.delete\" keeps users from deleting in the trash."
+msgstr ""
+"Les membres de ces groupes peuvent agir sur leurs propres fichiers, ainsi que sur les fichiers situés dans les dossiers d'équipe et sur les espaces de stockage externes qu'ils sont autorisés à supprimer, y compris dans la corbeille. Ils ne peuvent toutefois pas agir sur les fichiers qui leur ont été partagés. Ils peuvent alors supprimer définitivement des fichiers, même lorsque la règle « files.trash.delete » empêche les utilisateurs de supprimer des fichiers se trouvant dans la corbeille."
 
 # Nextcloud core
 #: lib/Filter/KindLabels.php:24
@@ -1088,22 +1311,34 @@ msgstr "Fichier composite Microsoft"
 
 # DeepL
 #. column heading of the table of folder rules: what the rule does with a file that breaks it (it refuses and reports it, or it only reports it)
-#: js/admin.js:357
+#: js/admin.js:677
 msgid "Mode"
 msgstr "Mode"
 
 # DeepL
 #. column heading: when a file was last changed
-#: js/admin.js:924
+#: js/admin.js:1244
 msgid "Modified"
 msgstr "Modifié"
 
 # DeepL
 #. the label of a text field; extensions are file name extensions such as "pdf"
-#: js/admin.js:1118
+#: js/admin.js:1438
 msgid "More file extensions, judged by the name only (separated by commas)"
 msgstr ""
 "Autres extensions de fichiers, identifiées uniquement par leur nom (séparées par des virgules)"
+
+# DeepL
+#: js/admin.js:552
+msgid "More file systems, not listed: {count}"
+msgstr "Autres systèmes de fichiers, non répertoriés : {count}"
+
+# DeepL
+#. under a search field for groups, when the list above is cut short
+#: js/admin.js:389
+msgid "More groups match. Type more of the name."
+msgstr ""
+"D'autres groupes correspondent. Saisissez davantage de caractères du nom."
 
 # DeepL
 #. an error after the question before reports are deleted: more reports matched by then than the question counted
@@ -1115,27 +1350,47 @@ msgstr ""
 
 # Nextcloud files
 #. column heading: the name of a file or folder
-#: js/admin.js:920 js/admin.js:1114
+#: js/admin.js:1240 js/admin.js:1434
 msgid "Name"
 msgstr "Nom"
 
 # DeepL
 #. a line of that question: the new age limit, as "7 days"
-#: js/admin.js:1528
+#: js/admin.js:1848
 msgid "New limit: {limit}"
 msgstr "Nouvelle limite : {limit}"
 
 # DeepL
 #. the heading of the form that changes a rule; not a command
-#: js/admin.js:689 js/admin.js:1113
+#: js/admin.js:1009 js/admin.js:1433
 msgid "New rule"
 msgstr "Nouvelle règle"
 
 # DeepL
 #. a button that pages back to the newer reports in the list
-#: js/admin.js:1711
+#: js/admin.js:2031
 msgid "Newer reports"
 msgstr "Rapports les plus récents"
+
+# DeepL
+#: src/delete.js:178
+msgid ""
+"Nextcloud cannot restore them, not even from the trash. On the server's local storage, they are also overwritten with random bytes. Backups and copies on other devices stay."
+msgstr ""
+"Nextcloud ne peut pas les restaurer, pas même à partir de la corbeille. Sur le stockage local du serveur, ils sont également écrasés par des octets aléatoires. Les sauvegardes et les copies sur d’autres appareils sont conservées."
+
+# DeepL
+#. why a copy of a deleted file could not be overwritten
+#: js/admin.js:466
+msgid "Nextcloud could not delete it."
+msgstr "Nextcloud n'a pas pu le supprimer."
+
+# DeepL
+#: js/admin.js:530
+msgid ""
+"Nextcloud keeps its files in object storage. Copies are deleted there, not overwritten."
+msgstr ""
+"Nextcloud stocke ses fichiers dans un système de stockage d'objets. Les copies y sont supprimées, et non écrasées."
 
 # DeepL
 #: lib/Controller/HashController.php:155
@@ -1144,65 +1399,101 @@ msgstr ""
 "Nextcloud répertorie ce fichier, mais celui-ci n'est pas présent sur son espace de stockage."
 
 # DeepL
-#: js/admin.js:861
+#: js/admin.js:558
+msgid "Nextcloud records each use in its audit log."
+msgstr "Nextcloud enregistre chaque utilisation dans son journal d'audit."
+
+# DeepL
+#: js/admin.js:1181
 msgid "Nextcloud's folder dialog is not available on this page."
 msgstr ""
 "La boîte de dialogue des dossiers de Nextcloud n'est pas disponible sur cette page."
 
 # DeepL
-#: js/admin.js:767
+#: js/admin.js:540
+msgid "No"
+msgstr "Non"
+
+# DeepL
+#: js/admin.js:1087
 msgid "No folder has this rule yet."
 msgstr "Aucun dossier n'est encore soumis à cette règle de dossier."
 
 # DeepL
-#: js/admin.js:872
+#: js/admin.js:1192
 msgid ""
 "No folder was chosen: open a folder in the dialog, then choose it. This page does not put a rule on the whole of your files."
 msgstr ""
 "Aucun dossier n’a été sélectionné : ouvrez un dossier dans la boîte de dialogue, puis sélectionnez-le. Cette page n’applique pas de règle à l’ensemble de vos fichiers."
 
 # DeepL
+#: js/admin.js:358
+msgid "No group yet: nobody can use it."
+msgstr "Aucun groupe n'a encore été créé : personne ne peut l'utiliser."
+
+# DeepL
 #. a choice of the age limit for automatic deletion of reports: reports stay until an administrator deletes them
-#: js/admin.js:1419
+#: js/admin.js:1739
 msgid "No limit"
 msgstr "Aucune limite"
 
 # DeepL
+#. under a search field for groups: no group with that name, or all of them are chosen already
+#: js/admin.js:391
+msgid "No other group matches."
+msgstr "Aucun autre groupe ne correspond."
+
+# DeepL
 #. there was nothing to delete: no report matches the list's filter
-#: js/admin.js:1853
+#: js/admin.js:2173
 msgid "No report matches."
 msgstr "Aucun rapport ne correspond."
 
 # DeepL
 #. the list of reports is empty: no file broke a rule, or the reports were deleted, or none match the filter
-#: js/admin.js:1723
+#: js/admin.js:2043
 msgid "No reports."
 msgstr "Aucun rapport."
 
 # DeepL
-#: js/admin.js:329
+#: js/admin.js:649
 msgid "No rules yet."
 msgstr "Aucune règle pour l'instant."
 
 # DeepL
-#: lib/Controller/AdminController.php:721
+#: lib/Controller/AdminController.php:810
 msgid "No such rule."
 msgstr "Aucune règle de ce type n'existe."
 
 # DeepL
 #. an error of the API: no tag in Nextcloud has the id given
-#: lib/Controller/AdminController.php:686 lib/Controller/SandboxController.php:60
+#: lib/Controller/AdminController.php:775 lib/Controller/SandboxController.php:60
 msgid "No such tag."
 msgstr "Étiquette inexistante."
 
 # DeepL
+#. {app} is the name of a Nextcloud app; two commands for the server's command line follow
+#: js/admin.js:576
+msgid ""
+"No use is recorded: the app \"{app}\" is off, and the server's log level could drop its entries. These commands change both:"
+msgstr ""
+"Aucune utilisation n'est enregistrée : l'application « {app} » est désactivée, et le niveau de journalisation du serveur pourrait ne pas consigner ses entrées. Ces commandes modifient ces deux paramètres :"
+
+# DeepL
+#. {app} is the name of a Nextcloud app; a command for the server's command line follows
+#: js/admin.js:574
+msgid "No use is recorded: the app \"{app}\" is off. This command turns it on:"
+msgstr ""
+"Aucune utilisation n'est enregistrée : l'application « {app} » est désactivée. Cette commande permet de l'activer :"
+
+# DeepL
 #. under the heading "Exempt administrators": no administrator is exempt from this rule
-#: js/admin.js:775
+#: js/admin.js:1095
 msgid "None"
 msgstr "Aucun"
 
 # DeepL
-#: lib/Controller/AdminController.php:660
+#: lib/Controller/AdminController.php:749
 #, php-format
 msgid "Not a file extension: %s"
 msgstr "Ce n'est pas une extension de fichier : %s"
@@ -1213,21 +1504,29 @@ msgid "Not enough free space for the new file."
 msgstr "Espace libre insuffisant pour le nouveau fichier."
 
 # DeepL
+#. {app} is the name of a Nextcloud app; a command for the server's command line follows
+#: js/admin.js:571
+msgid ""
+"Not every use may be recorded: the server's log level can drop the entries of the app \"{app}\". This command lets them through:"
+msgstr ""
+"Toutes les utilisations ne sont pas nécessairement enregistrées : le niveau de journalisation du serveur peut omettre les entrées de l’application « {app} ». Cette commande permet de les faire passer :"
+
+# DeepL
 #. in the column "Created by", for a rule made before the app recorded who made it
 #. in a rule's details after "Created by", for a rule made before the app recorded who made it
-#: js/admin.js:450 js/admin.js:761
+#: js/admin.js:770 js/admin.js:1081
 msgid "Not recorded"
 msgstr "Non enregistré"
 
 # DeepL
 #. the outcome of a file that broke a rule: refused, or not refused
-#: js/admin.js:1707
+#: js/admin.js:2027
 msgid "Not refused"
 msgstr "Non refusé"
 
 # DeepL
 #. the outcome of a file that broke a rule: it was not refused; after the colon, why
-#: js/admin.js:45
+#: js/admin.js:47
 msgid ""
 "Not refused: an existing file was overwritten in place, and removing the file would lose it"
 msgstr ""
@@ -1235,19 +1534,19 @@ msgstr ""
 
 # DeepL
 #. the outcome of a file that broke a rule: it was not refused; after the colon, why
-#: js/admin.js:43
+#: js/admin.js:45
 msgid "Not refused: the rule lets such files through"
 msgstr "Non refusé : la règle autorise ce type de fichiers"
 
 # DeepL
 #. the outcome of a file that broke a rule: it was not refused; after the colon, why
-#: js/admin.js:41
+#: js/admin.js:43
 msgid "Not refused: the rule only reports"
 msgstr "Non refusé : la règle se contente de signaler"
 
 # DeepL
 #. the outcome of a file that broke a rule: it was not refused; after the colon, why
-#: js/admin.js:47
+#: js/admin.js:49
 msgid ""
 "Not refused: the storage writes in place, and removing the file would lose it"
 msgstr ""
@@ -1255,20 +1554,20 @@ msgstr ""
 
 # DeepL
 #. the outcome of a file that broke a rule: it was not refused; after the colon, why
-#: js/admin.js:49
+#: js/admin.js:51
 msgid "Not refused: too many files were moved in at once to check them all"
 msgstr ""
 "Non refusé : trop de fichiers ont été transférés en même temps pour pouvoir tous être vérifiés"
 
 # DeepL
 #. below a list: how many more items there are that the list does not show
-#: js/admin.js:800
+#: js/admin.js:1120
 msgid "Not shown: more than {count}"
 msgstr "Non affichés : plus de {count}"
 
 # DeepL
 #. below a list: how many more items there are that the list does not show
-#: js/admin.js:800 js/admin.js:939
+#: js/admin.js:1120 js/admin.js:1259
 msgid "Not shown: {count}"
 msgstr "Non affiché : {count}"
 
@@ -1279,7 +1578,7 @@ msgstr "Rien à ce chemin."
 
 # DeepL
 #. the label of a switch: an option that is on when switched on; not a command
-#: js/admin.js:189
+#: js/admin.js:204
 msgid ""
 "Notify administrators of files that break a rule (at most once an hour per rule)"
 msgstr ""
@@ -1306,51 +1605,71 @@ msgid "ODT document"
 msgstr "Document ODT"
 
 # DeepL
+#: templates/admin.php:38
+msgid ""
+"Old data on the disk: each time the file was saved, the space of its previous content was freed, but not overwritten. And on SSDs, copy-on-write file systems and virtual disks, an overwrite can leave old data, too. The server cannot tell."
+msgstr ""
+"Anciennes données sur le disque : à chaque fois que le fichier était enregistré, l'espace occupé par son contenu précédent était libéré, mais non écrasé. Et sur les SSD, les systèmes de fichiers de type « copy-on-write » et les disques virtuels, un écrasement peut également laisser des données anciennes. Le serveur ne peut pas le savoir."
+
+# DeepL
 #. a button that pages on to the older reports in the list
-#: js/admin.js:1714
+#: js/admin.js:2034
 msgid "Older reports"
 msgstr "Rapports antérieurs"
 
 # DeepL
 #. column heading of the table of folder rules: whether the rule is switched on; the column holds a switch per rule
-#: js/admin.js:369
+#: js/admin.js:689
 msgid "On"
 msgstr "Activé"
 
+# DeepL
+#. under the name of a network file system such as nfs
+#: js/admin.js:539
+msgid "On another machine, whose disks cannot be seen from here."
+msgstr "Sur une autre machine, dont les disques ne sont pas visibles d'ici."
+
+# DeepL
+#: templates/admin.php:34
+msgid ""
+"On external storage that several people use: the versions that Nextcloud keeps for the others."
+msgstr ""
+"Sur un espace de stockage externe utilisé par plusieurs personnes : les versions que Nextcloud conserve pour les autres utilisateurs."
+
 # Edited by hand, after DeepL
-#: templates/admin.php:47
+#: templates/admin.php:81
 msgid ""
 "On object storage, an existing file that is overwritten by an upload in pieces is judged by its name only: its new content is neither refused nor reported. Nextcloud takes large files in pieces this way when it has a distributed cache."
 msgstr ""
 "Sur un stockage d’objets, un fichier existant écrasé par un téléversement par morceaux n’est jugé que par son nom : son nouveau contenu n’est ni refusé ni signalé. Nextcloud reçoit ainsi les fichiers volumineux par morceaux lorsqu’il dispose d’un cache distribué."
 
 # DeepL
-#: templates/admin.php:29
+#: templates/admin.php:63
 msgid ""
 "On the server's command line, the rule's tag can be given to any folder, with the tag's name exactly as the rule shows it:"
 msgstr ""
 "Dans la ligne de commande du serveur, l'étiquette de la règle peut être attribuée à n'importe quel dossier, en utilisant le nom exact de l'étiquette tel qu'il apparaît dans la règle :"
 
 # DeepL
-#: lib/Controller/AdminController.php:774
+#: lib/Controller/AdminController.php:863
 #, php-format
 msgid "Only an administrator can be exempt from a rule: %s"
 msgstr "Seul un administrateur peut être exempté d'une règle : %s"
 
 # DeepL
 #. what the rule does with a file that breaks it (it refuses and reports it, or it only reports it); not a command
-#: js/admin.js:374
+#: js/admin.js:694
 msgid "Only reports"
 msgstr "Signalement uniquement"
 
 # DeepL
-#: js/admin.js:1043
+#: js/admin.js:1363
 msgid "Only the first {count} administrators are listed here."
 msgstr "Seuls les {count} premiers administrateurs sont répertoriés ici."
 
 # DeepL
 #. a link that opens the folder on Nextcloud's Files page
-#: js/admin.js:942
+#: js/admin.js:1262
 msgid "Open in Files"
 msgstr "Ouvrir dans « Fichiers »"
 
@@ -1360,7 +1679,14 @@ msgid "OpenDocument file"
 msgstr "Fichier OpenDocument"
 
 # DeepL
-#: js/admin.js:1688
+#: templates/admin.php:30
+msgid ""
+"Other devices and servers: copies that sync clients, document servers and the servers it was shared with keep."
+msgstr ""
+"Autres appareils et serveurs : copies conservées par les clients de synchronisation, les serveurs de documents et les serveurs avec lesquels elles ont été partagées."
+
+# DeepL
+#: js/admin.js:2008
 msgid "Outcome"
 msgstr "Résultat"
 
@@ -1385,20 +1711,21 @@ msgid "PowerPoint presentation"
 msgstr "Présentation Powerpoint"
 
 # DeepL
+#. one of the copies Nextcloud keeps of a file: a small picture of it
 #. a button that shows the files of this folder and which of them break the rule
-#: js/admin.js:795
+#: js/admin.js:458 js/admin.js:1115
 msgid "Preview"
 msgstr "Aperçu"
 
 # DeepL
 #. the heading of the preview; {folder} is the folder's path, {name} the rule's name
-#: js/admin.js:935
+#: js/admin.js:1255
 msgid "Preview of \"{folder}\" under the rule \"{name}\""
 msgstr "Aperçu de « {folder} » sous la règle « {name} »"
 
 # DeepL
 #. column heading: what was wrong with the file (a noun)
-#: js/admin.js:1683
+#: js/admin.js:2003
 msgid "Problem"
 msgstr "Problème"
 
@@ -1421,19 +1748,19 @@ msgstr ""
 
 # DeepL
 #. a button beside the heading "Reports": reads the list of reports from the server again (a verb)
-#: js/admin.js:1404
+#: js/admin.js:1724
 msgid "Refresh"
 msgstr "Actualiser"
 
 # DeepL
 #. shown after the button "Refresh" was used: when the list of reports was read from the server; {time} is a time of day
-#: js/admin.js:1753
+#: js/admin.js:2073
 msgid "Refreshed at {time}."
 msgstr "Actualisé à {time}."
 
 # DeepL
 #. the label of a checkbox: an option that is on when ticked; not a command
-#: js/admin.js:1122
+#: js/admin.js:1442
 msgid ""
 "Refuse a file whose content the check cannot decide on (otherwise it is let through and reported)"
 msgstr ""
@@ -1441,69 +1768,86 @@ msgstr ""
 
 # DeepL
 #. the outcome of a file that broke a rule: refused, or not refused
-#: js/admin.js:1707
+#: js/admin.js:2027
 msgid "Refused"
 msgstr "Refusé"
 
 # DeepL
 #. what the rule does with a file that breaks it (it refuses and reports it, or it only reports it); not a command
-#: js/admin.js:374
+#: js/admin.js:694
 msgid "Refuses and reports"
 msgstr "Refuse et signale"
 
 # DeepL
-#: js/admin.js:1033
+#. the name of a button, for screen readers: {group} is the name of a group on a list
+#: js/admin.js:364
+msgid "Remove"
+msgstr "Supprimer"
+
+# DeepL
+#: js/admin.js:1353
 msgid "Remove from the list"
 msgstr "Supprimer de la liste"
 
 # DeepL
 #. a button that takes this folder out of the rule; the folder itself stays
-#: js/admin.js:797
+#: js/admin.js:1117
 msgid "Remove from the rule"
 msgstr "Retirer de la règle"
 
 # DeepL
+#: js/admin.js:487
+msgid "Remove from this list"
+msgstr "Supprimer de cette liste"
+
+# DeepL
 #. asked before a single file is taken out of a rule; {path} is the file, {rule} the rule's name
-#: js/admin.js:959
+#: js/admin.js:1279
 msgid "Remove the file \"{path}\" from the rule \"{rule}\"?"
 msgstr ""
 "Souhaitez-vous retirer le fichier « {path} » de la règle « {rule} » ?"
 
 # DeepL
 #. asked before a folder is taken out of a rule; {path} is the folder, {rule} the rule's name
-#: js/admin.js:957
+#: js/admin.js:1277
 msgid "Remove the folder \"{path}\" from the rule \"{rule}\"?"
 msgstr ""
 "Souhaitez-vous retirer le dossier « {path} » de la règle « {rule} » ?"
 
 # DeepL
 #. asked before a file whose path the page cannot show (shared from another server, or not in the administrator's files) is taken out of a rule
-#: js/admin.js:964
+#: js/admin.js:1284
 msgid "Remove this file from the rule \"{rule}\"?"
 msgstr "Souhaitez-vous retirer ce fichier de la règle « {rule} » ?"
 
 # DeepL
 #. asked before a folder whose path the page cannot show (shared from another server, or not in the administrator's files) is taken out of a rule
-#: js/admin.js:962
+#: js/admin.js:1282
 msgid "Remove this folder from the rule \"{rule}\"?"
 msgstr "Souhaitez-vous retirer ce dossier de la règle « {rule} » ?"
 
 # DeepL
+#. the name of a button, for screen readers: {group} is the name of a group on a list
+#: js/admin.js:364
+msgid "Remove {group}"
+msgstr "Supprimer {group}"
+
+# DeepL
 #. column heading of the table of folder rules: how many reports of files that broke the rule are kept (within the age limit; an administrator may have deleted some)
 #. a heading: the list of files that broke a rule
-#: js/admin.js:363 templates/admin.php:53
+#: js/admin.js:683 templates/admin.php:87
 msgid "Reports"
 msgstr "Rapports"
 
 # DeepL
 #. what a deletion did: how many reports it deleted
-#: js/admin.js:1797
+#: js/admin.js:2117
 msgid "Reports deleted: {count}."
 msgstr "Rapports supprimés : {count}."
 
 # DeepL
 #. a line of the question before reports are deleted: how many
-#: js/admin.js:1529 js/admin.js:1810 js/admin.js:1864
+#: js/admin.js:1849 js/admin.js:2130 js/admin.js:2184
 msgid "Reports: {count}"
 msgstr "Rapports : {count}"
 
@@ -1513,24 +1857,30 @@ msgid "Rich Text document"
 msgstr "Document texte enrichi"
 
 # DeepL
+#. column heading: whether the disk is a hard disk with rotating platters (yes, no or unknown)
+#: js/admin.js:550
+msgid "Rotating disk"
+msgstr "Disque rotatif"
+
+# DeepL
 #. column heading of the table of folder rules: the rule's name
 #. column heading: what the rule says of the file
 #. the label of a list to choose which folder rule's reports are shown
 #. column heading: the folder rule the file broke
-#: js/admin.js:355 js/admin.js:926 js/admin.js:1392 js/admin.js:1677
+#: js/admin.js:675 js/admin.js:1246 js/admin.js:1712 js/admin.js:1997
 msgid "Rule"
 msgstr "Règle"
 
 # DeepL
 #. a line of the question before reports are deleted: they are of every rule
 #. a line of the question before reports are deleted: the rule whose reports they are
-#: js/admin.js:1290 js/admin.js:1295
+#: js/admin.js:1610 js/admin.js:1615
 msgid "Rule: {rule}"
 msgstr "Règle : {rule}"
 
 # DeepL
 #. a line of the question before reports are deleted: the rule whose reports they are, deleted since
-#: js/admin.js:1299
+#: js/admin.js:1619
 msgid "Rule: {rule} (deleted)"
 msgstr "Règle : {rule} (supprimée)"
 
@@ -1541,7 +1891,7 @@ msgstr "Image SVG"
 
 # DeepL
 #. on the settings page; Kraken is an administration tool; "Files" is Nextcloud's Files app
-#: js/admin.js:219
+#: js/admin.js:236
 msgid ""
 "Sandbox tag (Kraken): \"{tag}\". In the Team folders that carry it, Files warns that everything can be deleted for good."
 msgstr ""
@@ -1549,31 +1899,36 @@ msgstr ""
 
 # Nextcloud settings
 #. a button that saves the age limit chosen in the list before it
-#: js/admin.js:1130 js/admin.js:1380
+#: js/admin.js:303 js/admin.js:1450 js/admin.js:1700
 msgid "Save"
 msgstr "Enregistrer"
 
 # Nextcloud settings
 #. shown beside the Save button once the age limit was saved
-#: js/admin.js:1473
+#: js/admin.js:435 js/admin.js:1793
 msgid "Saved"
 msgstr "Enregistré"
 
 # DeepL
 #. the tooltip of a number of reports: a click shows them in the list of reports below
-#: js/admin.js:480
+#: js/admin.js:800
 msgid "Show the reports of this rule"
 msgstr "Afficher les rapports relatifs à cette règle"
 
 # DeepL
 #. column heading: the size of a file
-#: js/admin.js:922
+#: js/admin.js:1242
 msgid "Size"
 msgstr "Taille"
 
 # DeepL
+#: src/delete.js:205
+msgid "Stop"
+msgstr "Arrêter"
+
+# DeepL
 #. asked before a rule is switched off; {name} is the rule's name
-#: js/admin.js:598 js/admin.js:1168
+#: js/admin.js:918 js/admin.js:1488
 msgid ""
 "Switch off the rule \"{name}\"? Files in its folders will be neither refused nor reported until it is switched on again."
 msgstr ""
@@ -1582,13 +1937,13 @@ msgstr ""
 # DeepL
 #. under a rule's name in the table of folder rules: the rule is switched off
 #. the tooltip of a rule's switch: the rule is switched on, or it is switched off
-#: js/admin.js:464 js/admin.js:495
+#: js/admin.js:784 js/admin.js:815
 msgid "Switched off"
 msgstr "Désactivée"
 
 # DeepL
 #. at the top of a switched-off rule's details and of its folder preview
-#: js/admin.js:699
+#: js/admin.js:1019
 msgid ""
 "Switched off: this rule judges and reports nothing until it is switched on again."
 msgstr ""
@@ -1596,13 +1951,13 @@ msgstr ""
 
 # DeepL
 #. the tooltip of a rule's switch: the rule is switched on, or it is switched off
-#: js/admin.js:495
+#: js/admin.js:815
 msgid "Switched on"
 msgstr "Activé"
 
 # DeepL
 #. the label of a checkbox: an option that is on when ticked; not a command
-#: js/admin.js:1127
+#: js/admin.js:1447
 msgid "Switched on: the rule judges what is written into its folders"
 msgstr "Activé : la règle vérifie ce qui est écrit dans ses dossiers"
 
@@ -1613,13 +1968,13 @@ msgstr "Image TIFF"
 
 # DeepL
 #. in the column "Folders": the rule's tag was deleted in Nextcloud, so the rule covers no folder
-#: js/admin.js:468
+#: js/admin.js:788
 msgid "Tag deleted"
 msgstr "Étiquette supprimée"
 
 # DeepL
 #. "Files" is the name of Nextcloud's Files app
-#: js/admin.js:752
+#: js/admin.js:1072
 msgid "Tag in Files: {tag}"
 msgstr "Étiquette dans « Fichiers » : {tag}"
 
@@ -1629,13 +1984,19 @@ msgid "Tar archive"
 msgstr "Archive Tar"
 
 # DeepL
-#: js/admin.js:227
+#. one of the copies Nextcloud keeps of a file: what the text editor stores of it
+#: js/admin.js:460
+msgid "Text editor data"
+msgstr "Données de l'éditeur de texte"
+
+# DeepL
+#: js/admin.js:244
 msgid "The Sandbox tag \"{tag}\" has no effect while groups may assign it."
 msgstr ""
 "L’étiquette « {tag} » de Sandbox n’a aucun effet, bien que les groupes puissent l’attribuer."
 
 # DeepL
-#: js/admin.js:230
+#: js/admin.js:247
 msgid ""
 "The Sandbox tag \"{tag}\" has no effect while users may assign it or cannot see it."
 msgstr ""
@@ -1655,6 +2016,13 @@ msgstr[0] "L'en-tête X-CFU-Compose peut répertorier au maximum une plage."
 msgstr[1] "L'en-tête X-CFU-Compose peut répertorier au maximum %n plages."
 msgstr[2] "L'en-tête X-CFU-Compose peut répertorier au maximum %n plages."
 
+# DeepL
+#: lib/Controller/DeleteController.php:109
+msgid ""
+"The administrator has switched \"Delete with versions and previews\" off."
+msgstr ""
+"L'administrateur a désactivé l'option « Supprimer avec les versions et les aperçus »."
+
 # Edited by hand, after DeepL
 #: lib/Compose/ComposePlugin.php:128
 msgid "The administrator has switched Compose off."
@@ -1672,7 +2040,7 @@ msgstr "L'administrateur a désactivé la fonction Range hash."
 
 # DeepL
 #. shown under the age-limit list when the limit stored on the server is not valid (set on the server's command line); {max} is 36500, the highest limit, written as a number
-#: js/admin.js:1458
+#: js/admin.js:1778
 msgid ""
 "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age."
 msgstr ""
@@ -1693,6 +2061,12 @@ msgstr[2] "Le corps du message peut contenir au maximum %n octets."
 msgid "The body's length (%1$s) is not the one Content-Length gives (%2$s)."
 msgstr ""
 "La longueur du corps (%1$s) ne correspond pas à celle indiquée par l'en-tête Content-Length (%2$s)."
+
+# DeepL
+#: lib/Controller/DeleteAdminController.php:129
+msgid "The copy could not be deleted. The server's log says why."
+msgstr ""
+"La copie n'a pas pu être supprimée. Le journal du serveur en explique la raison."
 
 # DeepL
 #: lib/Controller/TailsController.php:87
@@ -1735,9 +2109,104 @@ msgid "The file is gone after it was replaced: %s"
 msgstr "Le fichier a disparu après avoir été remplacé : %s"
 
 # DeepL
+#: lib/Controller/DeleteController.php:141
+msgid "The file is in use. It was not deleted."
+msgstr "Le fichier est en cours d'utilisation. Il n'a pas été supprimé."
+
+# DeepL
+#: lib/Controller/DeleteController.php:166
+msgid "The file is no longer in the trash. Somebody may have restored it."
+msgstr ""
+"Le fichier ne se trouve plus dans la corbeille. Il est possible que quelqu’un l’ait restauré."
+
+# DeepL
+#. below the words "Encryption key": why this key of a file is in the list
+#: js/admin.js:472
+msgid ""
+"The file that it belongs to was not deleted, but the server could not put the key back. Nobody can open the file until it does."
+msgstr ""
+"Le fichier auquel elle appartient n’a pas été supprimé, mais le serveur n’a pas pu restaurer la clé. Personne ne peut ouvrir le fichier tant que cela n’est pas fait."
+
+# DeepL
+#: lib/Controller/DeleteController.php:142
+msgid ""
+"The file was changed, renamed or moved at the same time. It was not deleted."
+msgstr ""
+"Le fichier a été modifié, renommé ou déplacé au même moment. Il n’a pas été supprimé."
+
+# DeepL
 #: lib/Compose/ComposePlugin.php:387
 msgid "The file was deleted or replaced."
 msgstr "Le fichier a été supprimé ou remplacé."
+
+# DeepL
+#: src/delete.js:236
+msgid "The file was deleted with its versions and previews."
+msgstr "Le fichier a été supprimé avec les versions et les aperçus."
+
+# DeepL
+#: src/delete.js:92
+msgid ""
+"The file was deleted, but not everything that belongs to it, such as a version or a preview. An administrator can find the reason in the server's log."
+msgstr ""
+"Le fichier a été supprimé, mais pas tous les éléments qui lui sont associés, tels qu’une version ou un aperçu. Un administrateur peut en trouver la raison dans le journal du serveur."
+
+# DeepL
+#: src/delete.js:98
+msgid ""
+"The file was deleted, but not overwritten: it was on external storage or object storage."
+msgstr ""
+"Le fichier a été supprimé, mais n’a pas été écrasé : il se trouvait sur un stockage externe ou un stockage objet."
+
+# DeepL
+#: src/delete.js:101
+msgid ""
+"The file was deleted, but the server could not overwrite every copy of it."
+msgstr ""
+"Le fichier a été supprimé, mais le serveur n’a pas pu écraser toutes ses copies."
+
+# DeepL
+#: src/delete.js:85
+msgid "The file was deleted."
+msgstr "Le fichier a été supprimé."
+
+# DeepL
+#: src/delete.js:95
+msgid ""
+"The file was deleted. The server has not finished with all of its copies and tries again every hour."
+msgstr ""
+"Le fichier a été supprimé. Le serveur n’a pas encore terminé le traitement de toutes ses copies et réessaie toutes les heures."
+
+# DeepL
+#: lib/Controller/DeleteController.php:143
+msgid "The file was moved instead of being deleted, possibly to the trash."
+msgstr ""
+"Le fichier a été déplacé au lieu d’être supprimé, peut-être vers la corbeille."
+
+# DeepL
+#: lib/Controller/DeleteController.php:146
+msgid ""
+"The file was not deleted, because its versions and previews could not be prepared. The server's log says why."
+msgstr ""
+"Le fichier n’a pas été supprimé, car ses versions et ses aperçus n’ont pas pu être générés. Le journal du serveur en explique la raison."
+
+# DeepL
+#: src/delete.js:51 src/delete.js:74
+msgid "The file was not deleted."
+msgstr "Le fichier n'a pas été supprimé."
+
+# DeepL
+#: lib/Controller/DeleteController.php:144
+msgid "The file was not deleted. Another app may have stopped it."
+msgstr ""
+"Le fichier n’a pas été supprimé. Une autre application a peut-être empêché cette suppression."
+
+# DeepL
+#: templates/admin.php:37
+msgid ""
+"The file's name in logs and in the activity list, and its text in a full-text index."
+msgstr ""
+"Le nom du fichier dans les journaux et dans la liste d'activité, ainsi que son contenu dans un index en texte intégral."
 
 # DeepL
 #: lib/Compose/ComposePlugin.php:288
@@ -1747,7 +2216,31 @@ msgstr ""
 "La taille du fichier (%1$s) ne correspond pas à la taille attendue (%2$s)."
 
 # DeepL
-#: js/admin.js:938
+#: src/delete.js:236
+msgid "The files were deleted with their versions and previews."
+msgstr ""
+"Les fichiers ont été supprimés avec leurs versions et leurs aperçus."
+
+# DeepL
+#. %s is the name of a folder beside the file, such as "report.v2"
+#: lib/Controller/DeleteController.php:139
+#, php-format
+msgid ""
+"The folder \"%s\" is named like a version of this file, so Nextcloud would delete the versions of the files in it, too. Rename the folder first."
+msgstr ""
+"Le dossier « %s » porte le nom d’une version de ce fichier ; Nextcloud supprimerait donc également les versions des fichiers qu’il contient. Veuillez d’abord renommer ce dossier."
+
+# DeepL
+#. %s is the name of a folder, such as "report.v2"
+#: lib/Controller/DeleteController.php:168
+#, php-format
+msgid ""
+"The folder \"%s\" is named like a version of this file, so Nextcloud would delete the versions of the files in it, too. Restore this file, rename that folder if it is still there, and delete the file again."
+msgstr ""
+"Le dossier « %s » porte le nom d’une version de ce fichier ; Nextcloud supprimerait donc également les versions des fichiers qu’il contient. Restaurez ce fichier, renommez ce dossier s’il est toujours présent, puis supprimez à nouveau le fichier."
+
+# DeepL
+#: js/admin.js:1258
 msgid "The folder is empty."
 msgstr "Le dossier est vide."
 
@@ -1768,7 +2261,7 @@ msgstr ""
 
 # DeepL
 #. a warning on the settings page; Kraken is an administration tool; a Sandbox is a Team folder for training whose contents can be deleted; "Files" is Nextcloud's Files app
-#: js/admin.js:210
+#: js/admin.js:227
 msgid ""
 "The folder rule \"{rule}\" uses the Sandbox tag, which no folder rule may use. Delete the rule, or take the tag off its folders in Files."
 msgstr ""
@@ -1787,12 +2280,32 @@ msgid "The header %s must be a whole number of 0 or more."
 msgstr "L'en-tête %s doit être un nombre entier non négatif."
 
 # DeepL
+#: lib/Controller/DeleteAdminController.php:116 lib/Controller/DeleteAdminController.php:122
+msgid "The hourly job has not finished with this copy yet."
+msgstr "La tâche horaire n'a pas encore terminé cette copie."
+
+# DeepL
 #. the app's name stays in its basic form; the word for "app" carries the grammar
 #: lib/Notification/Notifier.php:60
 msgid ""
 "The list is on the administration page of the app CircleTech File Utils."
 msgstr ""
 "La liste figure sur la page d'administration de l'application CircleTech – utilitaires de fichiers."
+
+# DeepL
+#. a warning above the list of groups; a "Clear the list" button follows
+#: js/admin.js:353
+msgid ""
+"The list of groups stored on the server is not valid, so nobody can use this."
+msgstr ""
+"La liste des groupes stockée sur le serveur n'est pas valide ; personne ne peut donc l'utiliser."
+
+# Edited by hand, after DeepL
+#: lib/Controller/DeleteController.php:169
+msgid ""
+"The name of this file is so long that Nextcloud shortened it or its versions' names in the trash, so they cannot be found for certain. Only emptying the whole trash deletes them, without overwriting them."
+msgstr ""
+"Le nom de ce fichier est si long que Nextcloud l’a raccourci, ou bien les noms de ses versions, dans la corbeille ; il est donc impossible de les retrouver avec certitude. Seul le vidage complet de la corbeille les supprime, sans les écraser."
 
 # DeepL
 #: lib/Compose/ComposePlugin.php:373
@@ -1805,6 +2318,11 @@ msgstr ""
 #, php-format
 msgid "The number of bytes must be between 1 and %d."
 msgstr "Le nombre d'octets doit être compris entre 1 et %d."
+
+# DeepL
+#: src/delete.js:243
+msgid "The other files were not touched."
+msgstr "Les autres fichiers n’ont pas été modifiés."
 
 # DeepL
 #: lib/Http/Query.php:71
@@ -1856,14 +2374,14 @@ msgid "The request has a field it does not take: %s"
 msgstr "La requête contient un champ qu’elle ne prend pas en charge : %s"
 
 # Edited by hand, after DeepL 2026-12-05
-#: js/admin.js:1039
+#: js/admin.js:1359
 msgid ""
 "The rule does not judge files that these administrators write into the folders it covers, with any client or app. The app records nothing about such files: no report, no notification, no log line. This is meant for an account that converts files in place, such as a synchronization service. Only an administrator can be exempt, and only while Nextcloud lets the account act as an administrator."
 msgstr ""
 "La règle ne prend pas en compte les fichiers que ces administrateurs enregistrent dans les dossiers qu’elle couvre, quel que soit le client ou l’application utilisé. L’application n’enregistre aucune information concernant ces fichiers : ni rapport, ni notification, ni ligne de journal. Cette fonctionnalité est destinée à un compte qui convertit les fichiers sur place, tel qu’un service de synchronisation. Seul un administrateur peut bénéficier d’une exemption, et ce uniquement tant que Nextcloud autorise le compte à agir en tant qu’administrateur."
 
 # DeepL
-#: js/admin.js:766
+#: js/admin.js:1086
 msgid ""
 "The rule's tag was deleted in Nextcloud, so the rule covers no folder. Delete the rule and create it again."
 msgstr ""
@@ -1875,7 +2393,7 @@ msgid "The rule's tag was deleted in Nextcloud."
 msgstr "L'étiquette de la règle a été supprimée dans Nextcloud."
 
 # DeepL
-#: js/admin.js:151
+#: js/admin.js:163
 msgid "The server answered with status {status}."
 msgstr "Le serveur a répondu avec le statut {status}."
 
@@ -1885,8 +2403,28 @@ msgid "The server cancelled the write."
 msgstr "Le serveur a annulé l'écriture."
 
 # DeepL
+#. why a copy of a deleted file could not be overwritten
+#: js/admin.js:468
+msgid "The server could not write to it."
+msgstr "Le serveur n'a pas pu y écrire."
+
+# DeepL
+#: src/delete.js:71
+msgid ""
+"The server did not answer. Reload the page to see whether the file is still there."
+msgstr ""
+"Le serveur n'a pas répondu. Veuillez actualiser la page pour vérifier si le fichier est toujours présent."
+
+# DeepL
+#: lib/Controller/DeleteController.php:145
+msgid ""
+"The server failed while it deleted the file. Check whether the file is still there."
+msgstr ""
+"Le serveur a rencontré une erreur lors de la suppression du fichier. Vérifiez si le fichier est toujours présent."
+
+# DeepL
 #. an error: the server answered, but not with what the page expected
-#: js/admin.js:1522
+#: js/admin.js:1842
 msgid "The server's answer could not be read."
 msgstr "La réponse du serveur n'a pas pu être lue."
 
@@ -1904,7 +2442,7 @@ msgstr "Le stockage de ce fichier n'est pas disponible : %s"
 
 # DeepL
 #. a warning on the settings page; {value} is what is stored, as it is stored
-#: js/admin.js:222
+#: js/admin.js:239
 msgid ""
 "The stored Sandbox tag \"{value}\" is not a tag id, so Files shows no Sandbox warning."
 msgstr ""
@@ -1912,38 +2450,109 @@ msgstr ""
 
 # DeepL
 #. a warning on the settings page; {id} is the number of a tag in Nextcloud
-#: js/admin.js:225
+#: js/admin.js:242
 msgid ""
 "The stored Sandbox tag (id {id}) does not exist in Nextcloud, so Files shows no Sandbox warning."
 msgstr ""
 "La balise Sandbox enregistrée (id {id}) n’existe pas dans Nextcloud ; par conséquent, la section « Fichiers » n’affiche aucun avertissement concernant la Sandbox."
 
 # DeepL
+#: lib/Controller/DeleteController.php:113
+msgid ""
+"The stored list of groups that may use this is not valid. Ask the administrator."
+msgstr ""
+"La liste enregistrée des groupes autorisés à utiliser cette fonctionnalité n'est pas valide. Veuillez vous adresser à l'administrateur."
+
+# DeepL
 #: lib/Compose/ComposePlugin.php:334
 msgid "The temporary file does not have the size the manifest gives."
 msgstr "Le fichier temporaire n'a pas la taille indiquée dans le manifeste."
 
-# Edited by hand, after DeepL
+# DeepL
+#. under a switch of the settings page; "this" is the switch's setting; a "Save" button follows, which stores it as off
+#: js/admin.js:300
+msgid "The value stored on the server is not valid, so this counts as off."
+msgstr ""
+"La valeur enregistrée sur le serveur n'est pas valide ; cela équivaut donc à une désactivation."
+
+# DeepL
+#. under a switch of the settings page; "this" is the switch's setting; a "Save" button follows, which stores it as on
+#: js/admin.js:298
+msgid "The value stored on the server is not valid, so this counts as on."
+msgstr ""
+"La valeur enregistrée sur le serveur n'étant pas valide, cela équivaut à « activé »."
+
+# DeepL
+#: lib/Controller/AdminController.php:692
+#, php-format
+msgid "There is no group %s."
+msgstr "Le groupe %s n'existe pas."
+
+# DeepL
+#: lib/Controller/DeleteController.php:164
+msgid ""
+"There is no such file in the trash. A file inside a deleted folder cannot be deleted this way."
+msgstr ""
+"Ce fichier n'existe pas dans la corbeille. Un fichier se trouvant dans un dossier supprimé ne peut pas être supprimé de cette manière."
+
+# DeepL
+#: lib/Controller/DeleteController.php:131
+msgid "There is no such file."
+msgstr "Ce fichier n'existe pas."
+
+# DeepL
+#: src/delete.js:176
+msgid ""
+"These files will be deleted for good, with their versions and previews:"
+msgstr ""
+"Ces fichiers seront définitivement supprimés, avec leurs versions et leurs aperçus :"
+
+# DeepL
 #. App Store: description
 #: appinfo/info.xml
 msgid ""
-"This app adds four tools to a Nextcloud server.\n"
+"This app adds five tools to a Nextcloud server.\n"
 "\n"
 "- **Folder file-type rules.** An administrator decides which file types a folder accepts: only some, or anything but some. The app checks the file's content, not only its name, so a program renamed to `.pdf` is caught. Each rule either refuses the file or only reports it.\n"
+"- **Delete with versions and previews.** Deletes a file together with its versions and previews at once, without moving them to the trash, and overwrites them on the server's local storage. For members of the groups an administrator chooses. Backups and copies on other devices stay.\n"
 "- **Folder tails.** One request returns the last bytes of every file of a type in a folder, for clients that keep an index at the end of their files.\n"
 "- **Range hash.** The server computes a hash of a byte range of a file (QuickXorHash, SHA-256, SHA-1), so a client can check a large file without downloading it.\n"
 "- **Compose.** A client builds a new version of a file from byte ranges of the current version plus a few uploaded bytes, without uploading the whole file again.\n"
 "\n"
 "This is an early version for testing."
 msgstr ""
-"Cette application ajoute quatre outils à un serveur Nextcloud.\n"
+"Cette application ajoute cinq outils à un serveur Nextcloud.\n"
 "\n"
-"- **Règles de type de fichier pour les dossiers.** Un administrateur décide quels types de fichiers un dossier accepte : uniquement certains, ou tous sauf certains. L’application vérifie le contenu du fichier, et pas seulement son nom ; ainsi, un programme renommé en `.pdf` est détecté. Chaque règle refuse le fichier ou se contente de le signaler.\n"
+"- **Règles de type de fichier pour les dossiers.** Un administrateur décide quels types de fichiers un dossier accepte : uniquement certains, ou tous sauf certains. L’application vérifie le contenu du fichier, et pas seulement son nom ; ainsi, un programme renommé en `.pdf` est détecté. Chaque règle peut soit refuser le fichier, soit simplement le signaler.\n"
+"- **Supprimer avec les versions et les aperçus.** Supprime simultanément un fichier ainsi que ses versions et ses aperçus, sans les déplacer vers la corbeille, et les écrase sur le stockage local du serveur. Cette opération s’applique aux membres des groupes sélectionnés par l’administrateur. Les sauvegardes et les copies sur d’autres appareils sont conservées.\n"
 "- **Folder tails.** Une requête renvoie les derniers octets de chaque fichier d’un type donné dans un dossier, pour les clients qui conservent un index à la fin de leurs fichiers.\n"
 "- **Range hash.** Le serveur calcule un hachage d’une plage d’octets d’un fichier (QuickXorHash, SHA-256, SHA-1), ce qui permet à un client de vérifier un fichier volumineux sans avoir à le télécharger.\n"
-"- **Compose.** Un client crée une nouvelle version d’un fichier à partir de plages d’octets de la version actuelle et de quelques octets téléversés, sans avoir à téléverser à nouveau le fichier dans son intégralité.\n"
+"- **Fonction Compose.** Un client crée une nouvelle version d’un fichier à partir de plages d’octets de la version actuelle et de quelques octets mis en ligne, sans avoir à remettre en ligne l’intégralité du fichier.\n"
 "\n"
 "Il s’agit d’une première version destinée aux tests."
+
+# DeepL
+#: lib/Controller/DeleteAdminController.php:114
+msgid "This copy no longer waits."
+msgstr "Ce texte n'est plus en attente."
+
+# DeepL
+#: lib/Controller/DeleteController.php:136
+msgid "This does not work in an end-to-end encrypted folder."
+msgstr ""
+"Cette fonctionnalité ne fonctionne pas dans un dossier chiffré de bout en bout."
+
+# DeepL
+#: lib/Controller/DeleteController.php:134
+msgid "This does not work in this kind of folder."
+msgstr "Cette fonctionnalité ne fonctionne pas dans ce type de dossier."
+
+# DeepL
+#. above the list of groups that may use a feature, while the feature's switch (higher on the page) is off
+#: js/admin.js:343
+msgid "This feature is switched off above: nobody can use it."
+msgstr ""
+"Cette fonctionnalité est désactivée ci-dessus : personne ne peut l'utiliser."
 
 # DeepL
 #: lib/Compose/ComposePlugin.php:450
@@ -1964,8 +2573,15 @@ msgstr ""
 "Ce fichier vous est partagé sans que vous ayez le droit de le télécharger."
 
 # DeepL
+#: lib/Controller/DeleteController.php:133
+msgid ""
+"This file was shared with you, so you cannot delete its versions. Its owner may be able to."
+msgstr ""
+"Ce fichier vous a été partagé ; vous ne pouvez donc pas supprimer ses versions. Son propriétaire en a peut-être la possibilité."
+
+# DeepL
 #. a heading; the two choices below complete the sentence
-#: js/admin.js:1077
+#: js/admin.js:1397
 msgid "This folder accepts"
 msgstr "Ce dossier accepte"
 
@@ -1987,11 +2603,23 @@ msgstr ""
 "Ce dossier est partagé depuis un autre serveur, qui le stocke. Une règle ici ne jugerait que ce qui y est écrit via ce serveur, et les téléversements par leur nom seulement. Choisissez un dossier stocké par ce serveur."
 
 # DeepL
+#. after the name of a group that was chosen, and that Nextcloud does not know (any more)
+#: js/admin.js:362
+msgid "This group does not exist."
+msgstr "Ce groupe n'existe pas."
+
+# DeepL
 #. an error when a folder rule is created; Kraken is an administration tool; a Sandbox is a Team folder for training whose contents get deleted
 #: lib/Controller/AdminController.php:198
 msgid "This is the Sandbox tag: no folder rule may use it."
 msgstr ""
 "Il s’agit de l’étiquette Sandbox : aucune règle de dossier ne peut l’utiliser."
+
+# DeepL
+#: lib/Controller/DeleteController.php:137
+msgid "This needs file locking, which is off on this server."
+msgstr ""
+"Cela nécessite le verrouillage des fichiers, qui est désactivé sur ce serveur."
 
 # DeepL
 #: lib/Controller/AdminController.php:365
@@ -2003,30 +2631,54 @@ msgstr ""
 # DeepL
 #. on a folder rule; Kraken is an administration tool; a Sandbox is a Team folder for training whose contents get deleted
 #. an error on a folder rule's folders; Kraken is an administration tool; a Sandbox is a Team folder for training whose contents get deleted
-#: js/admin.js:748 lib/Controller/AdminController.php:714
+#: js/admin.js:1068 lib/Controller/AdminController.php:803
 msgid ""
 "This rule uses the Sandbox tag: its folders can no longer be added or removed."
 msgstr ""
 "Cette règle utilise l’étiquette Sandbox : ses dossiers ne peuvent plus être ajoutés ni supprimés."
 
 # DeepL
+#: lib/Controller/DeleteController.php:132
+msgid "This works with files only, not with folders."
+msgstr ""
+"Cette fonctionnalité ne s'applique qu'aux fichiers, et non aux dossiers."
+
+# DeepL
 #. column heading: the date and time a file broke the rule
-#: js/admin.js:1675
+#: js/admin.js:1995
 msgid "Time"
 msgstr "Heure"
 
 # DeepL
 #. a short mark beside a folder in the Files app: a folder for training whose contents get deleted
-#: src/files.js:107
+#: src/files.js:108
 msgid "Training Sandbox"
 msgstr "Sandbox de formation"
 
 # DeepL
 #. a banner in the Files app, in a folder for training whose contents can be deleted for good (past the trash) at any time
-#: src/files.js:53
+#: src/files.js:54
 msgid "Training Sandbox: everything here can be deleted for good at any time."
 msgstr ""
 "Sandbox de formation : tout ce qui s’y trouve peut être supprimé définitivement à tout moment."
+
+# DeepL
+#. a heading, above a list of copies of files whose deletion has not finished
+#: js/admin.js:476
+msgid "Unfinished deletions"
+msgstr "Suppressions inachevées"
+
+# DeepL
+#: templates/admin.php:32
+msgid ""
+"Unfinished uploads, temporary files, and the copy in the trash of a person who deleted the file from a share."
+msgstr ""
+"Les téléchargements inachevés, les fichiers temporaires et la copie dans la corbeille d'une personne ayant supprimé le fichier d'un partage."
+
+# DeepL
+#: js/admin.js:520 js/admin.js:521 js/admin.js:532
+msgid "Unknown"
+msgstr "Inconnu"
 
 # DeepL
 #: lib/Controller/HashController.php:79
@@ -2035,16 +2687,22 @@ msgid "Unknown algorithm. Known: %s."
 msgstr "Algorithme inconnu. Connu : %s."
 
 # DeepL
-#: lib/Controller/AdminController.php:650
+#: lib/Controller/AdminController.php:739
 #, php-format
 msgid "Unknown file type: %s"
 msgstr "Type de fichier inconnu : %s"
 
 # DeepL
 #. column heading: the user who wrote the file
-#: js/admin.js:1679
+#: js/admin.js:1999
 msgid "User"
 msgstr "Utilisateur"
+
+# DeepL
+#. one of the copies Nextcloud keeps of a file: an older version of it
+#: js/admin.js:456
+msgid "Version"
+msgstr "Version"
 
 # Nextcloud core
 #: lib/Filter/KindLabels.php:36
@@ -2052,18 +2710,23 @@ msgid "WebP image"
 msgstr "Image WebP"
 
 # DeepL
-#: templates/admin.php:38
+#: templates/admin.php:72
 msgid "What a rule does not do"
 msgstr "Ce qu’une règle ne fait pas"
 
 # DeepL
+#: templates/admin.php:28
+msgid "What it does not reach"
+msgstr "Ce qu’elle ne couvre pas"
+
+# DeepL
 #. a heading; the two choices below say what the rule then does with the file
-#: js/admin.js:1103
+#: js/admin.js:1423
 msgid "When a file breaks the rule"
 msgstr "Lorsqu’un fichier enfreint la règle"
 
 # DeepL
-#: templates/admin.php:45
+#: templates/admin.php:79
 #, php-format
 msgid ""
 "When a whole folder is moved or copied in, the content of its first %1$d files is checked, within %2$d seconds; after that only the names. Beyond %3$d files the folder is let through and reported."
@@ -2071,11 +2734,21 @@ msgstr ""
 "Lorsqu’un dossier entier est déplacé ou copié, le contenu de ses %1$d premiers fichiers est vérifié en %2$d secondes ; passé ce délai, seuls les noms sont vérifiés. Au-delà de %3$d fichiers, le dossier est accepté et signalé."
 
 # DeepL
-#: templates/admin.php:46
+#: templates/admin.php:40
+msgid "Where the files are"
+msgstr "Où se trouvent les fichiers ?"
+
+# DeepL
+#: templates/admin.php:80
 msgid ""
 "Where the storage cannot keep a temporary file next to the file (object storage as the primary storage, or a folder whose storage refuses new files), an existing file that is overwritten is checked only after the write. If the new content breaks the rule, the change is reported, not refused, because the old content is already gone. New files are refused there as everywhere."
 msgstr ""
 "Lorsque le stockage ne permet pas de conserver un fichier temporaire à côté du fichier (stockage d’objets comme stockage principal, ou dossier dont le stockage refuse les nouveaux fichiers), un fichier existant qui est écrasé n’est vérifié qu’après l’écriture. Si le nouveau contenu enfreint la règle, la modification est signalée, mais n’est pas refusée, car l’ancien contenu a déjà disparu. Les nouveaux fichiers y sont refusés, comme partout ailleurs."
+
+# DeepL
+#: templates/admin.php:23
+msgid "Who can use it"
+msgstr "Qui peut l'utiliser ?"
 
 # Nextcloud core
 #: lib/Filter/KindLabels.php:40
@@ -2129,7 +2802,19 @@ msgid "XSLT stylesheet"
 msgstr "Feuille de style XSLT"
 
 # DeepL
-#: templates/admin.php:26
+#: js/admin.js:540
+msgid "Yes"
+msgstr "Oui"
+
+# DeepL
+#: lib/Controller/DeleteController.php:116
+msgid ""
+"You are not in a group that may delete files with versions and previews."
+msgstr ""
+"Vous ne faites pas partie d’un groupe autorisé à supprimer les fichiers avec les versions et les aperçus."
+
+# DeepL
+#: templates/admin.php:60
 msgid ""
 "You can choose only folders that you can open in your own Files. For a folder of another user, ask the user to share it with you, then choose it: the rule covers the folder itself, for everyone. For a Team Folder, add yourself to one of its groups."
 msgstr ""
@@ -2139,6 +2824,16 @@ msgstr ""
 #: lib/Controller/AdminController.php:401
 msgid "You cannot open this folder in your files."
 msgstr "Vous ne pouvez pas ouvrir ce dossier dans vos fichiers."
+
+# DeepL
+#: lib/Controller/DeleteController.php:165
+msgid "You may not delete this file from the trash."
+msgstr "Vous ne pouvez pas supprimer ce fichier de la corbeille."
+
+# DeepL
+#: lib/Controller/DeleteController.php:135
+msgid "You may not delete this file."
+msgstr "Vous ne pouvez pas supprimer ce fichier."
 
 # DeepL
 #: lib/Controller/TailsController.php:103
@@ -2157,7 +2852,7 @@ msgstr "Archive Zip"
 
 # DeepL
 #. a choice that completes "This folder accepts"
-#: js/admin.js:1081
+#: js/admin.js:1401
 msgid "anything but the types ticked below"
 msgstr "tout sauf les types cochés ci-dessous"
 
@@ -2178,19 +2873,19 @@ msgstr "fichier vide"
 
 # DeepL
 #. a choice: what the rule does with the file, said of the rule (it lets the file in all the same and reports it); not a command to the reader
-#: js/admin.js:1107
+#: js/admin.js:1427
 msgid "let it through and report it"
 msgstr "le laisser passer et le signaler"
 
 # DeepL
 #. in the column "Folders": there are more folders than the page counts
-#: js/admin.js:471
+#: js/admin.js:791
 msgid "more than {count}"
 msgstr "plus de {count}"
 
 # DeepL
 #. a choice that completes "This folder accepts"
-#: js/admin.js:1079
+#: js/admin.js:1399
 msgid "only the types ticked below"
 msgstr "uniquement les types cochés ci-dessous"
 
@@ -2201,7 +2896,7 @@ msgstr "document Office protégé"
 
 # DeepL
 #. a choice: what the rule does with the file, said of the rule (it refuses it and reports it); not a command to the reader
-#: js/admin.js:1105
+#: js/admin.js:1425
 msgid "refuse it and report it"
 msgstr "le refuser et le signaler"
 
@@ -2211,14 +2906,40 @@ msgid "unrecognised content"
 msgstr "contenu non reconnu"
 
 # DeepL
-#: js/admin.js:1000
+#. a copy of a deleted file: {kind} is "File", "Version", "Preview" or "Encryption key", {user} the account that asked to delete it, {time} when
+#: js/admin.js:481
+msgid "{kind}, requested by {user}, {time}"
+msgstr "{kind}, demandé par {user}, {time}"
+
+# DeepL
+#: js/admin.js:1320
 msgid "{name}: not exempt now, the account is no longer an administrator"
 msgstr "{name} : n'est plus exempté, le compte n'est plus administrateur"
 
 # DeepL
-#: js/admin.js:1001
+#: js/admin.js:1321
 msgid "{name}: not exempt now, the account no longer exists"
 msgstr "{name} : n'est plus exempté, le compte n'existe plus"
+
+# Edited by hand, after DeepL
+#~ msgid ""
+#~ "This app adds four tools to a Nextcloud server.\n"
+#~ "\n"
+#~ "- **Folder file-type rules.** An administrator decides which file types a folder accepts: only some, or anything but some. The app checks the file's content, not only its name, so a program renamed to `.pdf` is caught. Each rule either refuses the file or only reports it.\n"
+#~ "- **Folder tails.** One request returns the last bytes of every file of a type in a folder, for clients that keep an index at the end of their files.\n"
+#~ "- **Range hash.** The server computes a hash of a byte range of a file (QuickXorHash, SHA-256, SHA-1), so a client can check a large file without downloading it.\n"
+#~ "- **Compose.** A client builds a new version of a file from byte ranges of the current version plus a few uploaded bytes, without uploading the whole file again.\n"
+#~ "\n"
+#~ "This is an early version for testing."
+#~ msgstr ""
+#~ "Cette application ajoute quatre outils à un serveur Nextcloud.\n"
+#~ "\n"
+#~ "- **Règles de type de fichier pour les dossiers.** Un administrateur décide quels types de fichiers un dossier accepte : uniquement certains, ou tous sauf certains. L’application vérifie le contenu du fichier, et pas seulement son nom ; ainsi, un programme renommé en `.pdf` est détecté. Chaque règle refuse le fichier ou se contente de le signaler.\n"
+#~ "- **Folder tails.** Une requête renvoie les derniers octets de chaque fichier d’un type donné dans un dossier, pour les clients qui conservent un index à la fin de leurs fichiers.\n"
+#~ "- **Range hash.** Le serveur calcule un hachage d’une plage d’octets d’un fichier (QuickXorHash, SHA-256, SHA-1), ce qui permet à un client de vérifier un fichier volumineux sans avoir à le télécharger.\n"
+#~ "- **Compose.** Un client crée une nouvelle version d’un fichier à partir de plages d’octets de la version actuelle et de quelques octets téléversés, sans avoir à téléverser à nouveau le fichier dans son intégralité.\n"
+#~ "\n"
+#~ "Il s’agit d’une première version destinée aux tests."
 
 # DeepL
 #~ msgid ""

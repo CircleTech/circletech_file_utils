@@ -582,26 +582,70 @@ class AdminController extends OCSController {
 
 	#[ApiRoute(verb: 'GET', url: '/api/v1/settings')]
 	public function getSettings(): DataResponse {
-		return new DataResponse($this->settings->toArray());
+		return new DataResponse($this->settingsAnswer());
 	}
 
 	/**
-	 * Changes the settings given. "reportRetentionDays" is read from the request as it came, not through a typed
-	 * parameter, which Nextcloud would cast ("abc" would become 0: no limit).
+	 * The settings, with the allowed groups' names for the page: "deleteWithVersionsGroupDetails" as [{id, name,
+	 * exists}]. A group that does not exist (any more) keeps its place, named by its id; "exists" is null when the
+	 * group's backend does not answer.
 	 *
-	 * @param array<string, bool>|null $features
+	 * @return array<string, mixed>
+	 */
+	private function settingsAnswer(): array {
+		$settings = $this->settings->toArray();
+		$settings['deleteWithVersionsGroupDetails'] = array_map(function (string $id): array {
+			try {
+				$group = $this->groupManager->get($id);
+				return ['id' => $id, 'name' => $group?->getDisplayName() ?? $id, 'exists' => $group !== null];
+			} catch (\Throwable $e) {
+				$this->logger->warning('Cannot look up the group {group}', ['app' => Application::APP_ID, 'group' => $id, 'exception' => $e]);
+				return ['id' => $id, 'name' => $id, 'exists' => null];
+			}
+		}, $settings['deleteWithVersionsGroups']);
+		return $settings;
+	}
+
+	/**
+	 * Changes the settings given; all of them are checked before any is changed. Left out or null, a setting stays. They
+	 * are read from the request as they came, not through typed parameters, which Nextcloud would cast ("abc" would
+	 * become 0 days: no limit, and "no" would become true):
+	 * - "features": true or false for each feature named; a name that is no feature is skipped
+	 * - "notifyAdmins", "composeStoresVersion": true or false
+	 * - "reportRetentionDays": a whole number of days
+	 * - "deleteWithVersionsGroups": a list of group ids
 	 */
 	#[ApiRoute(verb: 'PUT', url: '/api/v1/settings')]
-	public function setSettings(?array $features = null, ?bool $notifyAdmins = null, ?bool $composeStoresVersion = null): DataResponse {
-		$days = $this->request->getParams()['reportRetentionDays'] ?? null;
+	public function setSettings(): DataResponse {
+		$params = $this->request->getParams();
+		$days = $params['reportRetentionDays'] ?? null;
 		if ($days !== null && (!is_int($days) || $days < 0 || $days > AppSettings::REPORT_DAYS_MAX)) {
 			// TRANSLATORS: an error of the settings API; "reportRetentionDays" is a name in the request, not translated; %s is a number
 			throw new OCSBadRequestException($this->l->t('"reportRetentionDays" must be a whole number from 0 to %s.', [(string)AppSettings::REPORT_DAYS_MAX]));
 		}
-		foreach ($features ?? [] as $feature => $on) {
-			if (in_array($feature, AppSettings::FEATURES, true)) {
-				$this->settings->setEnabled($feature, (bool)$on);
+		$features = $params['features'] ?? [];
+		if (!is_array($features)) {
+			// TRANSLATORS: an error of the settings API; "features", "true" and "false" are words of the request, not translated
+			throw new OCSBadRequestException($this->l->t('"features" must give true or false for each feature.'));
+		}
+		$features = array_intersect_key($features, array_flip(AppSettings::FEATURES));
+		$notifyAdmins = $params['notifyAdmins'] ?? null;
+		$composeStoresVersion = $params['composeStoresVersion'] ?? null;
+		foreach ($features + ['notifyAdmins' => $notifyAdmins ?? true, 'composeStoresVersion' => $composeStoresVersion ?? true] as $name => $on) {
+			if (!is_bool($on)) {
+				// TRANSLATORS: an error of the settings API; %s is a name in the request, "true" and "false" are its values: none is translated
+				throw new OCSBadRequestException($this->l->t('Give "%s" as true or false.', [$name]));
 			}
+		}
+		$groups = $params['deleteWithVersionsGroups'] ?? null;
+		if ($groups !== null) {
+			$groups = $this->allowedGroups($groups);
+		}
+		foreach ($features as $feature => $on) {
+			$this->settings->setEnabled($feature, $on);
+		}
+		if ($groups !== null) {
+			$this->changeDeleteGroups($groups);
 		}
 		if ($notifyAdmins !== null) {
 			$this->settings->setNotifyAdmins($notifyAdmins);
@@ -624,7 +668,52 @@ class AdminController extends OCSController {
 				]);
 			}
 		}
-		return new DataResponse($this->settings->toArray());
+		return new DataResponse($this->settingsAnswer());
+	}
+
+	/**
+	 * The groups of a request that may delete with versions, checked as the stored ones. A group that is not among the
+	 * stored ones yet must exist, and is stored by its own id.
+	 *
+	 * @return list<string>
+	 */
+	private function allowedGroups(mixed $given): array {
+		$ids = AppSettings::groupIds($given);
+		if ($ids === null) {
+			// TRANSLATORS: an error of the settings API; "deleteWithVersionsGroups" is a name in the request, not translated
+			throw new OCSBadRequestException($this->l->t('"deleteWithVersionsGroups" must be a list of distinct group ids.'));
+		}
+		$stored = $this->settings->deleteGroups();
+		$out = [];
+		foreach ($ids as $id) {
+			if (!in_array($id, $stored, true)) {
+				$group = $this->groupManager->get($id);
+				if ($group === null) {
+					throw new OCSBadRequestException($this->l->t('There is no group %s.', [$id]));
+				}
+				$id = $group->getGID();
+			}
+			if (!in_array($id, $out, true)) {
+				$out[] = $id;
+			}
+		}
+		sort($out, SORT_STRING);
+		return $out;
+	}
+
+	/** @param list<string> $groups */
+	private function changeDeleteGroups(array $groups): void {
+		$old = $this->settings->deleteGroups();
+		$invalid = $this->settings->deleteGroupsInvalid();
+		$this->settings->setDeleteGroups($groups);
+		if ($old !== $groups || $invalid !== null) {
+			$this->logger->warning('{by} changed the groups whose members may delete files with their versions and previews from {old} to {new}', [
+				'app' => Application::APP_ID,
+				'by' => $this->userSession->getUser()?->getUID() ?? '',
+				'old' => $invalid !== null ? '"' . $invalid . '" (not a list of distinct group ids: nobody)' : json_encode($old, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES),
+				'new' => json_encode($groups, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES),
+			]);
+		}
 	}
 
 	/**

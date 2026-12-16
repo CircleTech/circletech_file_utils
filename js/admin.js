@@ -26,6 +26,8 @@
 		range_hash: () => t(APP, 'Range hash: the server computes the hash of a byte range of a file'),
 		// TRANSLATORS: the label of a switch that turns a feature of the app on; before the colon, the feature's name
 		compose: () => t(APP, 'Compose: a new version of a file from parts of the current one and a few uploaded bytes'),
+		// TRANSLATORS: the label of a switch that turns a feature of the app on; before the colon, the feature's name
+		delete_with_versions: () => t(APP, 'Delete with versions and previews: a file is deleted together with its versions and previews, not moved to the trash'),
 	}
 
 	const CODES = {
@@ -99,6 +101,16 @@
 	let reportDaysInvalid = false
 	/** true while a change of the age limit is counted, asked about or saved */
 	let savingReportDays = false
+	/** the groups that may delete with versions, as the server has them ({id, name, exists}) */
+	let deleteGroups = []
+	/** true when the server's stored list of those groups is not valid, so that nobody may */
+	let deleteGroupsInvalid = false
+	/** true while the switch of "Delete with versions and previews" is on */
+	let deleteOn = false
+	/** true while a change of those groups is on its way */
+	let savingDeleteGroups = false
+	/** the newest search for a group: an older answer is not drawn */
+	let groupSearchSeq = 0
 
 	function el(tag, attrs, ...children) {
 		const node = document.createElement(tag)
@@ -180,16 +192,21 @@
 		reportDays = settings.reportRetentionDays
 		reportDaysInvalid = settings.reportRetentionInvalid === true
 		renderReportDays()
+		const invalid = settings.invalid || []
+		takeDeleteSettings(settings)
+		renderDeleteGroups()
 		const rows = Object.entries(FEATURES).map(([id, label]) =>
-			featureSwitch('cfu-feature-' + id, label(), settings.features[id], (on) => ({ features: { [id]: on } })))
+			featureSwitch('cfu-feature-' + id, label(), settings.features[id], (on) => ({ features: { [id]: on } }), invalid.includes(id)))
 		// TRANSLATORS: the label of a switch: an option that is on when switched on; not a command
 		rows.push(featureSwitch('cfu-compose-versions', t(APP, 'Keep the previous content of a file as a version when Compose replaces it, as an upload does'),
-			settings.composeStoresVersion, (on) => ({ composeStoresVersion: on })))
+			settings.composeStoresVersion, (on) => ({ composeStoresVersion: on }), invalid.includes('composeStoresVersion')))
 		// TRANSLATORS: the label of a switch: an option that is on when switched on; not a command
 		rows.push(featureSwitch('cfu-notify', t(APP, 'Notify administrators of files that break a rule (at most once an hour per rule)'),
-			settings.notifyAdmins, (on) => ({ notifyAdmins: on })))
+			settings.notifyAdmins, (on) => ({ notifyAdmins: on }), invalid.includes('notifyAdmins')))
 		box.replaceChildren(...rows)
 		renderSandbox().catch(showError)
+		renderServerFacts().catch(showError)
+		renderWaiting().catch(showError)
 	}
 
 	/**
@@ -222,7 +239,7 @@
 			return el('p', { class: 'cfu-off-note' }, t(APP, 'The stored Sandbox tag "{value}" is not a tag id, so Files shows no Sandbox warning.', { value: sandbox.stored }))
 		case 'missing':
 			// TRANSLATORS: a warning on the settings page; {id} is the number of a tag in Nextcloud
-			return el('p', { class: 'cfu-off-note' }, t(APP, 'The stored Sandbox tag (id {id}) does not exist in Nextcloud, so Files shows no Sandbox warning.', { id: String(sandbox.tagId) }))
+			return el('p', { class: 'cfu-off-note' }, t(APP, 'The stored Sandbox tag (id {id}) does not exist in Nextcloud, so Files shows no Sandbox warning.', { id: sandbox.stored }))
 		case 'groups':
 			return el('p', { class: 'cfu-off-note' }, t(APP, 'The Sandbox tag "{tag}" has no effect while groups may assign it.', { tag: sandbox.tagName }))
 		default:
@@ -233,28 +250,331 @@
 
 	/**
 	 * A setting's switch with its label, saved on each change: body(on) is what PUT /settings gets. A switch whose
-	 * change could not be saved goes back to what it was; one whose change is on its way takes no other.
+	 * change could not be saved goes back to what it was; one whose change is on its way takes no other. With invalid,
+	 * what the server stores is neither true nor false, and the switch shows what counts instead: a note says so, with a
+	 * button that stores it as shown.
 	 */
-	function featureSwitch(id, label, on, body) {
+	function featureSwitch(id, label, on, body, invalid) {
 		const button = el('button', { type: 'button', role: 'switch', class: 'cfu-switch', id, 'aria-checked': on ? 'true' : 'false' },
 			el('span', { class: 'cfu-switch-knob', 'aria-hidden': 'true' }))
-		button.addEventListener('click', async () => {
+		let note = null
+		const store = async (want) => {
 			if (button.getAttribute('aria-busy') === 'true') {
 				return
 			}
 			const was = button.getAttribute('aria-checked') === 'true'
-			button.setAttribute('aria-checked', was ? 'false' : 'true')
+			button.setAttribute('aria-checked', want ? 'true' : 'false')
 			button.setAttribute('aria-busy', 'true')
 			try {
-				await api('PUT', '/settings', body(!was))
+				const settings = await api('PUT', '/settings', body(want))
+				if (settings.features) {
+					deleteOn = settings.features.delete_with_versions === true
+					renderDeleteOff()
+				}
+				if (note) {
+					// its button goes with it: the switch takes the focus
+					const focused = note.contains(document.activeElement)
+					note.remove()
+					note = null
+					button.removeAttribute('aria-describedby')
+					if (focused) {
+						button.focus()
+					}
+				}
 			} catch (e) {
 				button.setAttribute('aria-checked', was ? 'true' : 'false')
 				showError(e)
 			} finally {
 				button.removeAttribute('aria-busy')
 			}
-		})
-		return el('p', { class: 'cfu-setting' }, button, el('label', { for: id }, label))
+		}
+		button.addEventListener('click', () => store(button.getAttribute('aria-checked') !== 'true'))
+		const row = el('p', { class: 'cfu-setting' }, button, el('label', { for: id, id: id + '-label' }, label))
+		if (!invalid) {
+			return row
+		}
+		const text = on
+			// TRANSLATORS: under a switch of the settings page; "this" is the switch's setting; a "Save" button follows, which stores it as on
+			? t(APP, 'The value stored on the server is not valid, so this counts as on.')
+			// TRANSLATORS: under a switch of the settings page; "this" is the switch's setting; a "Save" button follows, which stores it as off
+			: t(APP, 'The value stored on the server is not valid, so this counts as off.')
+		// the button is named "Save" and the switch's label: there may be several
+		note = el('p', { class: 'cfu-off-note' }, el('span', { id: id + '-invalid' }, text), ' ',
+			el('button', { type: 'button', id: id + '-save', 'aria-labelledby': id + '-save ' + id + '-label', onclick: () => store(button.getAttribute('aria-checked') === 'true') }, t(APP, 'Save')))
+		button.setAttribute('aria-describedby', id + '-invalid')
+		return el('div', {}, row, note)
+	}
+
+	/* --- delete with versions and previews --------------------------------------------------------------- */
+
+	/** Takes the switch and the allowed groups from an answer of /settings. */
+	function takeDeleteSettings(settings) {
+		deleteGroups = settings.deleteWithVersionsGroupDetails || []
+		deleteGroupsInvalid = (settings.invalid || []).includes('deleteWithVersionsGroups')
+		deleteOn = settings.features ? settings.features.delete_with_versions === true : deleteOn
+	}
+
+	/** Says above the groups that the switch is off, or nothing. */
+	function renderDeleteOff() {
+		const off = root.querySelector('#cfu-delete-off')
+		if (off) {
+			off.hidden = deleteOn
+		}
+	}
+
+	/**
+	 * The groups that may delete with versions, each with a button that removes it, and the search for another. The search
+	 * field and the status line stay when the list is drawn again: a screen reader hears only changes of a line it knows.
+	 */
+	function renderDeleteGroups() {
+		const box = root.querySelector('#cfu-delete-groups')
+		if (!box) {
+			return
+		}
+		if (!box.querySelector('#cfu-delete-group-search')) {
+			const search = el('input', { type: 'search', id: 'cfu-delete-group-search', autocomplete: 'off' })
+			let timer = null
+			search.addEventListener('input', () => {
+				clearTimeout(timer)
+				timer = setTimeout(() => searchGroups(search.value).catch(showError), 300)
+			})
+			box.replaceChildren(
+				// TRANSLATORS: above the list of groups that may use a feature, while the feature's switch (higher on the page) is off
+				el('p', { id: 'cfu-delete-off', class: 'cfu-off-note', hidden: true }, t(APP, 'This feature is switched off above: nobody can use it.')),
+				el('div', { class: 'cfu-group-list' }),
+				el('p', { class: 'cfu-group-search' }, el('label', { for: 'cfu-delete-group-search' }, t(APP, 'Add a group')), search),
+				el('ul', { class: 'cfu-group-results' }),
+				el('p', { class: 'cfu-hint', id: 'cfu-delete-group-status', role: 'status' }))
+		}
+		renderDeleteOff()
+		const list = box.querySelector('.cfu-group-list')
+		if (deleteGroupsInvalid) {
+			// TRANSLATORS: a warning above the list of groups; a "Clear the list" button follows
+			list.replaceChildren(el('p', { class: 'cfu-off-note' }, t(APP, 'The list of groups stored on the server is not valid, so nobody can use this.'), ' ',
+				el('button', { type: 'button', onclick: () => saveDeleteGroups(() => []) }, t(APP, 'Clear the list'))))
+			return
+		}
+		list.replaceChildren(deleteGroups.length === 0
+			? el('p', { class: 'cfu-empty' }, t(APP, 'No group yet: nobody can use it.'))
+			: el('ul', { class: 'cfu-groups' }, deleteGroups.map((group) => el('li', {},
+				el('span', {}, accountLabel(group)),
+				// TRANSLATORS: after the name of a group that was chosen, and that Nextcloud does not know (any more)
+				group.exists === false ? el('span', { class: 'cfu-warning' }, t(APP, 'This group does not exist.')) : null,
+				// TRANSLATORS: the name of a button, for screen readers: {group} is the name of a group on a list
+				el('button', { type: 'button', 'aria-label': t(APP, 'Remove {group}', { group: accountLabel(group) }), onclick: () => saveDeleteGroups((ids) => ids.filter((id) => id !== group.id)) }, t(APP, 'Remove'))))))
+	}
+
+	function setGroupStatus(text) {
+		root.querySelector('#cfu-delete-group-status').textContent = text
+	}
+
+	/** Draws the groups that match, without those already chosen, as buttons that add one. */
+	async function searchGroups(text) {
+		const seq = ++groupSearchSeq
+		const results = root.querySelector('.cfu-group-results')
+		if (text.trim() === '') {
+			results.replaceChildren()
+			setGroupStatus('')
+			return
+		}
+		const answer = await api('GET', '/groups?search=' + encodeURIComponent(text.trim()))
+		if (seq !== groupSearchSeq) {
+			return
+		}
+		const others = answer.groups.filter((group) => !deleteGroups.some((g) => g.id === group.id))
+		results.replaceChildren(...others.map((group) => el('li', {},
+			// TRANSLATORS: the name of a button, for screen readers: {group} is the name of a group found by a search
+			el('button', { type: 'button', 'aria-label': t(APP, 'Add {group}', { group: accountLabel(group) }), onclick: () => saveDeleteGroups((ids) => ids.includes(group.id) ? ids : ids.concat([group.id])) }, accountLabel(group)))))
+		// TRANSLATORS: under a search field for groups, when the list above is cut short
+		setGroupStatus(answer.more ? t(APP, 'More groups match. Type more of the name.')
+			// TRANSLATORS: under a search field for groups: no group with that name, or all of them are chosen already
+			: others.length === 0 ? t(APP, 'No other group matches.')
+				// TRANSLATORS: under a search field for groups, below the groups it found
+				: t(APP, 'Groups found: {count}', { count: formatCount(others.length) }))
+	}
+
+	/**
+	 * Changes the list of groups: change(ids) gives the new ids from those the server has now, so that a change another
+	 * administrator made meanwhile stays. The list is then drawn as the server answers it. The buttons wait meanwhile.
+	 */
+	async function saveDeleteGroups(change) {
+		if (savingDeleteGroups) {
+			return
+		}
+		savingDeleteGroups = true
+		const box = root.querySelector('#cfu-delete-groups')
+		const used = document.activeElement
+		const buttons = [...box.querySelectorAll('button')]
+		buttons.forEach((b) => { b.disabled = true })
+		setGroupStatus('')
+		let failed = true
+		try {
+			const now = await api('GET', '/settings')
+			takeDeleteSettings(await api('PUT', '/settings', { deleteWithVersionsGroups: change(now.deleteWithVersionsGroups || []) }))
+			// an answer to an earlier search is not drawn over the new list
+			groupSearchSeq++
+			failed = false
+		} catch (e) {
+			showError(e)
+		} finally {
+			savingDeleteGroups = false
+		}
+		if (failed) {
+			buttons.forEach((b) => { b.disabled = false })
+			if (box.contains(used)) {
+				used.focus()
+			}
+			return
+		}
+		renderDeleteGroups()
+		const search = root.querySelector('#cfu-delete-group-search')
+		search.value = ''
+		root.querySelector('.cfu-group-results').replaceChildren()
+		// the button that was used is gone
+		search.focus()
+		setGroupStatus(t(APP, 'Saved'))
+	}
+
+	/**
+	 * The copies that the hourly job has not finished with, when there are any. One that has failed says why, and can be
+	 * deleted without being overwritten. A key that has to go back to its file has no button: its only copy is there.
+	 */
+	async function renderWaiting() {
+		const box = root.querySelector('#cfu-delete-waiting')
+		if (!box) {
+			return
+		}
+		const { total, copies } = await api('GET', '/delete-pending')
+		if (total === 0) {
+			box.replaceChildren()
+			return
+		}
+		const kinds = {
+			// TRANSLATORS: one of the copies Nextcloud keeps of a file: the file itself
+			file: t(APP, 'File'),
+			// TRANSLATORS: one of the copies Nextcloud keeps of a file: an older version of it
+			version: t(APP, 'Version'),
+			// TRANSLATORS: one of the copies Nextcloud keeps of a file: a small picture of it
+			preview: t(APP, 'Preview'),
+			// TRANSLATORS: one of the copies Nextcloud keeps of a file: what the text editor stores of it
+			editor: t(APP, 'Text editor data'),
+			// TRANSLATORS: kept beside a file by Nextcloud's server-side encryption: the key that the file is read with
+			key: t(APP, 'Encryption key'),
+		}
+		const why = {
+			// TRANSLATORS: why a copy of a deleted file could not be overwritten
+			name: t(APP, 'Nextcloud could not delete it.'),
+			// TRANSLATORS: why a copy of a deleted file could not be overwritten
+			write: t(APP, 'The server could not write to it.'),
+			// TRANSLATORS: why a copy of a deleted file could not be overwritten
+			read: t(APP, 'Its hidden folder is missing or cannot be read.'),
+			// TRANSLATORS: below the words "Encryption key": why this key of a file is in the list
+			key: t(APP, 'The file that it belongs to was not deleted, but the server could not put the key back. Nobody can open the file until it does.'),
+		}
+		box.replaceChildren(el('div', {},
+			// TRANSLATORS: a heading, above a list of copies of files whose deletion has not finished
+			el('h3', {}, t(APP, 'Unfinished deletions')),
+			// TRANSLATORS: under the heading "Unfinished deletions"
+			el('p', { class: 'settings-hint' }, t(APP, 'An hourly job tries to finish them.')),
+			el('ul', { class: 'cfu-waiting' }, copies.map((copy) => el('li', {},
+				// TRANSLATORS: a copy of a deleted file: {kind} is "File", "Version", "Preview" or "Encryption key", {user} the account that asked to delete it, {time} when
+				el('p', {}, t(APP, '{kind}, requested by {user}, {time}', { kind: kinds[copy.kind] || copy.kind, user: copy.user, time: formatTime(copy.createdAt) })),
+				el('p', { class: 'cfu-path' }, el('code', { dir: 'ltr' }, copy.link)),
+				copy.failed
+					? el('p', { class: 'cfu-off-note' }, why[copy.error] || why.write, ' ',
+						copy.error === 'key' ? null : el('button', { type: 'button', onclick: (event) => giveUpWaiting(copy, event.currentTarget) },
+							// a copy that cannot be reached cannot be deleted either, and one of a file that is still there must not be
+							copy.error === 'read' || !copy.deleted ? t(APP, 'Remove from this list') : t(APP, 'Delete without overwriting')))
+					: null))),
+			// TRANSLATORS: below a list that shows only the first entries; {count} is how many more there are
+			total > copies.length ? el('p', {}, t(APP, 'And {count} more.', { count: formatCount(total - copies.length) })) : null))
+	}
+
+	async function giveUpWaiting(copy, button) {
+		button.disabled = true
+		try {
+			await api('DELETE', '/delete-pending/' + copy.id)
+			await renderWaiting()
+			const next = root.querySelector('#cfu-delete-waiting button')
+			if (next) {
+				next.focus()
+			}
+		} catch (e) {
+			button.disabled = false
+			button.focus()
+			showError(e)
+		}
+	}
+
+	/** What the server says of its disks and its audit log. */
+	async function renderServerFacts() {
+		const disks = root.querySelector('#cfu-delete-disks')
+		const audit = root.querySelector('#cfu-delete-audit')
+		if (!disks || !audit) {
+			return
+		}
+		let facts
+		try {
+			facts = await api('GET', '/server-facts')
+		} catch (e) {
+			disks.replaceChildren(el('p', {}, t(APP, 'Unknown')))
+			audit.replaceChildren(el('p', {}, t(APP, 'Unknown')))
+			throw e
+		}
+		disks.replaceChildren(...diskLines(facts.storage))
+		audit.replaceChildren(...auditLines(facts.audit))
+	}
+
+	function diskLines(storage) {
+		if (storage.type === 'object') {
+			return [el('p', {}, t(APP, 'Nextcloud keeps its files in object storage. Copies are deleted there, not overwritten.'))]
+		}
+		const unknown = () => t(APP, 'Unknown')
+		const rows = storage.places.map((place) => el('tr', {},
+			el('td', { class: 'cfu-path' }, place.path),
+			el('td', {}, place.fileSystem || unknown(),
+				// TRANSLATORS: under the name of a file system such as btrfs or ZFS, which writes changes to a new place on the disk
+				place.kind === 'copy_on_write' ? el('span', { class: 'cfu-sub' }, t(APP, 'Copy-on-write: an overwrite can leave the old data on the disk until its space is used again.')) : null,
+				// TRANSLATORS: under the name of a network file system such as nfs
+				place.kind === 'remote' ? el('span', { class: 'cfu-sub' }, t(APP, 'On another machine, whose disks cannot be seen from here.')) : null),
+			el('td', {}, place.rotating === null ? unknown() : place.rotating ? t(APP, 'Yes') : t(APP, 'No'),
+				// TRANSLATORS: under "No" in the column "Rotating disk"
+				place.rotating === false ? el('span', { class: 'cfu-sub' }, t(APP, 'An SSD can keep the old data after an overwrite.')) : null)))
+		return [
+			el('div', { class: 'cfu-scroll' }, el('table', { class: 'cfu-table' },
+				el('thead', {}, el('tr', {},
+					el('th', { scope: 'col' }, t(APP, 'Folder')),
+					// TRANSLATORS: column heading: the kind of file system a folder is on, such as ext4
+					el('th', { scope: 'col' }, t(APP, 'File system')),
+					// TRANSLATORS: column heading: whether the disk is a hard disk with rotating platters (yes, no or unknown)
+					el('th', { scope: 'col' }, t(APP, 'Rotating disk')))),
+				el('tbody', {}, rows))),
+			storage.more > 0 ? el('p', { class: 'cfu-hint' }, t(APP, 'More file systems, not listed: {count}', { count: formatCount(storage.more) })) : null,
+		].filter(Boolean)
+	}
+
+	function auditLines(audit) {
+		if (audit.app && audit.level) {
+			return [el('p', {}, t(APP, 'Nextcloud records each use in its audit log.'))]
+		}
+		const commands = []
+		if (!audit.app) {
+			commands.push('occ app:enable admin_audit')
+		}
+		if (!audit.level) {
+			commands.push('occ config:system:set log.condition apps ' + audit.nextCondition + ' --value=admin_audit')
+		}
+		// the app's name as Nextcloud's list of apps shows it
+		const app = 'Auditing / Logging'
+		const why = audit.app
+			// TRANSLATORS: {app} is the name of a Nextcloud app; a command for the server's command line follows
+			? t(APP, 'Not every use may be recorded: the server\'s log level can drop the entries of the app "{app}". This command lets them through:', { app })
+			: audit.level
+				// TRANSLATORS: {app} is the name of a Nextcloud app; a command for the server's command line follows
+				? t(APP, 'No use is recorded: the app "{app}" is off. This command turns it on:', { app })
+				// TRANSLATORS: {app} is the name of a Nextcloud app; two commands for the server's command line follow
+				: t(APP, 'No use is recorded: the app "{app}" is off, and the server\'s log level could drop its entries. These commands change both:', { app })
+		return [el('p', {}, why), ...commands.map(commandBlock)]
 	}
 
 	/* --- rules ---------------------------------------------------------------------------------------- */

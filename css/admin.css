@@ -455,3 +455,48 @@
 	outline: 2px solid var(--color-main-text);
 	outline-offset: 2px;
 }
+/* the groups that may delete with versions, and what a search for another finds */
+#cfu-admin .cfu-groups li {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 12px;
+	padding: 2px 0;
+}
+#cfu-admin .cfu-groups li > span {
+	overflow-wrap: anywhere;
+}
+#cfu-admin .cfu-waiting li {
+	padding: 8px 0;
+}
+/* a copy's path and what went wrong belong to the line above them */
+#cfu-admin .cfu-waiting li > p {
+	margin: 0 0 2px;
+}
+#cfu-admin .cfu-waiting li > p:not(.cfu-off-note) {
+	color: var(--color-main-text);
+}
+#cfu-admin .cfu-group-search {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 12px;
+	margin: 8px 0 4px;
+	color: var(--color-main-text);
+}
+#cfu-admin .cfu-group-search input {
+	width: 300px;
+	max-width: 100%;
+}
+#cfu-admin .cfu-group-results {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 8px;
+}
+/* Nextcloud gives an h3 a larger size than the h2 of a settings section */
+#cfu-admin .section > h3,
+#cfu-admin #cfu-delete-waiting h3 {
+	margin: 20px 0 4px;
+	font-size: var(--default-font-size);
+	font-weight: bold;
+}

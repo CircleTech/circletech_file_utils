@@ -1,6 +1,6 @@
 {
 	"name": "circletech_file_utils",
-	"version": "0.7.5",
+	"version": "0.8.0",
 	"private": true,
 	"description": "Builds the Files app script of CircleTech File Utils (js/files.js) from src/files.js",
 	"license": "AGPL-3.0-or-later",
@@ -13,9 +13,12 @@
 	},
 	"dependencies": {
 		"@mdi/js": "7.4.47",
+		"@nextcloud/auth": "2.6.0",
+		"@nextcloud/event-bus": "3.3.3",
 		"@nextcloud/files": "4.1.1",
 		"@nextcloud/initial-state": "3.0.0",
-		"@nextcloud/l10n": "3.4.1"
+		"@nextcloud/l10n": "3.4.1",
+		"@nextcloud/router": "3.2.0"
 	},
 	"devDependencies": {
 		"esbuild": "0.28.2"

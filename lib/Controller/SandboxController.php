@@ -51,7 +51,7 @@ class SandboxController extends OCSController {
 	#[ApiRoute(verb: 'PUT', url: '/api/v1/sandbox')]
 	public function setSandbox(): DataResponse {
 		$id = $this->request->getParams()['tagId'] ?? null;
-		if (!is_int($id) || $id < 1 || $id > SandboxTag::ID_MAX) {
+		if (!is_int($id) || $id < 1) {
 			// TRANSLATORS: an error of the API; "tagId" is a name in the request, not translated; %s is a number
 			throw new OCSBadRequestException($this->l->t('"tagId" must be a whole number from 1 to %s.', [(string)SandboxTag::ID_MAX]));
 		}

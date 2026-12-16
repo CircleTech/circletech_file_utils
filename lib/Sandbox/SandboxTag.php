@@ -35,8 +35,8 @@ use OCP\SystemTag\TagNotFoundException;
  */
 class SandboxTag {
 	public const KEY = 'sandbox_tag_id';
-	/** The tag id column is unsigned 32-bit (NC:core/Migrations/Version13000Date20170718121200.php:692-697). */
-	public const ID_MAX = 4294967295;
+	/** Nextcloud 35 counts its tags from 1; 36 gives a new tag a long id, such as 163788706120347648 (Snowflake). */
+	public const ID_MAX = PHP_INT_MAX;
 
 	/** Nothing stored. */
 	public const NONE = 'none';
@@ -79,7 +79,8 @@ class SandboxTag {
 	}
 
 	/**
-	 * The stored tag and its state; "stored" is the stored text when it is not valid. Reads no folder rule: the marks
+	 * The stored tag and its state; "stored" is the stored text when it is not valid or no tag has the id (the page shows
+	 * it: JavaScript rounds an id as long as Nextcloud 36's). Reads no folder rule: the marks
 	 * do not depend on them (storedRule() does).
 	 *
 	 * @return array{state: string, tagId: ?int, tagName: ?string, stored: ?string}
@@ -103,6 +104,7 @@ class SandboxTag {
 		$tag = $this->tag($id);
 		if ($tag === null) {
 			$state['state'] = self::MISSING;
+			$state['stored'] = (string)$id;
 			return $this->state = $state;
 		}
 		$state['tagName'] = $tag->getName();
@@ -209,12 +211,12 @@ class SandboxTag {
 			return null;
 		}
 		$digits = ltrim($stored, '0');
-		// no longer than the maximum before the cast
-		if ($digits === '' || strlen($digits) > strlen((string)self::ID_MAX)) {
+		// compared as text: a larger number would become the maximum in the cast
+		$max = (string)self::ID_MAX;
+		if ($digits === '' || strlen($digits) > strlen($max) || (strlen($digits) === strlen($max) && strcmp($digits, $max) > 0)) {
 			return null;
 		}
-		$id = (int)$digits;
-		return $id <= self::ID_MAX ? $id : null;
+		return (int)$digits;
 	}
 
 	/**

@@ -8,7 +8,8 @@
 
 The exact facts for programs that talk to the app. What each tool is for is on its page:
 [Folder file-type rules](folder-rules.md), [Folder tails](folder-tails.md), [Range hash](range-hash.md),
-[Compose](compose.md), [Kraken Sandbox marks](sandbox-marks.md).
+[Compose](compose.md), [Delete with versions and previews](delete-with-versions.md),
+[Kraken Sandbox marks](sandbox-marks.md).
 
 The OCS requests below go to `/ocs/v2.php/apps/circletech_file_utils/api/v1`, with the header `OCS-APIRequest: true`,
 and `Accept: application/json` for JSON (the default is XML). Their answers are in `ocs.data`.
@@ -16,7 +17,7 @@ and `Accept: application/json` for JSON (the default is XML). Their answers are 
 ## Capability
 
 The capability `circletech_file_utils` lists the tools that are switched on. `sandbox` has no switch and is always
-there. With all four tools on:
+there. With all five tools on, for a user who may delete with versions:
 
 ```json
 "circletech_file_utils": {
@@ -31,7 +32,8 @@ there. With all four tools on:
   "compose": {
     "version": 1, "content_type": "application/vnd.circletech.compose", "max_upload_bytes": 16777216,
     "max_ranges": 64
-  }
+  },
+  "delete_with_versions": { "version": 1 }
 }
 ```
 
@@ -44,7 +46,8 @@ there. With all four tools on:
   reports.
 - `report_delete`: the API has `GET /violations/summary` and `POST /violations/delete`, `GET /violations` takes
   `before`, and `GET /rules` gives `deletedRules`.
-- Folder tails, Range hash and Compose, switched off, answer with the header `X-CFU-Feature: off`, so a client that
+- `delete_with_versions` is there only for a user in one of the groups that may use it.
+- Folder tails, Range hash, Compose and Delete with versions and previews, switched off, answer with the header `X-CFU-Feature: off`, so a client that
   called one of them before reading the capability again can tell that answer from a refusal. The header is on the
   tool's own answer only: what Nextcloud answers before the request reaches the tool (a 412 for an outdated ETag, a
   401, maintenance mode) has none. The folder rules have no such mark: switched off, they refuse nothing.
@@ -179,6 +182,110 @@ the content, or 503 when the storage is not available.
 `encrypted`, `locking`, and `storage` for `part_file_in_storage`, hold for the whole server, but the capability still
 offers Compose; a client may remember them until it signs in again.
 
+## Delete with versions and previews
+
+```
+POST /delete-with-versions
+{"fileId": 4711}
+```
+
+The body has one of two keys, with a whole number: `fileId`, the id of a file (`oc:fileid`), or `trashFileId`, the id
+of a file in the user's trash or a Team Folder's, as the WebDAV listing of the trash gives it. The request answers when
+the file is deleted and its copies are overwritten or wait for the hourly job.
+
+```json
+{
+  "id": "3f0c2b7e9a5d4c18b6e0f1a2d3c4b5a6",
+  "copies": [
+    { "kind": "file", "result": "overwritten", "count": 1 },
+    { "kind": "version", "result": "deleted", "count": 2, "reason": "other-name" }
+  ],
+  "pending": 0
+}
+```
+
+200 says that the file is deleted. `copies` says what became of each copy; `kind` is `file`, `version`, `preview`,
+`editor` (what the Text editor stores of it) or `key` (a key of server-side encryption).
+
+| `result` | What became of the copy |
+|---|---|
+| `overwritten` | Overwritten with random bytes, then deleted |
+| `deleted` | Deleted, not overwritten; `reason` says why |
+| `pending` | The hourly job goes on with it. Deleted for every user, unless `reason` is `name` or `read` |
+| `left` | Not deleted; the Nextcloud log says why |
+
+| `reason` | Why a copy was not overwritten, or not yet |
+|---|---|
+| `storage` | Object storage or external storage |
+| `other-name` | The copy has another name on the disk |
+| `other-disk`, `no-hard-links` | The hidden folder cannot hold a second name of the copy |
+| `not-writable` | The server cannot write to the copy |
+| `link-gone` | The copy's hidden name was gone before it could be overwritten |
+| `in-use` | With `left`: a key that another file may need, because it is at the same place, or because that place is not known |
+| `name`, `read`, `write` | With `pending`: the copy could not be deleted, its hidden folder could not be read, or the copy could not be written to. Without a reason, the time ran out |
+
+`overwritten` says what the server wrote to its file system, not what a disk below it keeps
+([What it does not reach](delete-with-versions.md#what-it-does-not-reach)).
+
+`versionsMayRemain`, when it is there, is `true`: the file was in a Team Folder with server-side encryption. If it was ever
+restored from the trash, versions and previews from before that are left, and nothing connects them with the file any more
+([why](delete-with-versions.md#with-server-side-encryption)).
+
+`GET /delete-with-versions/{id}` gives the same user `pending`, how many copies of that request still wait, and
+`failed`, how many of them failed at least three times in a row. 0 says that no copy waits, not that all were
+overwritten: an administrator can have deleted one as it was. An unknown `id` answers 0, too.
+
+An error is in `ocs.data.error`, with a message beside it. The file was not deleted, except where the table says
+otherwise. `versionsDeleted`, when it is there, is how many of its older versions are gone all the same: Nextcloud
+deletes the versions of a file in the trash before the file. The app cannot tell for copies that it cannot overwrite.
+`keyMissing`, when it is there, is `true`: the file is still there, but nobody can open it until the hourly job has put its
+encryption key back.
+
+| Status | `error` | When |
+|---|---|---|
+| 400 | | Neither or both keys, or not a whole number |
+| 400 | `folder` | The id names a folder |
+| 403 with `X-CFU-Feature: off` | `off` | Switched off |
+| 403 | `not-allowed` | The user is in none of the groups that may use it |
+| 403 | `groups-invalid` | The stored list of groups is not valid; nobody may use it |
+| 403 | `shared` | The file was shared with the user |
+| 403 | `not-deletable` | The user may not delete the file |
+| 403 | `unsupported` | Another kind of folder, or the trash of another app |
+| 403 | `end-to-end` | The file is in an end-to-end encrypted folder |
+| 403 | `locking` | File locking is off on the server |
+| 404 | `not-found` | The user has no such file, or none in the trash |
+| 409 | `changed` | The file was changed, renamed or moved at the same time |
+| 409 | `name-clash` | A folder is named like a version of the file; Nextcloud would delete the versions in it, too |
+| 409 | `long-name` | In the trash: the name is so long that Nextcloud shortened it or those of its versions; only emptying the trash deletes them |
+| 409 | `stopped` | The file is still there; another app may have stopped the deletion |
+| 409 | `moved` | The file was moved instead of deleted, possibly to the trash |
+| 423 | `locked` | The file is in use |
+| 423 | `busy` | Another deletion of this file has not finished |
+| 500 | `not-prepared` | The copies could not be prepared; the log says why |
+| 500 | `unknown` | The server failed during the deletion: the file can be there or not, and versions or previews can be left |
+
+After a lost answer, ask whether the file is still there. Sending the request again is safe: a file that is gone
+answers 404.
+
+### For the settings page
+
+For administrators only.
+
+- `GET /settings` and `PUT /settings` ([Rules API](#rules-api)) also have `deleteWithVersionsGroups`, the ids of the
+  groups that may use the tool, and `features` has `delete_with_versions`.
+- `GET /groups?search=<text>`: groups by name, for the page's choice.
+- `GET /server-facts`: where Nextcloud keeps its files, as the server reports it, and whether uses of the tool are
+  recorded in the audit log.
+- `GET /delete-pending`: `total`, the copies that the hourly job has not finished with, and the oldest of them as
+  `copies`, each with `id`, `kind`, `user`, `fileId`, `link` (its hidden name), `createdAt`, `failed` (at
+  least three times in a row), `error` and `deleted`. `error` is null, `name` (Nextcloud could not delete it), `write` (the
+  server could not write to it), `read` (its hidden folder is missing or cannot be read) or `key` (an encryption key that
+  could not be put back to a file that was not deleted). `deleted` is false when the file was not deleted, or when that is not known; such a copy is
+  listed only once it has `failed`.
+- `DELETE /delete-pending/{id}`: deletes such a copy without overwriting it, once it has `failed`. When `deleted` is false
+  or the hidden folder cannot be read, it only takes the copy off the list. 409 while the hourly job still works on it,
+  and always for `error` `key`: the only copy of the key would be forgotten.
+
 ## Folder rules
 
 ### What a refusal looks like
@@ -218,8 +325,8 @@ For administrators only, with a JSON body. The settings page uses it.
 - A rule's settings: `name` (at most 200 characters), `list` (`allow` or `deny`), `kinds` (ids from `GET /kinds`),
   `extensions` (further extensions, judged by name), `contentCheck`, `refuseCannotTell`, `alwaysAllowed` (name
   patterns; null for the default list) and `mode` (`enforce` or `report`). `POST /rules` also takes `tagId` (a
-  restricted tag) or `tagName`; without either the tag is named after the rule. A restricted tag of that name is used,
-  or created when there is none. It answers 201.
+  restricted tag; a 64-bit integer, see "Sandbox API") or `tagName`; without either the tag is named after the rule. A
+  restricted tag of that name is used, or created when there is none. It answers 201.
 - `exemptAccounts`: `[]` clears the list. An id not yet on the rule must name an administrator, otherwise the answer
   is 400 with the reason; an id already on it stays when its account is no longer one (it is then not exempt). A rule
   takes at most 50 ids.
@@ -288,8 +395,10 @@ For administrators only.
 | `DELETE /sandbox` | 200; nothing is stored afterwards |
 
 The fields are `tagId`, `tagName`, `valid`, `honoured`, `reason` (null when honoured; else `none`, `invalid`,
-`missing`, `not_restricted` or `groups`), `stored` (the stored text of a value that is not valid), and `ruleId` and
-`ruleName` (a folder rule that uses the tag).
+`missing`, `not_restricted` or `groups`), `stored` (the stored value as text, when it is not valid or names no tag), and
+`ruleId` and `ruleName` (a folder rule that uses the tag). From Nextcloud 36 on, a tag's id has up to 19 digits: read it
+as a 64-bit integer. JavaScript rounds such a number.
 
-A refused `PUT` stores nothing: 400 for anything but a whole number from 1 to 4294967295, 404 for an id that names no
-tag, and 409 with `reason: "rule_uses_tag"`, `ruleId`, `ruleName` and `message` for a tag that a folder rule uses.
+A refused `PUT` stores nothing: 400 for anything but a whole number from 1 to 9223372036854775807, 404 for an id that
+names no tag, and 409 with `reason: "rule_uses_tag"`, `ruleId`, `ruleName` and `message` for a tag that a folder rule
+uses.

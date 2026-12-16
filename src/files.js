@@ -19,6 +19,7 @@ import { registerFileAction, registerFileListHeader } from '@nextcloud/files'
 import { registerDavProperty } from '@nextcloud/files/dav'
 import { loadState } from '@nextcloud/initial-state'
 import { getLanguage, t } from '@nextcloud/l10n'
+import { registerDeleteAction } from './delete.js'
 
 const APP = 'circletech_file_utils'
 const ID = 'circletech-sandbox'
@@ -419,6 +420,8 @@ function setUpTips() {
 		window.matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => marksChanged())
 	}
 }
+
+registerDeleteAction()
 
 if (!LINK_IN_SANDBOX) {
 	registerDavProperty('nc:' + RULE)

@@ -13,14 +13,19 @@ use OCA\CircleTechFileUtils\Compose\ComposePlugin;
 use OCA\CircleTechFileUtils\Compose\Manifest;
 use OCA\CircleTechFileUtils\Controller\HashController;
 use OCA\CircleTechFileUtils\Controller\TailsController;
+use OCA\CircleTechFileUtils\Delete\DeleteAccess;
+use OCA\CircleTechFileUtils\Delete\DeleteWithVersions;
 use OCA\CircleTechFileUtils\Hash\RangeHasher;
 use OCA\CircleTechFileUtils\Settings\AppSettings;
 use OCP\Capabilities\ICapability;
+use OCP\IUserSession;
 
 /** Tells clients which features this server offers, and their limits. Absent features are switched off. */
 class Capabilities implements ICapability {
 	public function __construct(
 		private AppSettings $settings,
+		private DeleteAccess $deleteAccess,
+		private IUserSession $userSession,
 	) {
 	}
 
@@ -56,6 +61,13 @@ class Capabilities implements ICapability {
 				'content_type' => ComposePlugin::CONTENT_TYPE,
 				'max_upload_bytes' => ComposePlugin::MAX_BODY_BYTES,
 				'max_ranges' => Manifest::MAX_RANGES,
+			];
+		}
+		// only for a user who may use it: the groups are the administrator's choice
+		if ($this->deleteAccess->allows($this->userSession->getUser())) {
+			$caps['delete_with_versions'] = [
+				'version' => 1,
+				'max_seconds' => DeleteWithVersions::MAX_SECONDS,
 			];
 		}
 		return ['circletech_file_utils' => $caps];

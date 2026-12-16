@@ -4,13 +4,14 @@
 -->
 # CircleTech File Utils
 
-A Nextcloud app with four tools: one for administrators who want a say in what a folder may hold, and three for
-clients that work with large files. Each tool has its own switch on the app's page in the administration settings. The
+A Nextcloud app with five tools: one for administrators who want a say in what a folder may hold, one for people who
+must get rid of a file together with everything Nextcloud keeps of it, and three for clients that work with large files.
+Each tool has its own switch on the app's page in the administration settings. The
 app also marks, in Files, the training folders of Kraken that can be emptied for good.
 
 **Status: early version for testing.** Interfaces may still change. Use it on a test server first.
 
-## The four tools
+## The five tools
 
 ### Folder file-type rules
 
@@ -22,6 +23,16 @@ folders carry a small mark: a filter, or the CryptoCult mark where the rule acce
 is protection in depth, not a guarantee that a folder holds no unwanted file.
 
 More: [Folder file-type rules](docs/folder-rules.md)
+
+### Delete with versions and previews
+
+Somebody uploads a list of passwords to the wrong folder. Deleting it moves it to the trash, with its older versions, and
+small pictures of it stay among the previews. This tool deletes all of them in one step, past the trash, and on the
+server's local storage it overwrites each with random bytes before its space is freed. It is an action in Files, for
+members of the groups an administrator chooses. Copies elsewhere stay, such as in backups and on other devices, and the
+disk itself can keep old data.
+
+More: [Delete with versions and previews](docs/delete-with-versions.md)
 
 ### Folder tails
 
@@ -100,6 +111,9 @@ php tests/standalone/range_test.php
 php tests/standalone/compose_test.php
 php tests/standalone/l10n_test.php
 php tests/standalone/settings_test.php
+php tests/standalone/disk_facts_test.php
+php tests/standalone/audit_status_test.php
+php tests/standalone/hidden_links_test.php
 php tests/standalone/sandbox_test.php
 php tests/standalone/exempt_notes_test.php
 php tests/standalone/marks_test.php
@@ -113,8 +127,8 @@ line that starts with `END` and gives the counts, and exits with the number of f
 
 ## Building the Files script
 
-`js/files.js`, which shows the Kraken Sandbox marks and the folder rules' marks in Files, is built from `src/files.js`
-with Node.js 24, and the built file is part of the app:
+`js/files.js`, which shows the Kraken Sandbox marks, the folder rules' marks and the action "Delete with versions and
+previews" in Files, is built from `src/files.js` and `src/delete.js` with Node.js 24, and the built file is part of the app:
 
 ```
 npm ci
