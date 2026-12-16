@@ -36,8 +36,11 @@ $later = static fn (float $seconds = 60): float => hrtime(true) / 1e9 + $seconds
 /** Plans and makes the link; its path. */
 $linked = static function (string $path) use ($links, $hidden): string {
 	$plan = $links->plan($path, $hidden);
-	assert(is_array($plan));
-	assert($links->make($path, $plan['link'], $plan['inode']) === '');
+	// no assert(): PHP's production settings leave out the whole call, and the link with it
+	$why = is_array($plan) ? $links->make($path, $plan['link'], $plan['inode']) : $plan;
+	if ($why !== '') {
+		throw new RuntimeException('no link for ' . $path . ': ' . $why);
+	}
 	return $plan['link'];
 };
 /** '' or the message of the CannotLink thrown. */
