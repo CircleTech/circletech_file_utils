@@ -194,6 +194,7 @@
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "在X-CFU-Compose中，新的范围必须按顺序包含正文，且不得有间隔。",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "在X-CFU-Compose中，旧的范围必须按升序排列，且不得重叠。",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "在启用服务器端加密的团队文件夹中：包含文件从回收站恢复前的版本和预览，以及其他人创建的版本的密钥。",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "库存：管理服务器通过单次请求读取账户、团队和团队文件夹，使用管理员账户",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "该文件目前无法打开，因为缺少加密密钥。服务器每小时都会尝试恢复该密钥；管理员可在服务器日志中查阅具体原因。",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "该应用仅检测标记错误的文件，而非用户意图：如果用户故意伪装文件（例如在压缩包中添加其他格式的文件片段），则可能绕过限制。对于应用无法识别的文件类型，仅根据其文件名进行判断。",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "该应用不会检查在创建规则或为文件夹添加标签时，文件夹中已存在的文件。",
@@ -336,6 +337,7 @@
     "The administrator has switched Compose off.": "管理员已关闭Compose功能。",
     "The administrator has switched Folder tails off.": "管理员已关闭Folder tails功能。",
     "The administrator has switched Range hash off.": "管理员已关闭Range hash功能。",
+    "The administrator has switched the Inventory off.": "管理员已关闭“库存”功能。",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "服务器上存储的年龄限制并非从 0 到 {max} 之间的整数天数，因此每日任务不会按年龄删除任何报告。",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "正文长度最多为 %n 字节。"

@@ -214,6 +214,7 @@ OC.L10N.register(
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "X-CFU-Compose nauji intervalai turi apimti visą turinį eilės tvarka, be tarpų.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "X-CFU-Compose senieji intervalai turi būti didėjančios tvarkos ir neturi sutapti.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "„Team Folder“ aplankas su šifravimu serverio pusėje: versijos ir peržiūros, sukurtos prieš failą atkuriant iš šiukšlinės, bei kitų asmenų sukurtų versijų raktai.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Inventorius: valdymo serveris vienu užklausimu nuskaito paskyras, komandas ir komandų aplankus, naudodamas administratoriaus paskyrą",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "Šiuo metu jo atidaryti neįmanoma, nes trūksta šifravimo rakto. Serveris kas valandą bando jį atkurti; administratorius gali rasti priežastį serverio žurnale.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Ji aptinka klaidingai pažymėtus failus, o ne tyčią: vartotojas, kuris tyčia užmaskuoja failą, pavyzdžiui, į archyvą įtraukdamas kito formato dalis, gali apeiti draudimą. Failų tipai, kurių programa nepažįsta, vertinami tik pagal jų pavadinimus.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "Ji netikrina failų, kurie jau yra aplanke, kai nustatoma taisyklė arba žymimas aplankas.",
@@ -359,6 +360,7 @@ OC.L10N.register(
     "The administrator has switched Compose off.": "Administratorius išjungė Compose funkciją.",
     "The administrator has switched Folder tails off.": "Administratorius išjungė Folder tails funkciją.",
     "The administrator has switched Range hash off.": "Administratorius išjungė Range hash funkciją.",
+    "The administrator has switched the Inventory off.": "Administratorius išjungė „Inventorius“ funkciją.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "Serveryje saugoma senumo riba nėra sveikas dienų skaičius nuo 0 iki {max}, todėl kasdieninė užduotis neištrina jokių ataskaitų pagal senumą.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "Teksto turinys gali būti ne ilgesnis kaip %n baitas.",

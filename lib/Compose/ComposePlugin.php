@@ -194,11 +194,7 @@ class ComposePlugin extends ServerPlugin {
 				break;
 			}
 		}
-		// the part file must be both made and, when the compose fails, removed again
 		$folder = dirname($path);
-		if (!$view->isCreatable($folder) || !$view->isDeletable($path)) {
-			throw ComposeRefused::refuse($response, ComposeRefused::PERMISSIONS, $this->l->t('Compose needs the right to create and delete files in the folder.'));
-		}
 		// a part file beside the file, named as Nextcloud names its own, so the scanner and the trash bin skip it
 		$partPath = rtrim($folder, '/') . '/' . hash('xxh128', basename($path)) . '.ocTransferId' . random_int(1, PHP_INT_MAX) . '.part';
 		[$partStorage, $partInternal] = $view->resolvePath($partPath);
@@ -273,6 +269,12 @@ class ComposePlugin extends ServerPlugin {
 		$partLive = false;
 		$moveTried = false;
 		try {
+			// the part file must be both made and, when the compose fails, removed again. Asked only with the file locked:
+			// isDeletable() asks the disk, and while a writer replaces the file, it is missing there for a moment
+			// (NC:lib/private/Files/Storage/Local.php, rename()), which looks like a missing right
+			if (!$view->isCreatable(dirname($path)) || !$view->isDeletable($path)) {
+				throw ComposeRefused::refuse($response, ComposeRefused::PERMISSIONS, $this->l->t('Compose needs the right to create and delete files in the folder.'));
+			}
 			// the record, read again now that no writer can get in, and checked against what the caller saw
 			$fresh = FileRecord::lookUp($file);
 			if (!ContentAccess::canSeeContent($fresh)) {

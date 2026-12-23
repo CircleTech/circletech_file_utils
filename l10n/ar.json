@@ -224,6 +224,7 @@
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "في X-CFU-Compose، يجب أن تأخذ النطاقات الجديدة الجسم بالترتيب، دون فجوات.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "في X-CFU-Compose، يجب أن تكون النطاقات القديمة تصاعدية وألا تتداخل.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "في مجلد الفريق الذي يتمتع بتشفير من جانب الخادم: الإصدارات والمعاينات التي تعود إلى ما قبل استعادة الملف من سلة المهملات، ومفاتيح الإصدارات التي أنشأها مستخدمون آخرون.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "قائمة الجرد: يقوم خادم الإدارة بقراءة الحسابات و«الفرق» و«مجلدات الفرق» في طلب واحد، باستخدام حساب المسؤول",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "لا يمكن فتحه في الوقت الحالي، لأن مفتاح التشفير الخاص به مفقود. يحاول الخادم كل ساعة استعادته؛ ويمكن للمسؤول العثور على السبب في سجل الخادم.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "يكتشف التطبيق الملفات التي تم تصنيفها بشكل خاطئ، وليس النية: فالمستخدم الذي يخفي ملفًا عن قصد، على سبيل المثال عن طريق إضافة أجزاء من تنسيق آخر إلى أرشيف، يمكنه تجاوز الحظر. أما أنواع الملفات التي لا يتعرف عليها التطبيق، فيتم تقييمها بناءً على أسمائها فقط.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "ولا يقوم التطبيق بفحص الملفات الموجودة بالفعل في المجلد عند إنشاء القاعدة أو عند وضع وسم على المجلد.",
@@ -371,6 +372,7 @@
     "The administrator has switched Compose off.": "قام المسؤول بإيقاف تشغيل ميزة Compose.",
     "The administrator has switched Folder tails off.": "لقد قام المسؤول بإيقاف تشغيل ميزة Folder tails.",
     "The administrator has switched Range hash off.": "قام المسؤول بإيقاف تشغيل ميزة Range hash.",
+    "The administrator has switched the Inventory off.": "قام المسؤول بإيقاف تشغيل «قائمة الجرد».",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "الحد الأقصى للعمر المخزن على الخادم ليس عددًا صحيحًا من الأيام يتراوح بين 0 و{max}، لذا فإن المهمة اليومية لا تحذف أي تقرير بناءً على العمر.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "قد يحتوي جسم الرسالة على %n بايت كحد أقصى.",

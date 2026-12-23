@@ -202,6 +202,7 @@ OC.L10N.register(
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "I X-CFU-Compose måste de nya intervallen ta begärans body i ordning, utan luckor.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "I X-CFU-Compose måste de gamla intervallen vara stigande och får inte överlappa varandra.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "I en teammap med kryptering på serversidan: versioner och förhandsvisningar från innan filen återställdes från papperskorgen, samt nycklarna till versioner som andra personer har skapat.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Inventering: en hanteringsserver läser in konton, team och teammappar i en enda förfrågan, med ett administratörskonto",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "Den kan inte öppnas just nu eftersom krypteringsnyckeln saknas. Servern försöker återställa den varje timme; administratören kan se orsaken i serverns logg.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Den upptäcker felmärkta filer, inte avsikt: en användare som medvetet döljer en fil, till exempel genom att lägga till delar av ett annat format i ett arkiv, kan komma undan ett förbud. Filtyper som appen inte känner igen bedöms enbart utifrån deras namn.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "Den kontrollerar inte filer som redan finns i mappen när regeln skapas eller när mappen taggas.",
@@ -345,6 +346,7 @@ OC.L10N.register(
     "The administrator has switched Compose off.": "Administratören har inaktiverat ”Compose”.",
     "The administrator has switched Folder tails off.": "Administratören har inaktiverat ”Folder tails”.",
     "The administrator has switched Range hash off.": "Administratören har inaktiverat ”Range hash”.",
+    "The administrator has switched the Inventory off.": "Administratören har inaktiverat Inventering.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "Åldersgränsen som lagras på servern är inte ett heltal i dagar mellan 0 och {max}, så det dagliga jobbet raderar inga rapporter baserat på ålder.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "Begärans body får innehålla högst %n byte.",

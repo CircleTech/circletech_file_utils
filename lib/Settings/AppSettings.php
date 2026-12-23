@@ -21,7 +21,9 @@ class AppSettings {
 	public const FEATURE_HASH = 'range_hash';
 	public const FEATURE_COMPOSE = 'compose';
 	public const FEATURE_DELETE = 'delete_with_versions';
-	public const FEATURES = [self::FEATURE_FILTER, self::FEATURE_TAILS, self::FEATURE_HASH, self::FEATURE_COMPOSE, self::FEATURE_DELETE];
+	public const FEATURE_INVENTORY = 'inventory';
+	public const FEATURES = [self::FEATURE_FILTER, self::FEATURE_TAILS, self::FEATURE_HASH, self::FEATURE_COMPOSE, self::FEATURE_DELETE,
+		self::FEATURE_INVENTORY];
 	/**
 	 * The header, with OFF_VALUE, on the answer of a feature that is switched off, so a client can tell that answer
 	 * from a refusal with the same status.

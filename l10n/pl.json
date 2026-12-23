@@ -212,6 +212,7 @@
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "W polu X-CFU-Compose nowe zakresy muszą obejmować treść w kolejności, bez luk.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "W polu X-CFU-Compose stare zakresy muszą być rosnące i nie mogą się pokrywać.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "Katalog zespołowy z szyfrowaniem po stronie serwera: wersje i podglądy sprzed przywrócenia pliku z kosza oraz klucze do wersji utworzonych przez inne osoby.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Inwentarz: serwer zarządzający odczytuje konta, zespoły i katalogi zespołów w jednym żądaniu, korzystając z konta administratora",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "W tej chwili nie da się go otworzyć, bo brakuje klucza szyfrującego. Serwer co godzinę próbuje go przywrócić; administrator może sprawdzić przyczynę w dzienniku serwera.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Wykrywa pliki błędnie oznaczone, a nie intencje: użytkownik, który celowo zamaskuje plik, na przykład dodając do archiwum fragmenty innego formatu, może ominąć blokadę. Typy plików, których aplikacja nie rozpoznaje, są oceniane wyłącznie na podstawie ich nazw.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "Nie sprawdza plików, które już znajdują się w katalogu w momencie utworzenia reguły katalogu lub przy przypisaniu etykiet do katalogu.",
@@ -357,6 +358,7 @@
     "The administrator has switched Compose off.": "Administrator wyłączył funkcję Compose.",
     "The administrator has switched Folder tails off.": "Administrator wyłączył funkcję Folder tails.",
     "The administrator has switched Range hash off.": "Administrator wyłączył funkcję Range hash.",
+    "The administrator has switched the Inventory off.": "Administrator wyłączył funkcję Inwentarz.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "Limit wieku zapisany na serwerze nie jest liczbą całkowitą dni w przedziale od 0 do {max}, więc codzienne zadanie nie usuwa żadnych raportów na podstawie wieku.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "Treść może zawierać maksymalnie %n bajt.",

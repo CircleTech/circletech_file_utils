@@ -214,6 +214,7 @@ OC.L10N.register(
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "V X-CFU-Compose morajo nova območja vsebovati telo v zaporedju, brez vrzeli.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "V X-CFU-Compose morajo biti stari razponi v naraščajočem vrstnem redu in se ne smejo prekrivati.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "V skupinski mapi s šifriranjem na strežniški strani: različice in predogledi iz časa pred obnovitvijo datoteke iz koša ter ključi različic, ki so jih ustvarili drugi uporabniki.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Inventar: upravljalni strežnik v enem zahtevku prebere račune, ekipe in ekipske mape z uporabniškim računom skrbnika",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "Trenutno je ni mogoče odpreti, ker manjka šifrirni ključ. Strežnik vsako uro poskuša ključ ponovno vzpostaviti; skrbnik lahko razlog poišče v dnevniku strežnika.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Aplikacija zazna napačno označene datoteke, ne pa namena: uporabnik, ki namerno prikrije datoteko, na primer tako, da v arhiv doda dele drugega formata, lahko zaobide prepoved. Tipi datotek, ki jih aplikacija ne prepozna, se ocenjujejo izključno na podlagi njihovih imen.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "Ne preverja datotek, ki so že v mapi ob nastavitvi pravila ali označitvi mape.",
@@ -359,6 +360,7 @@ OC.L10N.register(
     "The administrator has switched Compose off.": "Skrbnik je izklopil funkcijo Compose.",
     "The administrator has switched Folder tails off.": "Skrbnik je izklopil funkcijo Folder tails.",
     "The administrator has switched Range hash off.": "Skrbnik je izklopil funkcijo Range hash.",
+    "The administrator has switched the Inventory off.": "Skrbnik je izklopil funkcijo »Inventar«.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "Omejitev starosti, shranjena na strežniku, ni celo število dni od 0 do {max}, zato dnevna naloga ne izbriše nobenega poročila na podlagi starosti.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "Telo lahko vsebuje največ %n bajt.",

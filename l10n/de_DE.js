@@ -202,6 +202,7 @@ OC.L10N.register(
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "In X-CFU-Compose müssen die neuen Bereiche den Body der Reihe nach und ohne Lücken enthalten.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "In X-CFU-Compose müssen die alten Bereiche aufsteigend sein und dürfen sich nicht überschneiden.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "In einem Team-Ordner mit serverseitiger Verschlüsselung: Versionen und Vorschauen aus der Zeit vor der Wiederherstellung der Datei aus dem Papierkorb sowie die Schlüssel der Versionen, die andere Personen erstellt haben.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Bestandsübersicht: Ein Verwaltungsserver liest Konten, Teams und Team-Ordner in einer einzigen Anfrage ab, wobei ein Administratorkonto verwendet wird",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "Sie kann derzeit nicht geöffnet werden, da der Verschlüsselungsschlüssel fehlt. Der Server versucht stündlich, diesen wiederherzustellen; den Grund dafür kann der Administrator im Serverprotokoll nachlesen.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Die App erkennt falsch beschriftete Dateien, nicht jedoch vorsätzliche Manipulationen: Ein Nutzer, der eine Datei absichtlich tarnt, beispielsweise indem er Teile eines anderen Formats in ein Archiv einfügt, kann die Sperre umgehen. Dateitypen, die der App unbekannt sind, werden ausschließlich anhand ihrer Namen beurteilt.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "Dateien, die sich bereits im Ordner befinden, wenn die Regel erstellt oder der Ordner mit einem Schlagwort versehen wird, werden nicht überprüft.",
@@ -345,6 +346,7 @@ OC.L10N.register(
     "The administrator has switched Compose off.": "Der Administrator hat Compose deaktiviert.",
     "The administrator has switched Folder tails off.": "Der Administrator hat Folder tails deaktiviert.",
     "The administrator has switched Range hash off.": "Der Administrator hat Range hash deaktiviert.",
+    "The administrator has switched the Inventory off.": "Der Administrator hat das Inventar deaktiviert.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "Da die auf dem Server gespeicherte Altersgrenze keine ganze Zahl von Tagen zwischen 0 und {max} ist, löscht der tägliche Job keine Berichte nach ihrem Alter.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "Der Body darf höchstens %n Byte umfassen.",

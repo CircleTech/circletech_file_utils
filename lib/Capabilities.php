@@ -16,8 +16,11 @@ use OCA\CircleTechFileUtils\Controller\TailsController;
 use OCA\CircleTechFileUtils\Delete\DeleteAccess;
 use OCA\CircleTechFileUtils\Delete\DeleteWithVersions;
 use OCA\CircleTechFileUtils\Hash\RangeHasher;
+use OCA\CircleTechFileUtils\Inventory\InventoryRequest;
+use OCA\CircleTechFileUtils\Inventory\TreeReader;
 use OCA\CircleTechFileUtils\Settings\AppSettings;
 use OCP\Capabilities\ICapability;
+use OCP\IGroupManager;
 use OCP\IUserSession;
 
 /** Tells clients which features this server offers, and their limits. Absent features are switched off. */
@@ -26,6 +29,7 @@ class Capabilities implements ICapability {
 		private AppSettings $settings,
 		private DeleteAccess $deleteAccess,
 		private IUserSession $userSession,
+		private IGroupManager $groupManager,
 	) {
 	}
 
@@ -68,6 +72,15 @@ class Capabilities implements ICapability {
 			$caps['delete_with_versions'] = [
 				'version' => 1,
 				'max_seconds' => DeleteWithVersions::MAX_SECONDS,
+			];
+		}
+		// only for an administrator: the route refuses anyone else
+		$user = $this->userSession->getUser();
+		if ($user !== null && $this->settings->isEnabled(AppSettings::FEATURE_INVENTORY) && $this->groupManager->isAdmin($user->getUID())) {
+			$caps['inventory'] = [
+				'version' => InventoryRequest::VERSION,
+				'max_items' => TreeReader::MAX_ITEMS,
+				'max_seconds' => TreeReader::MAX_SECONDS,
 			];
 		}
 		return ['circletech_file_utils' => $caps];

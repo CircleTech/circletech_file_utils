@@ -202,6 +202,7 @@ OC.L10N.register(
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "Az X-CFU-Compose esetében az új tartományoknak sorrendben, hézagok nélkül kell tartalmazniuk a törzsöt.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "Az X-CFU-Compose esetében a régi tartományoknak növekvő sorrendben kell lenniük, és nem fedhetik egymást.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "Szerveroldali titkosítással rendelkező csapatmappában: a fájl kukából való visszaállítása előtti verziók és előnézetek, valamint mások által létrehozott verziók kulcsai.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Leltár: egy felügyeleti szerver egyetlen kéréssel beolvassa a fiókokat, a csapatokat és a csapatmappákat, rendszergazdai fiókkal",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "Jelenleg nem nyitható meg, mert hiányzik a titkosítási kulcsa. A szerver óránként megpróbálja visszaállítani; a rendszergazda a szerver naplójában megtalálhatja az okot.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "A rendszer a helytelenül címkézett fájlokat észleli, nem pedig a szándékot: egy felhasználó, aki szándékosan álcázza a fájlt – például úgy, hogy egy archívumhoz egy másik formátumú részt ad hozzá –, megkerülheti a tiltást. Azokat a fájltípusokat, amelyeket az alkalmazás nem ismer, kizárólag a nevük alapján ítéli meg.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "Nem ellenőrzi azokat a fájlokat, amelyek már a mappában vannak, amikor a szabályt létrehozzák vagy a mappát címkézik.",
@@ -345,6 +346,7 @@ OC.L10N.register(
     "The administrator has switched Compose off.": "A rendszergazda kikapcsolta a Compose funkciót.",
     "The administrator has switched Folder tails off.": "A rendszergazda kikapcsolta a Folder tails funkciót.",
     "The administrator has switched Range hash off.": "A rendszergazda kikapcsolta a Range hash funkciót.",
+    "The administrator has switched the Inventory off.": "A rendszergazda kikapcsolta a Leltár funkciót.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "A szerveren tárolt korhatár nem egész számú nap 0 és {max} között, ezért a napi feladat nem töröl semmilyen jelentést a kor alapján.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "A törzs legfeljebb %n bájtot tartalmazhat.",

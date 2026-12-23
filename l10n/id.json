@@ -194,6 +194,7 @@
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "Dalam X-CFU-Compose, rentang baru harus mencakup isi secara berurutan, tanpa celah.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "Dalam X-CFU-Compose, rentang lama harus berurutan secara naik dan tidak boleh tumpang tindih.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "Di dalam Folder Tim dengan enkripsi sisi server: versi dan pratinjau sebelum file dipulihkan dari tempat sampah, serta kunci versi yang dibuat oleh orang lain.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Inventaris: server manajemen membaca akun, Tim, dan folder Tim dalam satu permintaan, menggunakan akun administrator",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "File tersebut tidak dapat dibuka saat ini karena kunci enkripsinya hilang. Server mencoba memulihkannya setiap jam; administrator dapat menemukan alasannya di log server.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Aplikasi ini mendeteksi file yang diberi label salah, bukan niat pengguna: pengguna yang dengan sengaja menyamarkan file, misalnya dengan menambahkan bagian dari format lain ke dalam arsip, dapat lolos dari pemblokiran. Tipe file yang tidak dikenali oleh aplikasi dinilai hanya berdasarkan namanya saja.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "Aplikasi ini tidak memeriksa file yang sudah ada di dalam folder saat aturan dibuat atau saat folder diberi tag.",
@@ -336,6 +337,7 @@
     "The administrator has switched Compose off.": "Administrator telah menonaktifkan Compose.",
     "The administrator has switched Folder tails off.": "Administrator telah menonaktifkan fitur Folder tails.",
     "The administrator has switched Range hash off.": "Administrator telah menonaktifkan Range hash.",
+    "The administrator has switched the Inventory off.": "Administrator telah menonaktifkan Inventaris.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "Batas usia yang disimpan di server bukanlah bilangan bulat hari dari 0 hingga {max}, sehingga tugas harian tidak menghapus laporan berdasarkan usia.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "Isi pesan ini dapat berisi maksimal %n byte."

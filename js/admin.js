@@ -28,6 +28,8 @@
 		compose: () => t(APP, 'Compose: a new version of a file from parts of the current one and a few uploaded bytes'),
 		// TRANSLATORS: the label of a switch that turns a feature of the app on; before the colon, the feature's name
 		delete_with_versions: () => t(APP, 'Delete with versions and previews: a file is deleted together with its versions and previews, not moved to the trash'),
+		// TRANSLATORS: the label of a switch that turns a feature of the app on; before the colon, the feature's name; Teams and Team folders are Nextcloud's
+		inventory: () => t(APP, 'Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator\'s account'),
 	}
 
 	const CODES = {

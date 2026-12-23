@@ -172,7 +172,7 @@ class DeleteDialog {
 		const one = this.entries.length === 1
 		this.body.replaceChildren(
 			// TRANSLATORS: {name} is the name of a file
-			element('p', '', one ? t(APP, '"{name}" will be deleted for good, with its versions and previews.', { name: nameOf(this.entries[0].node) }, undefined, { escape: false, sanitize: false })
+			element('p', '', one ? t(APP, '"{name}" will be deleted for good, with its versions and previews.', { name: nameOf(this.entries[0].node) }, { escape: false, sanitize: false })
 				: t(APP, 'These files will be deleted for good, with their versions and previews:')),
 			...(one ? [] : [this.list(this.entries.map(({ node }) => [nameOf(node), '']))]),
 			element('p', '', t(APP, 'Nextcloud cannot restore them, not even from the trash. On the server\'s local storage, they are also overwritten with random bytes. Backups and copies on other devices stay.')),

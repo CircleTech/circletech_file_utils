@@ -38,6 +38,8 @@ class ConfigLexicon implements ILexicon {
 				'Whether clients may compose files.', note: 'true or false.' . $switch . ' The feature is then off.'),
 			new Entry(AppSettings::switchKey(AppSettings::FEATURE_DELETE), ValueType::BOOL, true,
 				'Whether members of the allowed groups may delete files with their versions and previews.', note: 'true or false.' . $switch . ' The feature is then off.'),
+			new Entry(AppSettings::switchKey(AppSettings::FEATURE_INVENTORY), ValueType::BOOL, true,
+				'Whether a management server may read the inventory with an administrator\'s account.', note: 'true or false.' . $switch . ' The feature is then off.'),
 			new Entry(AppSettings::DELETE_GROUPS, ValueType::ARRAY, [],
 				'The ids of the groups whose members may delete files with their versions and previews.',
 				note: 'A JSON list of distinct group ids, such as ["admin"]. Any other value lets nobody do it.'),

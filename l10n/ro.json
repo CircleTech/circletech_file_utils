@@ -206,6 +206,7 @@
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "În X-CFU-Compose, noile intervale trebuie să includă corpul în ordine, fără lacune.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "În X-CFU-Compose, intervalele vechi trebuie să fie în ordine crescătoare și nu trebuie să se suprapună.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "Într-un dosar de echipă cu criptare pe partea de server: versiuni și previzualizări dinainte ca fișierul să fie restaurat din coșul de gunoi, precum și cheile versiunilor create de alte persoane.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Inventar: un server de gestionare citește conturile, echipele și dosarele de echipă într-o singură solicitare, folosind contul unui administrator",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "Acesta nu poate fi deschis în acest moment, deoarece lipsește cheia de criptare. Serverul încearcă la fiecare oră să o restabilească; administratorul poate găsi motivul în jurnalul serverului.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Aplicația detectează fișierele etichetate greșit, nu intenția: un utilizator care ascunde intenționat un fișier, de exemplu prin adăugarea unor părți dintr-un alt format într-o arhivă, poate evita blocarea. Tipurile de fișiere pe care aplicația nu le recunoaște sunt evaluate doar pe baza numelor lor.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "Nu verifică fișierele care se află deja în dosar în momentul creării regulii sau al etichetării dosarului.",
@@ -350,6 +351,7 @@
     "The administrator has switched Compose off.": "Administratorul a dezactivat funcția Compose.",
     "The administrator has switched Folder tails off.": "Administratorul a dezactivat funcția Folder tails.",
     "The administrator has switched Range hash off.": "Administratorul a dezactivat funcția Range hash.",
+    "The administrator has switched the Inventory off.": "Administratorul a dezactivat funcția „Inventar”.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "Limita de vechime stocată pe server nu este un număr întreg de zile cuprins între 0 și {max}, astfel încât sarcina zilnică nu șterge niciun raport în funcție de vechime.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "Corpul mesajului poate conține cel mult %n octet.",

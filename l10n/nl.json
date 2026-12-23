@@ -200,6 +200,7 @@
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "In X-CFU-Compose moeten de nieuwe bereiken de body in volgorde bevatten, zonder gaten.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "In X-CFU-Compose moeten de oude bereiken oplopend zijn en mogen ze elkaar niet overlappen.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "In een teammap met versleuteling aan de serverzijde: versies en voorbeelden van vóór het moment dat het bestand uit de prullenbak werd teruggezet, en de sleutels van versies die anderen hebben aangemaakt.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Inventaris: een beheerserver leest accounts, Teams en teammappen in één verzoek, met een beheerdersaccount",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "Het bestand kan op dit moment niet worden geopend, omdat de versleutelingssleutel ontbreekt. De server probeert elk uur de sleutel te herstellen; de beheerder kan de reden hiervoor terugvinden in het logboek van de server.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Het spoor je verkeerd gelabelde bestanden op, niet wat je met opzet doet: als je een bestand expres verbergt, bijvoorbeeld door stukjes van een ander formaat aan een archief toe te voegen, kun je de blokkering omzeilen. Bestandsformaten die de app niet herkent, worden alleen op hun naam beoordeeld.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "De app controleert geen bestanden die al in de map staan op het moment dat de regel wordt aangemaakt of de map wordt getagd.",
@@ -343,6 +344,7 @@
     "The administrator has switched Compose off.": "De beheerder heeft Compose uitgeschakeld.",
     "The administrator has switched Folder tails off.": "De beheerder heeft Folder tails uitgeschakeld.",
     "The administrator has switched Range hash off.": "De beheerder heeft Range hash uitgeschakeld.",
+    "The administrator has switched the Inventory off.": "De beheerder heeft de inventaris uitgeschakeld.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "De op de server opgeslagen leeftijdslimiet is geen geheel aantal dagen tussen 0 en {max}, dus de dagelijkse taak verwijdert geen rapporten op basis van leeftijd.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "De body mag maximaal %n byte bevatten.",

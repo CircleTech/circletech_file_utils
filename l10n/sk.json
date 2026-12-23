@@ -212,6 +212,7 @@
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "V X-CFU-Compose musia nové rozsahy obsahovať telo v poradí, bez medzier.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "V X-CFU-Compose musia byť staré rozsahy vzostupné a nesmú sa prekrývať.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "V tímovom priečinku so šifrovaním na strane servera: verzie a náhľady z obdobia pred obnovením súboru z koša a kľúče verzií, ktoré vytvorili iní používatelia.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Inventár: server na správu načíta účty, tímy a tímové priečinky jednou požiadavkou pomocou účtu správcu",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "Teraz ho nemožno otvoriť, pretože chýba jeho šifrovací kľúč. Server sa každú hodinu pokúša kľúč vrátiť; dôvod nájde správca v protokole servera.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Aplikácia zachytáva nesprávne označené súbory, nie úmysel: používateľ, ktorý súbor zámerne zamaskuje, napríklad pridaním častí iného formátu do archívu, môže obísť zákaz. Typy súborov, ktoré aplikácia nepozná, sa posudzujú iba na základe ich názvov.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "Nekontroluje súbory, ktoré sa už v priečinku nachádzajú v čase vytvorenia pravidla alebo označenia priečinka.",
@@ -357,6 +358,7 @@
     "The administrator has switched Compose off.": "Správca vypol funkciu Compose.",
     "The administrator has switched Folder tails off.": "Správca vypol funkciu Folder tails.",
     "The administrator has switched Range hash off.": "Správca vypol funkciu Range hash.",
+    "The administrator has switched the Inventory off.": "Správca vypol funkciu Inventár.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "Hranica uložená na serveri nie je celé číslo od 0 do {max}, a tak denná úloha podľa veku neodstráni žiadne hlásenie.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "Telo správy môže obsahovať maximálne %n bajt.",

@@ -200,6 +200,7 @@
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "I X-CFU-Compose må de nye områdene ta med forespørselens body i rekkefølge, uten hull.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "I X-CFU-Compose må de gamle intervallene være stigende og må ikke overlappe hverandre.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "I en teammappe med kryptering på serversiden: versjoner og forhåndsvisninger fra før filen ble gjenopprettet fra papirkurven, samt nøklene til versjoner som andre har opprettet.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Inventar: en administrasjonsserver leser inn kontoer, Teams og Team-mapper i én forespørsel, med en administrator-konto",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "Den kan ikke åpnes for øyeblikket, fordi krypteringsnøkkelen mangler. Serveren prøver hver time å gjenopprette den; administratoren kan finne årsaken i serverloggen.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Den oppdager feilmerkede filer, ikke intensjon: en bruker som med vilje kamuflerer en fil, for eksempel ved å legge til deler av et annet format i et arkiv, kan omgå et forbud. Filtyper som appen ikke kjenner, vurderes utelukkende ut fra navnene.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "Den sjekker ikke filer som allerede ligger i mappen når regelen opprettes eller mappen merkes.",
@@ -343,6 +344,7 @@
     "The administrator has switched Compose off.": "Administratoren har deaktivert Compose.",
     "The administrator has switched Folder tails off.": "Administratoren har deaktivert Folder tails.",
     "The administrator has switched Range hash off.": "Administratoren har deaktivert Range hash.",
+    "The administrator has switched the Inventory off.": "Administratoren har slått av Inventar.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "Aldersgrensen som er lagret på serveren er ikke et helt tall i dager fra 0 til {max}, så den daglige jobben sletter ingen rapporter etter alder.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "Forespørselens body kan inneholde maksimalt %n byte.",

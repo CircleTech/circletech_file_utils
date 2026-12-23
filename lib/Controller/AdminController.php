@@ -9,7 +9,6 @@ declare(strict_types=1);
 
 namespace OCA\CircleTechFileUtils\Controller;
 
-use OC\Files\Cache\Storage;
 use OCA\CircleTechFileUtils\AppInfo\Application;
 use OCA\CircleTechFileUtils\Check\FileKinds;
 use OCA\CircleTechFileUtils\Check\Judge;
@@ -18,8 +17,8 @@ use OCA\CircleTechFileUtils\Db\Rule;
 use OCA\CircleTechFileUtils\Db\RuleMapper;
 use OCA\CircleTechFileUtils\Db\ViolationMapper;
 use OCA\CircleTechFileUtils\Filter\ActiveRule;
-use OCA\CircleTechFileUtils\Filter\FolderMarks;
 use OCA\CircleTechFileUtils\Filter\KindLabels;
+use OCA\CircleTechFileUtils\Filter\RuleList;
 use OCA\CircleTechFileUtils\Filter\RuleRepository;
 use OCA\CircleTechFileUtils\Sandbox\SandboxTag;
 use OCA\CircleTechFileUtils\Settings\AppSettings;
@@ -33,12 +32,8 @@ use OCP\AppFramework\OCS\OCSNotFoundException;
 use OCP\AppFramework\OCSController;
 use OCP\AppFramework\Utility\ITimeFactory;
 use OCP\DB\QueryBuilder\IQueryBuilder;
-use OCP\Files\Cache\IFileAccess;
-use OCP\Files\FileInfo;
 use OCP\Files\Folder;
 use OCP\Files\InvalidPathException;
-use OCP\Files\IRootFolder;
-use OCP\Files\Node;
 use OCP\Files\NotFoundException;
 use OCP\Files\NotPermittedException;
 use OCP\IGroupManager;
@@ -64,10 +59,6 @@ use Psr\Log\LoggerInterface;
  * put it on a folder or take it off (409, "reason": "sandbox_tag").
  */
 class AdminController extends OCSController {
-	/** At most this many tagged folders are listed under a rule; the rest are counted. */
-	private const FOLDERS_SHOWN = 500;
-	/** The tagged ids read for a rule's list; beyond this the count says "more than". */
-	private const FOLDERS_READ = 1000;
 	/** At most this many entries of a folder are listed in its preview; the rest are counted. */
 	private const PREVIEW_SHOWN = 500;
 	/** At most this many accounts on a rule's exempt list. */
@@ -76,8 +67,6 @@ class AdminController extends OCSController {
 	private const ADMINS_SHOWN = 200;
 	/** At most this many reports deleted by their ids in one request (a page of the list holds 50). */
 	private const MAX_DELETE_IDS = 200;
-	/** The storage of a folder shared from another server (files_sharing), named so the app works without that app. */
-	private const FEDERATED_SHARE_STORAGE = 'OCA\\Files_Sharing\\External\\Storage';
 
 	public function __construct(
 		IRequest $request,
@@ -87,17 +76,15 @@ class AdminController extends OCSController {
 		private AppSettings $settings,
 		private ISystemTagManager $tags,
 		private ISystemTagObjectMapper $tagMapper,
-		private IRootFolder $rootFolder,
 		private ITimeFactory $time,
 		private IL10N $l,
 		private IUserSession $userSession,
 		private IUserManager $userManager,
-		private IFileAccess $fileAccess,
 		private IURLGenerator $urlGenerator,
 		private IGroupManager $groupManager,
 		private LoggerInterface $logger,
 		private SandboxTag $sandbox,
-		private FolderMarks $marks,
+		private RuleList $ruleList,
 	) {
 		parent::__construct(Application::APP_ID, $request);
 	}
@@ -117,57 +104,10 @@ class AdminController extends OCSController {
 		return new DataResponse(['kinds' => $kinds, 'alwaysAllowed' => TypeList::DEFAULT_ALWAYS_ALLOWED]);
 	}
 
-	/**
-	 * The rules, each with the files and folders that carry its tag: "folders" (at most FOLDERS_SHOWN, each as
-	 * describeTagged() gives it), "foldersMore" (how many more), "foldersMoreAtLeast" (true: at least that many),
-	 * "tagMissing" (true: the rule's tag was deleted in Nextcloud, so the rule covers no folder),
-	 * "exemptAccountDetails" (the exempt accounts as exemptDetails() gives them), "createdByName" and "updatedByName"
-	 * (the display names of "createdBy" and "updatedBy"; "" when the field is null or the account was deleted, also
-	 * when an account later took the same id),
-	 * "reports" (how many reports the rule has within the age limit),
-	 * "mark" and "markWhy" (the mark the rule gives its folders in Files, and why, as FolderMarks::forRule() gives them).
-	 */
+	/** The rules with the files and folders that carry their tags, as RuleList::all() describes them. */
 	#[ApiRoute(verb: 'GET', url: '/api/v1/rules')]
 	public function listRules(): DataResponse {
-		$files = $this->adminFiles();
-		$reports = $this->violations->countByRule($this->keptSince());
-		$out = [];
-		$existing = [];
-		foreach ($this->rules->findAll() as $rule) {
-			$existing[$rule->getId()] = true;
-			$data = $this->ruleData($rule);
-			$data['reports'] = $reports[$rule->getId()] ?? 0;
-			$data['tagName'] = $this->tagName($rule->getTagId());
-			$data['sandboxTag'] = $this->sandbox->guards($rule->getTagId());
-			try {
-				$ids = $this->tagMapper->getObjectIdsForTags((string)$rule->getTagId(), 'files', self::FOLDERS_READ + 1);
-				$data['tagMissing'] = false;
-			} catch (TagNotFoundException) {
-				$ids = [];
-				$data['tagMissing'] = true;
-			}
-			$data['folders'] = array_map(fn ($id): array => $this->describeTagged((int)$id, $files), array_slice($ids, 0, self::FOLDERS_SHOWN));
-			$data['foldersMore'] = max(0, min(count($ids), self::FOLDERS_READ) - self::FOLDERS_SHOWN);
-			$data['foldersMoreAtLeast'] = count($ids) > self::FOLDERS_READ;
-			$data['exemptAccountDetails'] = $this->exemptDetails($rule->exemptAccountList());
-			try {
-				$mark = FolderMarks::forRule($rule->isEnabled(), $rule->isEnforced(), $rule->typeList(), $this->marks->tagRestricted($rule->getTagId()));
-			} catch (\InvalidArgumentException) {
-				// a stored list the filter cannot read either: the rule judges nothing, so no mark
-				$mark = ['mark' => null, 'why' => null];
-			}
-			$data['mark'] = $mark['mark'];
-			$data['markWhy'] = $mark['why'];
-			$out[] = $data;
-		}
-		// rules deleted since, whose reports are kept: the list of reports can be filtered by them too
-		$deletedRules = [];
-		foreach ($reports as $ruleId => $count) {
-			if (!isset($existing[$ruleId])) {
-				$deletedRules[] = ['id' => $ruleId, 'name' => $this->violations->newestRuleName($ruleId) ?? '', 'reports' => $count];
-			}
-		}
-		return new DataResponse(['rules' => $out, 'deletedRules' => $deletedRules]);
+		return new DataResponse($this->ruleList->all());
 	}
 
 	/**
@@ -213,7 +153,7 @@ class AdminController extends OCSController {
 		$rule = $this->rules->insert($rule);
 		$this->repository->invalidate();
 		$this->logExemptChange($rule, [], $exempt, $by ?? '');
-		return new DataResponse($this->ruleData($rule), Http::STATUS_CREATED);
+		return new DataResponse($this->ruleList->ruleData($rule), Http::STATUS_CREATED);
 	}
 
 	/**
@@ -266,7 +206,7 @@ class AdminController extends OCSController {
 				'after' => self::modeWords($rule->getMode()),
 			]);
 		}
-		return new DataResponse($this->ruleData($rule));
+		return new DataResponse($this->ruleList->ruleData($rule));
 	}
 
 	/**
@@ -292,7 +232,7 @@ class AdminController extends OCSController {
 			$this->repository->invalidate();
 			$this->logSwitch($rule, $wasOn, $by ?? '');
 		}
-		return new DataResponse($this->ruleData($rule));
+		return new DataResponse($this->ruleList->ruleData($rule));
 	}
 
 	/**
@@ -313,7 +253,7 @@ class AdminController extends OCSController {
 	public function deleteRule(int $id): DataResponse {
 		$rule = $this->findRule($id);
 		// the tag as the administrator knows it, by its name
-		$tagName = $this->tagName($rule->getTagId());
+		$tagName = $this->ruleList->tagName($rule->getTagId());
 		$this->rules->delete($rule);
 		$this->repository->invalidate();
 		// with the rule, its folders take any file; a new rule on the same tag covers them again
@@ -347,9 +287,9 @@ class AdminController extends OCSController {
 		if (($path === null) === ($fileId === null)) {
 			throw new OCSBadRequestException($this->l->t('Give the folder either by its path or by its file id.'));
 		}
-		$files = $this->adminFiles();
+		$files = $this->ruleList->adminFiles();
 		if ($fileId !== null) {
-			$node = $files === null ? null : $this->nodeInFiles($files, $fileId);
+			$node = $files === null ? null : $this->ruleList->nodeInFiles($files, $fileId);
 		} else {
 			try {
 				$node = $files?->get(trim($path, '/'));
@@ -367,7 +307,7 @@ class AdminController extends OCSController {
 		if (!$node instanceof Folder) {
 			throw new OCSBadRequestException($this->l->t('A rule can only be put on a folder.'));
 		}
-		if ($node->getStorage()->instanceOfStorage(self::FEDERATED_SHARE_STORAGE)) {
+		if ($node->getStorage()->instanceOfStorage(RuleList::FEDERATED_SHARE_STORAGE)) {
 			throw new OCSBadRequestException($this->l->t('This folder is shared from another server, which stores it. A rule here would judge only what is written to it through this server, and uploads by their names only. Choose a folder that this server stores.'));
 		}
 		try {
@@ -376,7 +316,7 @@ class AdminController extends OCSController {
 			throw new OCSNotFoundException($this->l->t('The rule\'s tag was deleted in Nextcloud.'));
 		}
 		$this->repository->invalidate();
-		return new DataResponse($this->describeTagged($node->getId(), $files));
+		return new DataResponse($this->ruleList->describeTagged($node->getId(), $files));
 	}
 
 	/**
@@ -395,8 +335,8 @@ class AdminController extends OCSController {
 		if (!$tagged) {
 			throw new OCSNotFoundException($this->l->t('This folder does not carry the rule.'));
 		}
-		$files = $this->adminFiles();
-		$folder = $files === null ? null : $this->nodeInFiles($files, $fileId);
+		$files = $this->ruleList->adminFiles();
+		$folder = $files === null ? null : $this->ruleList->nodeInFiles($files, $fileId);
 		if (!$folder instanceof Folder) {
 			throw new OCSNotFoundException($this->l->t('You cannot open this folder in your files.'));
 		}
@@ -447,7 +387,7 @@ class AdminController extends OCSController {
 	public function listViolations(int $limit = 50, int $offset = 0, ?int $ruleId = null, ?string $userId = null, ?int $before = null): DataResponse {
 		$limit = max(1, min(200, $limit));
 		$rows = [];
-		foreach ($this->violations->findPage($limit, max(0, $offset), $ruleId, $userId === '' ? null : $userId, $this->keptSince(), $before) as $v) {
+		foreach ($this->violations->findPage($limit, max(0, $offset), $ruleId, $userId === '' ? null : $userId, $this->ruleList->keptSince(), $before) as $v) {
 			$data = $v->jsonSerialize();
 			$data['nameKindLabel'] = $v->getNameKind() !== null ? KindLabels::label($this->l, $v->getNameKind()) : '';
 			$data['detectedLabel'] = KindLabels::detection($this->l, $v->getDetected());
@@ -481,7 +421,7 @@ class AdminController extends OCSController {
 			$cut = AppSettings::daysBefore($this->time->getTime(), $olderThanDays);
 			$before = $before === null ? $cut : min($before, $cut);
 		}
-		return new DataResponse($this->violations->summary($this->keptSince(), $ruleId, $before));
+		return new DataResponse($this->violations->summary($this->ruleList->keptSince(), $ruleId, $before));
 	}
 
 	/**
@@ -531,7 +471,7 @@ class AdminController extends OCSController {
 				// TRANSLATORS: an error of the settings API; "ids" is a name in the request, not translated; %s is a number
 				throw new OCSBadRequestException($this->l->t('"ids" must be a list of 1 to %s report ids.', [(string)self::MAX_DELETE_IDS]));
 			}
-			$found = $this->violations->findIds(array_values(array_unique($ids)), $this->keptSince());
+			$found = $this->violations->findIds(array_values(array_unique($ids)), $this->ruleList->keptSince());
 			$what = 'given by their ids';
 		} else {
 			$maxId = $params['maxId'] ?? null;
@@ -552,7 +492,7 @@ class AdminController extends OCSController {
 					$ruleWords = 'deleted rule "' . ($this->violations->newestRuleName($ruleId) ?? '') . '" (id ' . $ruleId . ')';
 				}
 			}
-			$found = $this->violations->findMatching($this->keptSince(), $ruleId, $before, $maxId, $count + 1);
+			$found = $this->violations->findMatching($this->ruleList->keptSince(), $ruleId, $before, $maxId, $count + 1);
 			if (count($found['ids']) > $count) {
 				// TRANSLATORS: an error after the question before reports are deleted: more reports matched by then than the question counted
 				throw new OCSException($this->l->t('More reports match now than when you were asked. Nothing was deleted; please try again.'), Http::STATUS_CONFLICT);
@@ -811,25 +751,6 @@ class AdminController extends OCSController {
 		}
 	}
 
-	private function tagName(int $tagId): string {
-		try {
-			$tag = $this->tags->getTagsByIds([(string)$tagId])[(string)$tagId] ?? null;
-			return $tag?->getName() ?? '';
-		} catch (TagNotFoundException) {
-			return '';
-		}
-	}
-
-	/**
-	 * The node with this file id inside the administrator's Files, or null. Root::getFirstNodeByIdInPath accepts a
-	 * cached path that only starts with "/<uid>/files", which "files_trashbin" and "files_versions" do as well
-	 * (NC:lib/private/Files/Node/Root.php:372-373), so the relative path decides.
-	 */
-	private function nodeInFiles(Folder $files, int $fileId): ?Node {
-		$node = $files->getFirstNodeById($fileId);
-		return $node !== null && $files->getRelativePath($node->getPath()) !== null ? $node : null;
-	}
-
 	/**
 	 * The exempt accounts as given, checked. An id not on the rule yet must name an administrator and is stored as
 	 * that account's own id ("Admin" becomes "admin"). An id already on the rule stays even when its account has
@@ -873,20 +794,6 @@ class AdminController extends OCSController {
 	}
 
 	/**
-	 * The exempt accounts for the page: "name" is the display name, empty when the account no longer exists;
-	 * "administrator" is false when the exemption no longer applies (the account lost its rights or is gone).
-	 *
-	 * @param list<string> $ids
-	 * @return list<array{id: string, name: string, administrator: bool}>
-	 */
-	private function exemptDetails(array $ids): array {
-		return array_map(function (string $id): array {
-			$user = $this->userManager->get($id);
-			return ['id' => $id, 'name' => $user?->getDisplayName() ?? '', 'administrator' => $user !== null && $this->groupManager->isAdmin($id)];
-		}, $ids);
-	}
-
-	/**
 	 * One line in the Nextcloud log for each change of a rule's exempt accounts: their writes leave no other trace.
 	 *
 	 * @param list<string> $before
@@ -914,32 +821,6 @@ class AdminController extends OCSController {
 		return $enabled;
 	}
 
-	/** The display name of an account, for the page; "" when there is no id or the account no longer exists. */
-	private function displayName(?string $uid): string {
-		return $uid === null || $uid === '' ? '' : ($this->userManager->getDisplayName($uid) ?? '');
-	}
-
-	/**
-	 * A rule as the API answers it: its settings, and the display names of who created it and who changed it last ("" for
-	 * an account that was deleted, even when another account took its id since).
-	 *
-	 * @return array<string, mixed>
-	 */
-	private function ruleData(Rule $rule): array {
-		$data = $rule->jsonSerialize();
-		$data['createdByName'] = $rule->isCreatedByGone() ? '' : $this->displayName($rule->getCreatedBy());
-		$data['updatedByName'] = $rule->isUpdatedByGone() ? '' : $this->displayName($rule->getUpdatedBy());
-		return $data;
-	}
-
-	/**
-	 * The start of the reports the page shows, counts and deletes: those within the age limit, which the daily job
-	 * keeps (0: every report).
-	 */
-	private function keptSince(): int {
-		return $this->settings->reportsKeptSince($this->time->getTime());
-	}
-
 	/** A mode in the words of the log, which administrators read. */
 	private static function modeWords(?string $mode): string {
 		return $mode === Rule::MODE_ENFORCE ? 'refuses and reports' : 'only reports';
@@ -959,82 +840,5 @@ class AdminController extends OCSController {
 			'id' => $rule->getId(),
 			'by' => $by,
 		]);
-	}
-
-	/** The Files of the administrator who uses the page. */
-	private function adminFiles(): ?Folder {
-		$uid = $this->userSession->getUser()?->getUID();
-		if ($uid === null) {
-			return null;
-		}
-		try {
-			return $this->rootFolder->getUserFolder($uid);
-		} catch (\Exception) {
-			return null;
-		}
-	}
-
-	/**
-	 * A file or folder that carries a rule's tag, as the page shows it. "place" says where it is:
-	 * - "files": in the administrator's Files, at "path", opened by "link";
-	 * - "remote": shared from another server, which stores it: the rule judges only what is written to it through
-	 *   this server's WebDAV, uploads by name only; "path" and "link" as for "files" when it is in the
-	 *   administrator's Files, empty otherwise;
-	 * - "home": in the Files of the user "owner" ("ownerName" is the user's display name), at "path" there;
-	 * - "trash": in the trash of the user "owner", "path" is its name there;
-	 * - "elsewhere": it exists, but neither in the administrator's Files nor in a user's own files (for example in a
-	 *   Team Folder of a group the administrator is not in);
-	 * - "gone": it no longer exists.
-	 * Another user's folder is found through the file cache alone: nothing of that user is set up for this request.
-	 *
-	 * @return array{fileId: int, place: string, isFolder: bool, path: string, link: string, owner: string, ownerName: string}
-	 */
-	private function describeTagged(int $fileId, ?Folder $files): array {
-		$out = ['fileId' => $fileId, 'place' => 'gone', 'isFolder' => true, 'path' => '', 'link' => '', 'owner' => '', 'ownerName' => ''];
-		$node = $files === null ? null : $this->nodeInFiles($files, $fileId);
-		if ($node !== null) {
-			// shared from another server: the storage wrapper skips it (FileSystemSetupListener), the WebDAV plugin does not
-			$out['place'] = $node->getStorage()->instanceOfStorage(self::FEDERATED_SHARE_STORAGE) ? 'remote' : 'files';
-			$out['isFolder'] = $node instanceof Folder;
-			$out['path'] = $files->getRelativePath($node->getPath()) ?? $node->getName();
-			$out['link'] = $this->urlGenerator->linkToRoute('files.View.showFile', ['fileid' => $fileId]);
-			return $out;
-		}
-		$entry = $this->fileAccess->getByFileId($fileId);
-		if ($entry === null) {
-			return $out;
-		}
-		$out['isFolder'] = $entry->getMimeType() === FileInfo::MIMETYPE_FOLDER;
-		$storageId = Storage::getStorageId($entry->getStorageId()) ?? '';
-		// a share from another server keeps its own file cache, under "shared::<hash>" (files_sharing External\Storage)
-		$out['place'] = str_starts_with($storageId, 'shared::') ? 'remote' : 'elsewhere';
-		$owner = $out['place'] === 'elsewhere' ? self::homeOwner($storageId) : null;
-		$path = $entry->getPath();
-		if ($owner === null) {
-			return $out;
-		}
-		if ($path === 'files' || str_starts_with($path, 'files/')) {
-			$out['place'] = 'home';
-			$out['path'] = substr($path, strlen('files')) ?: '/';
-		} elseif (str_starts_with($path, 'files_trashbin/files/')) {
-			// the trash keeps "Name.d<deletion time>" for the top item of each deletion
-			$out['place'] = 'trash';
-			$out['path'] = (string)preg_replace('/^([^\/]*)\.d\d+/', '$1', substr($path, strlen('files_trashbin/files/')));
-		} else {
-			return $out;
-		}
-		$out['owner'] = $owner;
-		$out['ownerName'] = $this->userManager->getDisplayName($owner) ?? $owner;
-		return $out;
-	}
-
-	/** The user whose own storage this is ("home::alice", or "object::user:alice" on object storage); null otherwise. */
-	private static function homeOwner(string $storageId): ?string {
-		foreach (['home::', 'object::user:'] as $prefix) {
-			if (str_starts_with($storageId, $prefix)) {
-				return substr($storageId, strlen($prefix));
-			}
-		}
-		return null;
 	}
 }

@@ -4,6 +4,16 @@
 -->
 # Changelog
 
+## 0.9.0 – 2026-12-23
+
+A sixth tool, **Inventory**: a management server reads the accounts, the Teams with their members, the Team Folders and their file trees in one or two requests, instead of asking account by account, Team by Team and folder by folder. This speeds up detection of changes greatly, especially on bigger installations.
+
+- What has not changed since the last time is left out of the answer.
+- Only administrators can use it. File trees are read as the signed-in account sees them, with advanced permissions.
+- It has a switch on the settings page and is by default active after the update.
+
+Fixed: a Compose that arrived in the moment in which another request replaced the same file could be refused as if the user lacked the right to delete it (403), and the client then uploaded the whole file. It is now answered as a locked file (423).
+
 ## 0.8.0 – 2026-12-16
 
 A fifth tool, **Delete with versions and previews**: it deletes a file together with its versions, its previews and what the Text editor stores of it. They do not go to the trash, and on the server's local storage each copy is overwritten with random bytes before its space is freed.

@@ -57,21 +57,21 @@ msgstr ""
 
 # DeepL
 #. an error of the settings API; "deleteWithVersionsGroups" is a name in the request, not translated
-#: lib/Controller/AdminController.php:684
+#: lib/Controller/AdminController.php:624
 msgid "\"deleteWithVersionsGroups\" must be a list of distinct group ids."
 msgstr ""
 "A „deleteWithVersionsGroups” különálló csoportazonosítók listájának kell lennie."
 
 # DeepL
 #. an error of the settings API; "features", "true" and "false" are words of the request, not translated
-#: lib/Controller/AdminController.php:629
+#: lib/Controller/AdminController.php:569
 msgid "\"features\" must give true or false for each feature."
 msgstr ""
 "A „features” értékének minden egyes funkció esetében „true” vagy „false” értéket kell adnia."
 
 # DeepL
 #. an error of the settings API; "ids" is a name in the request, not translated; %s is a number
-#: lib/Controller/AdminController.php:532
+#: lib/Controller/AdminController.php:472
 #, php-format
 msgid "\"ids\" must be a list of 1 to %s report ids."
 msgstr ""
@@ -79,7 +79,7 @@ msgstr ""
 
 # DeepL
 #. an error of the settings API; "maxId", "count", "ruleId", "before" and null are names in the request, not translated
-#: lib/Controller/AdminController.php:544
+#: lib/Controller/AdminController.php:484
 msgid ""
 "\"maxId\" and \"count\" must be whole numbers from 1; \"ruleId\" and \"before\" whole numbers or null."
 msgstr ""
@@ -87,7 +87,7 @@ msgstr ""
 
 # DeepL
 #. an error of the settings API; "olderThanDays" is a name in the request, not translated; %s is a number
-#: lib/Controller/AdminController.php:478
+#: lib/Controller/AdminController.php:418
 #, php-format
 msgid "\"olderThanDays\" must be a whole number from 1 to %s."
 msgstr ""
@@ -95,7 +95,7 @@ msgstr ""
 
 # DeepL
 #. an error of the settings API; "reportRetentionDays" is a name in the request, not translated; %s is a number
-#: lib/Controller/AdminController.php:624
+#: lib/Controller/AdminController.php:564
 #, php-format
 msgid "\"reportRetentionDays\" must be a whole number from 0 to %s."
 msgstr ""
@@ -110,7 +110,7 @@ msgstr ""
 "A „tagId” értékének 1 és %s közötti egész számnak kell lennie."
 
 # DeepL
-#: js/admin.js:1233
+#: js/admin.js:1235
 msgid "\"{feature}\" is switched off: no file is checked, so none is marked."
 msgstr ""
 "A „{feature}” funkció ki van kapcsolva: egyetlen fájlt sem ellenőriz, így egyet sem jelöl meg."
@@ -132,7 +132,7 @@ msgstr ""
 
 # Nextcloud dav
 #. a choice of the age limit for automatic deletion of reports: reports older than this number of days are deleted
-#: js/admin.js:1742
+#: js/admin.js:1744
 #, php-format
 msgid "%n day"
 msgid_plural "%n days"
@@ -178,41 +178,41 @@ msgstr[1] "A régebbi verziói közül %n már törölve lett."
 
 # DeepL
 #. after the path of a folder that another user keeps in their own files; {user} is that user's name
-#: js/admin.js:1140
+#: js/admin.js:1142
 msgid "(a file of {user})"
 msgstr "({user} fájlja)"
 
 # DeepL
-#: js/admin.js:1137
+#: js/admin.js:1139
 msgid "(a file)"
 msgstr "(egy fájl)"
 
 # DeepL
 #. after the path of a folder that another user keeps in their own files; {user} is that user's name
-#: js/admin.js:1140
+#: js/admin.js:1142
 msgid "(a folder of {user})"
 msgstr "({user} mappája)"
 
 # DeepL
 #. after the name of a deleted folder; {user} is the user in whose trash it is
-#: js/admin.js:1143
+#: js/admin.js:1145
 msgid "(in the trash of {user})"
 msgstr "({user} szemétkosárában)"
 
 # DeepL
 #. in the list of a rule's folders, for an item that was deleted for good
-#: js/admin.js:1155
+#: js/admin.js:1157
 msgid "(no longer exists)"
 msgstr "(már nem létezik)"
 
 # DeepL
-#: js/admin.js:2021
+#: js/admin.js:2023
 msgid "(no user)"
 msgstr "(nincs felhasználó)"
 
 # DeepL
 #. after a folder that another Nextcloud server shares: the rule sees only what is written to it through this server, and judges uploads by their names, not their content
-#: js/admin.js:1146
+#: js/admin.js:1148
 msgid ""
 "(shared from another server: the rule judges only what is written through this server, uploads by name only)"
 msgstr ""
@@ -229,7 +229,7 @@ msgid "A Content-Length header is required."
 msgstr "A Content-Length fejléc megadása kötelező."
 
 # DeepL
-#: lib/Controller/AdminController.php:237
+#: lib/Controller/AdminController.php:177
 msgid "A change of a rule must give all of its settings."
 msgstr "A szabály módosításakor az összes beállítást meg kell adni."
 
@@ -242,17 +242,17 @@ msgstr ""
 
 # DeepL
 #. a line that opens a command for the server's command line that sets an age limit the list does not offer; "different": another value of the same limit, not one more limit
-#: js/admin.js:1706
+#: js/admin.js:1708
 msgid "A different age limit, set on the server's command line"
 msgstr "Egy másik korhatár, amelyet a szerver parancssorában állítanak be"
 
 # DeepL
-#: js/admin.js:1149
+#: js/admin.js:1151
 msgid "A file shared from another server"
 msgstr "Egy másik szerverről megosztott fájl"
 
 # DeepL
-#: js/admin.js:1152
+#: js/admin.js:1154
 msgid "A file that you cannot open in your Files"
 msgstr "Egy olyan fájl, amelyet a „Fájlok” mappában nem tud megnyitni"
 
@@ -265,7 +265,7 @@ msgstr ""
 
 # DeepL
 #. the title of the dialog that chooses a folder for the rule; {name} is the rule's name
-#: js/admin.js:1185
+#: js/admin.js:1187
 msgid "A folder for the rule \"{name}\""
 msgstr "A „{name}” szabályhoz tartozó mappa"
 
@@ -277,30 +277,30 @@ msgstr ""
 "Egy címkézett mappába beágyazott mappa – például egy külső tároló vagy egy oda kapott megosztás – nem követi a körülötte lévő mappa szabályait. Ehhez magának a címkének is meg kell lennie."
 
 # DeepL
-#: js/admin.js:1149
+#: js/admin.js:1151
 msgid "A folder shared from another server"
 msgstr "Egy másik szerverről megosztott mappa"
 
 # DeepL
-#: js/admin.js:1152
+#: js/admin.js:1154
 msgid "A folder that you cannot open in your Files"
 msgstr "Egy mappa, amelyet a „Fájlok” mappában nem lehet megnyitni"
 
 # DeepL
-#: js/admin.js:37
+#: js/admin.js:39
 msgid ""
 "A name kept for small helper files, on a file too large for a helper file"
 msgstr ""
 "Egy név, amelyet kis segédfájlok számára tartottak fenn, egy olyan fájl esetében, amely túl nagy ahhoz, hogy segédfájl legyen"
 
 # DeepL
-#: lib/Controller/AdminController.php:855
+#: lib/Controller/AdminController.php:776
 #, php-format
 msgid "A rule can exempt at most %s accounts."
 msgstr "Egy szabály legfeljebb %s fiókot menthet fel."
 
 # DeepL
-#: lib/Controller/AdminController.php:368
+#: lib/Controller/AdminController.php:308
 msgid "A rule can only be put on a folder."
 msgstr "Egy szabályt csak egy mappára lehet alkalmazni."
 
@@ -312,30 +312,30 @@ msgstr ""
 "A szabály határozza meg, hogy egy mappa milyen fájltípusokat fogad el: csak a felsoroltakat, vagy éppen azokat kivéve mindet. A szabály nem csupán a fájl nevét, hanem annak tartalmát is ellenőrzi, így egy „.pdf”-re átnevezett programot is észlel. A szabály vagy elutasítja az ilyen fájlokat és jelenti őket, vagy csak jelenti őket."
 
 # DeepL
-#: lib/Controller/AdminController.php:731
+#: lib/Controller/AdminController.php:671
 msgid "A rule either allows or bans the types it lists."
 msgstr "Egy szabály vagy engedélyezi, vagy tiltja a felsorolt típusokat."
 
 # DeepL
-#: lib/Controller/AdminController.php:734
+#: lib/Controller/AdminController.php:674
 msgid "A rule either refuses and reports, or only reports."
 msgstr ""
 "Egy szabály vagy elutasítja és jelentést készít, vagy csak jelentést készít."
 
 # DeepL
-#: lib/Controller/AdminController.php:728
+#: lib/Controller/AdminController.php:668
 msgid "A rule needs a name of at most 200 characters."
 msgstr "Egy szabály neve legfeljebb 200 karakterből állhat."
 
 # DeepL
-#: lib/Controller/AdminController.php:778
+#: lib/Controller/AdminController.php:718
 msgid ""
 "A rule needs a restricted tag: visible to users, assignable by administrators only."
 msgstr ""
 "A szabályhoz egy korlátozott címke szükséges: a felhasználók számára látható, de csak a rendszergazdák állíthatják be."
 
 # DeepL
-#: lib/Controller/AdminController.php:754
+#: lib/Controller/AdminController.php:694
 msgid "A rule needs at least one file type or extension."
 msgstr ""
 "Egy szabályhoz legalább egy fájltípusra vagy kiterjesztésre van szükség."
@@ -355,47 +355,47 @@ msgstr ""
 "Így nem adható meg olyan címke, amelynek nevében vessző szerepel. A parancssorból megadott címke hatályba lépése akár egy percet is igénybe vehet."
 
 # DeepL
-#: js/admin.js:613
+#: js/admin.js:615
 msgid "Accepts anything but: {types}"
 msgstr "Bármit elfogad, kivéve: {types}"
 
 # DeepL
-#: js/admin.js:613
+#: js/admin.js:615
 msgid "Accepts only: {types}"
 msgstr "Csak a következőket fogadja el: {types}"
 
 # DeepL
-#: js/admin.js:1126
+#: js/admin.js:1128
 msgid "Actions"
 msgstr "Műveletek"
 
 # DeepL
 #. a button that opens a dialog to choose one of the user's folders for the rule
-#: js/admin.js:1090
+#: js/admin.js:1092
 msgid "Add a folder…"
 msgstr "Mappa hozzáadása…"
 
 # DeepL
-#: js/admin.js:345
+#: js/admin.js:347
 msgid "Add a group"
 msgstr "Csoport hozzáadása"
 
 # DeepL
 #. the name of a button, for screen readers: {group} is the name of a group found by a search
-#: js/admin.js:387
+#: js/admin.js:389
 msgid "Add {group}"
 msgstr "{group} hozzáadása"
 
 # DeepL
 #. the label of a list in the section of reports: reports older than the chosen number of days are deleted automatically, once a day
-#: js/admin.js:1696
+#: js/admin.js:1698
 msgid "Age limit for automatic deletion"
 msgstr "Az automatikus törlés korhatára"
 
 # DeepL
 #. the first choice of the list that chooses whose reports are shown: the reports of every rule
 #. a line of the question before reports are deleted: they are of every rule
-#: js/admin.js:1553 js/admin.js:1610
+#: js/admin.js:1555 js/admin.js:1612
 msgid "All rules"
 msgstr "Minden szabály"
 
@@ -406,13 +406,13 @@ msgstr "Szükséges egy If-Match fejléc a fájl ETag-jével."
 
 # DeepL
 #. under "No" in the column "Rotating disk"
-#: js/admin.js:542
+#: js/admin.js:544
 msgid "An SSD can keep the old data after an overwrite."
 msgstr "Egy SSD a felülírás után is megőrizheti a régi adatokat."
 
 # DeepL
 #. under the heading "Unfinished deletions"
-#: js/admin.js:478
+#: js/admin.js:480
 msgid "An hourly job tries to finish them."
 msgstr "Egy óránként futó feladat megpróbálja ezeket befejezni."
 
@@ -424,7 +424,7 @@ msgstr "Egy régi tartomány a fájl végén ér véget, amelynek mérete %s."
 
 # DeepL
 #. below a list that shows only the first entries; {count} is how many more there are
-#: js/admin.js:490
+#: js/admin.js:492
 msgid "And {count} more."
 msgstr "És még {count} további."
 
@@ -454,13 +454,13 @@ msgstr ""
 "A fájl újabb törlése még nem fejeződött be. Ha megszakadt, próbálja meg újra egy óra múlva."
 
 # DeepL
-#: lib/Controller/AdminController.php:202
+#: lib/Controller/AdminController.php:142
 msgid "Another rule already uses this tag."
 msgstr "Egy másik szabály már használja ezt a címkét."
 
 # DeepL
 #. an error when a folder rule is created; its tag in Files is named after the rule
-#: lib/Controller/AdminController.php:792
+#: lib/Controller/AdminController.php:732
 msgid "Another tag already has this name: choose another name for the rule."
 msgstr ""
 "Már létezik ilyen nevű címke: válasszon másik nevet a szabályhoz."
@@ -490,33 +490,33 @@ msgid "Backups and snapshots of the server."
 msgstr "A szerver biztonsági másolatai és pillanatfelvételei."
 
 # Nextcloud core
-#: js/admin.js:1458 src/delete.js:181
+#: js/admin.js:1460 src/delete.js:181
 msgid "Cancel"
 msgstr "Mégse"
 
 # DeepL
 #. asked before the age limit for automatic deletion of reports is changed so that kept reports are older than it; lines with the new limit and their number follow
-#: js/admin.js:1846
+#: js/admin.js:1848
 msgid "Change the limit? The daily job will delete the older reports."
 msgstr ""
 "Módosítsuk a határértéket? A napi feladat törli a régebbi jelentéseket."
 
 # DeepL
 #. the label of a checkbox: an option that is on when ticked; not a command
-#: js/admin.js:1440
+#: js/admin.js:1442
 msgid "Check the content of files of the ticked types, not only their names"
 msgstr ""
 "Ellenőrizze a bejelölt típusú fájlok tartalmát, ne csak a nevüket"
 
 # DeepL
 #. the label of a check box that chooses every report shown on this page of the list
-#: js/admin.js:1978
+#: js/admin.js:1980
 msgid "Choose all reports on this page"
 msgstr "Az ezen az oldalon található összes jelentés kiválasztása"
 
 # DeepL
 #. how many reports are chosen in the list, for deletion
-#: js/admin.js:1653
+#: js/admin.js:1655
 msgid "Chosen: {count}"
 msgstr "Kiválasztva: {count}"
 
@@ -527,17 +527,17 @@ msgid "CircleTech File Utils"
 msgstr "CircleTech – fájlkezelő eszközök"
 
 # DeepL
-#: js/admin.js:354
+#: js/admin.js:356
 msgid "Clear the list"
 msgstr "A lista törlése"
 
 # Nextcloud core
-#: js/admin.js:1932
+#: js/admin.js:1934
 msgid "Clipboard not available, please copy manually"
 msgstr "A vágólap nem érhető el, másolja kézileg"
 
 # DeepL
-#: js/admin.js:176 js/admin.js:1252 src/delete.js:245
+#: js/admin.js:178 js/admin.js:1254 src/delete.js:245
 msgid "Close"
 msgstr "Bezárás"
 
@@ -601,33 +601,33 @@ msgid "Containers"
 msgstr "Konténerek"
 
 # DeepL
-#: js/admin.js:1059
+#: js/admin.js:1061
 msgid ""
 "Content checked; a file the check cannot decide on is let through and reported."
 msgstr ""
 "A tartalom ellenőrzése megtörtént; az ellenőrzés során nem egyértelműen azonosítható fájlokat átengedik, és jelentik."
 
 # DeepL
-#: js/admin.js:1058
+#: js/admin.js:1060
 msgid "Content checked; a file the check cannot decide on is refused."
 msgstr ""
 "A tartalom ellenőrzése megtörtént; az ellenőrzés során nem egyértelműen azonosítható fájlokat elutasítja a rendszer."
 
 # DeepL
 #. told to screen readers once a command was copied to the clipboard
-#: js/admin.js:1937
+#: js/admin.js:1939
 msgid "Copied"
 msgstr "Másolva"
 
 # Nextcloud core
 #. the tooltip and the name of a button that copies a command to the clipboard
-#: js/admin.js:1915
+#: js/admin.js:1917
 msgid "Copy"
 msgstr "Másolás"
 
 # DeepL
 #. under the name of a file system such as btrfs or ZFS, which writes changes to a new place on the disk
-#: js/admin.js:537
+#: js/admin.js:539
 msgid ""
 "Copy-on-write: an overwrite can leave the old data on the disk until its space is used again."
 msgstr ""
@@ -660,14 +660,14 @@ msgstr "Nem sikerült az új fájlt írni."
 
 # DeepL
 #. a label in a rule's details, before when the rule was created
-#: js/admin.js:1076
+#: js/admin.js:1078
 msgid "Created"
 msgstr "Létrehozva"
 
 # DeepL
 #. column heading of the table of folder rules: the administrator who created the rule
 #. a label in a rule's details, before the administrator who created the rule
-#: js/admin.js:685 js/admin.js:1078
+#: js/admin.js:687 js/admin.js:1080
 msgid "Created by"
 msgstr "Létrehozta:"
 
@@ -678,59 +678,59 @@ msgstr "CryptoCult-konténer"
 
 # DeepL
 #. the last choice of the age-limit list when the limit stored on the server is not valid (set on the command line, and not a whole number of days from 0 to 36500); no report is deleted by age then
-#: js/admin.js:1765
+#: js/admin.js:1767
 msgid "Custom: invalid value"
 msgstr "Egyéni: érvénytelen érték"
 
 # DeepL
 #. the last choice of the age-limit list: a limit set on the server's command line that the list does not offer; {limit} is a number of days, as "45 days"
-#: js/admin.js:1768
+#: js/admin.js:1770
 msgid "Custom: {limit}"
 msgstr "Egyéni: {limit}"
 
 # DeepL
 #. a button that deletes the whole rule
-#: js/admin.js:1104 src/delete.js:182
+#: js/admin.js:1106 src/delete.js:182
 msgid "Delete"
 msgstr "Törlés"
 
 # DeepL
 #. a button that deletes every report the list's filter (rule, date) matches, on every page
-#: js/admin.js:1718
+#: js/admin.js:1720
 msgid "Delete all matching reports"
 msgstr "Az összes megfelelő jelentés törlése"
 
 # DeepL
 #. asked before every report the list's filter matches is deleted; lines with their number, the rule and the date follow
-#: js/admin.js:2183
+#: js/admin.js:2185
 msgid "Delete all reports that match?"
 msgstr "Törölje az összes egyező jelentést?"
 
 # DeepL
 #. asked before every report of every rule is deleted, with no date; lines with their number and "All rules" follow
-#: js/admin.js:2181
+#: js/admin.js:2183
 msgid "Delete all reports?"
 msgstr "Törölje az összes jelentést?"
 
 # DeepL
 #. a button that deletes the reports chosen in the list
-#: js/admin.js:2038
+#: js/admin.js:2040
 msgid "Delete the chosen reports"
 msgstr "A kiválasztott jelentések törlése"
 
 # DeepL
 #. asked before the reports chosen in the list are deleted; a line with their number follows
-#: js/admin.js:2128
+#: js/admin.js:2130
 msgid "Delete the chosen reports?"
 msgstr "Törölje a kiválasztott jelentéseket?"
 
 # DeepL
-#: js/admin.js:1299
+#: js/admin.js:1301
 msgid "Delete the rule \"{name}\"?"
 msgstr "Törölje a „{name}” szabályt?"
 
 # DeepL
-#: js/admin.js:1300
+#: js/admin.js:1302
 msgid ""
 "Delete the rule \"{name}\"? Its tag stays on the folders, without effect, until you remove it in Files."
 msgstr ""
@@ -751,13 +751,13 @@ msgstr ""
 "Törlés a korábbi verziókkal és előnézeti képekkel együtt: a fájl a verzióival és előnézeteivel együtt törlődik, nem kerül a kukába"
 
 # DeepL
-#: js/admin.js:487
+#: js/admin.js:489
 msgid "Delete without overwriting"
 msgstr "Törlés felülírás nélkül"
 
 # DeepL
 #. a group in the list that chooses whose reports are shown: rules that were deleted but still have reports
-#: js/admin.js:1563
+#: js/admin.js:1565
 msgid "Deleted rules"
 msgstr "Törölt szabályok"
 
@@ -782,7 +782,7 @@ msgstr "{number}-es fájl törlése a {count}-ből …"
 
 # DeepL
 #. shown while reports are being deleted, which can take a while for many
-#: js/admin.js:2092
+#: js/admin.js:2094
 msgid "Deleting reports…"
 msgstr "Jelentések törlése…"
 
@@ -794,13 +794,13 @@ msgstr "Törlés folyamatban …"
 
 # DeepL
 #. asked before the editor of a new rule closes with what was typed in it
-#: js/admin.js:844
+#: js/admin.js:846
 msgid "Discard the new rule?"
 msgstr "El akarja vetni az új szabályt?"
 
 # DeepL
 #. asked before a rule's editor closes with changes that were not saved
-#: js/admin.js:846
+#: js/admin.js:848
 msgid "Discard what you changed in the rule \"{name}\"?"
 msgstr "El akarja vetni a „{name}” szabályban végzett módosításait?"
 
@@ -810,13 +810,13 @@ msgid "Documents"
 msgstr "Dokumentumok"
 
 # Nextcloud settings
-#: js/admin.js:1101
+#: js/admin.js:1103
 msgid "Edit"
 msgstr "Szerkesztés"
 
 # DeepL
 #. the heading of the form that changes a rule; not a command
-#: js/admin.js:1433
+#: js/admin.js:1435
 msgid "Edit the rule \"{name}\""
 msgstr "A „{name}” szabály szerkesztése"
 
@@ -829,13 +829,13 @@ msgstr ""
 
 # DeepL
 #. kept beside a file by Nextcloud's server-side encryption: the key that the file is read with
-#: js/admin.js:462
+#: js/admin.js:464
 msgid "Encryption key"
 msgstr "Titkosítási kulcs"
 
 # DeepL
 #. an error: the date field holds a date that is not complete, or one before 1970; {field} is the field's label, "Made before"
-#: js/admin.js:2154
+#: js/admin.js:2156
 msgid "Enter a whole date from 1970 on in \"{field}\", or empty the field."
 msgstr ""
 "Írjon be egy teljes dátumot 1970-től kezdve a „{field}” mezőbe, vagy hagyja üresen a mezőt."
@@ -856,7 +856,7 @@ msgid "Excel spreadsheet"
 msgstr "Excel-munkafüzet"
 
 # DeepL
-#: lib/Controller/AdminController.php:844 lib/Controller/AdminController.php:849
+#: lib/Controller/AdminController.php:765 lib/Controller/AdminController.php:770
 msgid "Exempt accounts are given as a list of user ids."
 msgstr ""
 "A kivételes fiókok felhasználói azonosítók listájában szerepelnek."
@@ -864,32 +864,32 @@ msgstr ""
 # DeepL
 #. column heading of the table of folder rules: how many administrators the rule does not judge
 #. a heading: administrators whose writes the rule does not judge
-#: js/admin.js:681 js/admin.js:1092 js/admin.js:1358
+#: js/admin.js:683 js/admin.js:1094 js/admin.js:1360
 msgid "Exempt administrators"
 msgstr "Kivételt képező rendszergazdák"
 
 # DeepL
 #. one of the copies Nextcloud keeps of a file: the file itself
 #. column heading: the path of the file
-#: js/admin.js:454 js/admin.js:2001
+#: js/admin.js:456 js/admin.js:2003
 msgid "File"
 msgstr "Fájl"
 
 # DeepL
 #. column heading: the kind of file system a folder is on, such as ext4
-#: js/admin.js:548
+#: js/admin.js:550
 msgid "File system"
 msgstr "Fájlrendszer"
 
 # DeepL
 #. column heading: the file type that the file's content has
-#: js/admin.js:2007
+#: js/admin.js:2009
 msgid "File type by content"
 msgstr "Fájltípus a tartalom alapján"
 
 # DeepL
 #. column heading: the file type that the file's name (its extension) gives
-#: js/admin.js:2005
+#: js/admin.js:2007
 msgid "File type by name"
 msgstr "Fájltípus név szerint"
 
@@ -909,14 +909,14 @@ msgstr ""
 "A szabályt megszegő fájlok, a legújabbakkal az élen. Minden jelentés bekerül a Nextcloud-naplóba is, kivéve, ha a „loglevel” beállítása a figyelmeztetések szintje fölé van állítva."
 
 # DeepL
-#: js/admin.js:1236
+#: js/admin.js:1238
 msgid ""
 "Files whose names break this rule are marked. Files that are already here stay as they are."
 msgstr ""
 "Azok a fájlok, amelyek nevei megsértik ezt a szabályt, megjelölésre kerülnek. A már itt lévő fájlok változatlanul maradnak."
 
 # DeepL
-#: js/admin.js:1235
+#: js/admin.js:1237
 msgid ""
 "Files whose names break this rule are marked. The preview judges names only; an upload is checked by its content too. Files that are already here stay as they are."
 msgstr ""
@@ -924,7 +924,7 @@ msgstr ""
 
 # DeepL
 #. column heading: a folder that the rule covers, and where it is
-#: js/admin.js:546 js/admin.js:1125
+#: js/admin.js:548 js/admin.js:1127
 msgid "Folder"
 msgstr "Mappa"
 
@@ -994,7 +994,7 @@ msgstr ""
 # DeepL
 #. column heading of the table of folder rules: how many folders the rule covers
 #. a heading: the folders that the rule covers
-#: js/admin.js:679 js/admin.js:1084
+#: js/admin.js:681 js/admin.js:1086
 msgid "Folders"
 msgstr "Mappák"
 
@@ -1010,32 +1010,32 @@ msgstr "GPX földrajzi adatok"
 
 # DeepL
 #. an error of the settings API; %s is a name in the request, "true" and "false" are its values: none is translated
-#: lib/Controller/AdminController.php:637
+#: lib/Controller/AdminController.php:577
 #, php-format
 msgid "Give \"%s\" as true or false."
 msgstr "Adja meg a „%s”-t true vagy false értékkel."
 
 # DeepL
-#: lib/Controller/AdminController.php:282 lib/Controller/AdminController.php:912
+#: lib/Controller/AdminController.php:222 lib/Controller/AdminController.php:819
 msgid "Give \"enabled\" as true or false."
 msgstr "Az „enabled” értéket true vagy false formában adja meg."
 
 # DeepL
 #. an error of the settings API; "ids", "maxId", "count", "ruleId" and "before" are names in the request, not translated
-#: lib/Controller/AdminController.php:524
+#: lib/Controller/AdminController.php:464
 msgid "Give either \"ids\" or all of \"maxId\", \"count\", \"ruleId\" and \"before\"."
 msgstr ""
 "Adja meg vagy az „ids”-t, vagy a „maxId”, „count”, „ruleId” és „before” összeset."
 
 # DeepL
-#: lib/Controller/AdminController.php:348
+#: lib/Controller/AdminController.php:288
 msgid "Give the folder either by its path or by its file id."
 msgstr ""
 "A mappát vagy az elérési útján, vagy a fájlazonosítóján keresztül adja meg."
 
 # DeepL
 #. under a search field for groups, below the groups it found
-#: js/admin.js:393
+#: js/admin.js:395
 msgid "Groups found: {count}"
 msgstr "Talált csoportok: {count}"
 
@@ -1056,7 +1056,7 @@ msgstr "HTML-dokumentum"
 
 # DeepL
 #. a small heading above the steps that give a folder this rule's tag in the Files app
-#: js/admin.js:1166
+#: js/admin.js:1168
 msgid "How to use this rule"
 msgstr "A szabály használata"
 
@@ -1074,7 +1074,7 @@ msgstr "Képek"
 
 # DeepL
 #. a hint under a list of administrators whose files the folder rule does not refuse; "Files" is the Nextcloud app
-#: js/admin.js:1361
+#: js/admin.js:1363
 msgid ""
 "In Files in the browser, a message tells such an administrator when the rule would have refused a file."
 msgstr ""
@@ -1082,7 +1082,7 @@ msgstr ""
 
 # DeepL
 #. in a folder rule's details. "Files" is Nextcloud's Files app; a filter is a funnel picture on the icons of the rule's folders, the CryptoCult mark is CryptoCult's logo
-#: js/admin.js:1036
+#: js/admin.js:1038
 msgid ""
 "In Files, its folders show a filter, not the CryptoCult mark, because the content is not checked."
 msgstr ""
@@ -1090,7 +1090,7 @@ msgstr ""
 
 # DeepL
 #. in a folder rule's details. "Files" is Nextcloud's Files app; a filter is a funnel picture, the CryptoCult mark is CryptoCult's logo; lock and temporary files are those Office and the systems write beside documents
-#: js/admin.js:1039
+#: js/admin.js:1041
 msgid ""
 "In Files, its folders show a filter, not the CryptoCult mark, because the rule always accepts other files besides the usual lock and temporary files."
 msgstr ""
@@ -1098,20 +1098,20 @@ msgstr ""
 
 # DeepL
 #. in a folder rule's details. "Files" is Nextcloud's Files app; a filter is a funnel picture on the icons of the rule's folders
-#: js/admin.js:1042
+#: js/admin.js:1044
 msgid "In Files, its folders show a filter."
 msgstr "A „Fájlok” alkalmazásban a mappák mellett szűrő látható."
 
 # DeepL
 #. in a folder rule's details. "Files" is Nextcloud's Files app; a mark is a small picture on the icons of the rule's folders
-#: js/admin.js:1045
+#: js/admin.js:1047
 msgid "In Files, its folders show no mark, because the rule only reports."
 msgstr ""
 "A „Fájlok” alkalmazásban a mappák nem jelöltek, mivel a szabály csak jelentést készít."
 
 # DeepL
 #. in a folder rule's details. "Files" is Nextcloud's Files app; a restricted tag is one that users see and only administrators may assign
-#: js/admin.js:1048
+#: js/admin.js:1050
 msgid ""
 "In Files, its folders show no mark, because the rule's tag is no longer restricted."
 msgstr ""
@@ -1119,7 +1119,7 @@ msgstr ""
 
 # DeepL
 #. in a folder rule's details. "Files" is Nextcloud's Files app; the CryptoCult mark is CryptoCult's logo, a small picture on the icons of the rule's folders; a filter is a funnel picture
-#: js/admin.js:1033
+#: js/admin.js:1035
 msgid ""
 "In Files, its folders show the CryptoCult mark; where an overwrite cannot be refused, they show a filter."
 msgstr ""
@@ -1127,7 +1127,7 @@ msgstr ""
 
 # DeepL
 #. {manage}, {apply} and {filter} are the names of a menu item, a button and a filter on the Files page, {tag} is the rule's tag as the Files page shows it; ⋯ is the menu button of the folder's row
-#: js/admin.js:1169
+#: js/admin.js:1171
 msgid ""
 "In Files: open the folder's menu (⋯), choose \"{manage}\", tick \"{tag}\" and choose \"{apply}\". This needs the right to change the folder. The \"{filter}\" filter above the list of files only shows tagged files; it does not tag them."
 msgstr ""
@@ -1174,6 +1174,14 @@ msgstr ""
 "Szerveroldali titkosítással rendelkező csapatmappában: a fájl kukából való visszaállítása előtti verziók és előnézetek, valamint mások által létrehozott verziók kulcsai."
 
 # DeepL
+#. the label of a switch that turns a feature of the app on; before the colon, the feature's name; Teams and Team folders are Nextcloud's
+#: js/admin.js:32
+msgid ""
+"Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account"
+msgstr ""
+"Leltár: egy felügyeleti szerver egyetlen kéréssel beolvassa a fiókokat, a csapatokat és a csapatmappákat, rendszergazdai fiókkal"
+
+# DeepL
 #: lib/Controller/DeleteController.php:155
 msgid ""
 "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log."
@@ -1202,24 +1210,24 @@ msgstr ""
 "Nem vizsgálja az archívumok tartalmát: egy ZIP-fájlt ZIP-fájlként kezel, függetlenül attól, hogy mit tartalmaz."
 
 # DeepL
-#: js/admin.js:36
+#: js/admin.js:38
 msgid "Its content could not be checked"
 msgstr "Tartalmát nem sikerült ellenőrizni."
 
 # DeepL
-#: js/admin.js:35
+#: js/admin.js:37
 msgid "Its content does not fit the rule"
 msgstr "Tartalma nem felel meg a szabálynak"
 
 # DeepL
 #. why a copy of a deleted file could not be overwritten
-#: js/admin.js:470
+#: js/admin.js:472
 msgid "Its hidden folder is missing or cannot be read."
 msgstr "A rejtett mappa hiányzik, vagy nem olvasható."
 
 # DeepL
 #. beside a file in the preview of a folder: the file's name breaks the rule, and the rule only reports such files
-#: js/admin.js:1231
+#: js/admin.js:1233
 msgid ""
 "Its name breaks the rule: the rule would let an upload of it through and report it"
 msgstr ""
@@ -1227,12 +1235,12 @@ msgstr ""
 
 # DeepL
 #. beside a file in the preview of a folder: the file's name breaks the rule, and the rule refuses such files
-#: js/admin.js:1229
+#: js/admin.js:1231
 msgid "Its name breaks the rule: the rule would refuse an upload of it"
 msgstr "A neve megszegi a szabályt: a szabály elutasítaná a feltöltését"
 
 # DeepL
-#: js/admin.js:34
+#: js/admin.js:36
 msgid "Its type is not accepted here (judged by its name)"
 msgstr "Ez a típus itt nem elfogadott (a neve alapján ítélve)"
 
@@ -1242,7 +1250,7 @@ msgid "JPEG image"
 msgstr "JPEG-kép"
 
 # DeepL
-#: js/admin.js:1056
+#: js/admin.js:1058
 msgid "Judged by names only."
 msgstr "Kizárólag a nevek alapján ítélve."
 
@@ -1253,7 +1261,7 @@ msgstr "KML földrajzi adatok"
 
 # DeepL
 #. the label of a switch: an option that is on when switched on; not a command
-#: js/admin.js:201
+#: js/admin.js:203
 msgid ""
 "Keep the previous content of a file as a version when Compose replaces it, as an upload does"
 msgstr ""
@@ -1261,13 +1269,13 @@ msgstr ""
 
 # DeepL
 #. column heading of the table of folder rules: when the rule was last changed, and by whom
-#: js/admin.js:687 js/admin.js:1082
+#: js/admin.js:689 js/admin.js:1084
 msgid "Last changed"
 msgstr "Utolsó módosítás"
 
 # DeepL
 #. the label of a text field with one file name pattern per line, such as "~$*" for Office's lock files
-#: js/admin.js:1444
+#: js/admin.js:1446
 msgid ""
 "Lock and temporary files that the folder takes even when it accepts only some types: one name pattern per line, where * stands for any text. A pattern ending in * still needs an extension the rule accepts. Such a file passes when its content is of an accepted type, or of no type the app knows and at most 1 MB."
 msgstr ""
@@ -1276,13 +1284,13 @@ msgstr ""
 # DeepL
 #. the label of a date: only reports made before that day are shown (and deleted)
 #. an error: the date field holds a date that is not complete, or one before 1970; {field} is the field's label, "Made before"
-#: js/admin.js:1715 js/admin.js:2154
+#: js/admin.js:1717 js/admin.js:2156
 msgid "Made before"
 msgstr "Készült:"
 
 # DeepL
 #. a line of the question before reports are deleted: only those made before that day; the day's own reports stay
-#: js/admin.js:2189
+#: js/admin.js:2191
 msgid "Made before: {date} (reports made that day stay)"
 msgstr "Készült: {date} (az aznap készült jelentések megmaradnak)"
 
@@ -1305,37 +1313,37 @@ msgstr "Microsoft összetett fájl"
 
 # DeepL
 #. column heading of the table of folder rules: what the rule does with a file that breaks it (it refuses and reports it, or it only reports it)
-#: js/admin.js:677
+#: js/admin.js:679
 msgid "Mode"
 msgstr "Mód"
 
 # DeepL
 #. column heading: when a file was last changed
-#: js/admin.js:1244
+#: js/admin.js:1246
 msgid "Modified"
 msgstr "Módosítva"
 
 # DeepL
 #. the label of a text field; extensions are file name extensions such as "pdf"
-#: js/admin.js:1438
+#: js/admin.js:1440
 msgid "More file extensions, judged by the name only (separated by commas)"
 msgstr ""
 "További fájlkiterjesztések, kizárólag a név alapján (vesszővel elválasztva)"
 
 # DeepL
-#: js/admin.js:552
+#: js/admin.js:554
 msgid "More file systems, not listed: {count}"
 msgstr "További, a listán nem szereplő fájlrendszerek: {count}"
 
 # DeepL
 #. under a search field for groups, when the list above is cut short
-#: js/admin.js:389
+#: js/admin.js:391
 msgid "More groups match. Type more of the name."
 msgstr "További csoportok találhatók. Írjon be többet a névből."
 
 # DeepL
 #. an error after the question before reports are deleted: more reports matched by then than the question counted
-#: lib/Controller/AdminController.php:558
+#: lib/Controller/AdminController.php:498
 msgid ""
 "More reports match now than when you were asked. Nothing was deleted; please try again."
 msgstr ""
@@ -1343,25 +1351,25 @@ msgstr ""
 
 # Nextcloud files
 #. column heading: the name of a file or folder
-#: js/admin.js:1240 js/admin.js:1434
+#: js/admin.js:1242 js/admin.js:1436
 msgid "Name"
 msgstr "Név"
 
 # DeepL
 #. a line of that question: the new age limit, as "7 days"
-#: js/admin.js:1848
+#: js/admin.js:1850
 msgid "New limit: {limit}"
 msgstr "Új korlát: {limit}"
 
 # DeepL
 #. the heading of the form that changes a rule; not a command
-#: js/admin.js:1009 js/admin.js:1433
+#: js/admin.js:1011 js/admin.js:1435
 msgid "New rule"
 msgstr "Új szabály"
 
 # DeepL
 #. a button that pages back to the newer reports in the list
-#: js/admin.js:2031
+#: js/admin.js:2033
 msgid "Newer reports"
 msgstr "Újabb jelentések"
 
@@ -1374,12 +1382,12 @@ msgstr ""
 
 # DeepL
 #. why a copy of a deleted file could not be overwritten
-#: js/admin.js:466
+#: js/admin.js:468
 msgid "Nextcloud could not delete it."
 msgstr "A Nextcloud nem tudta törölni."
 
 # DeepL
-#: js/admin.js:530
+#: js/admin.js:532
 msgid ""
 "Nextcloud keeps its files in object storage. Copies are deleted there, not overwritten."
 msgstr ""
@@ -1392,81 +1400,81 @@ msgstr ""
 "A Nextcloud felsorolja ezt a fájlt, de a tárhelyén nem található meg."
 
 # DeepL
-#: js/admin.js:558
+#: js/admin.js:560
 msgid "Nextcloud records each use in its audit log."
 msgstr "A Nextcloud minden használatot rögzít az ellenőrzési naplóban."
 
 # DeepL
-#: js/admin.js:1181
+#: js/admin.js:1183
 msgid "Nextcloud's folder dialog is not available on this page."
 msgstr ""
 "A Nextcloud mappaválasztó párbeszédablaka ezen az oldalon nem érhető el."
 
 # DeepL
-#: js/admin.js:540
+#: js/admin.js:542
 msgid "No"
 msgstr "Nem"
 
 # DeepL
-#: js/admin.js:1087
+#: js/admin.js:1089
 msgid "No folder has this rule yet."
 msgstr "Egyelőre egyetlen mappára sem vonatkozik ez a szabály."
 
 # DeepL
-#: js/admin.js:1192
+#: js/admin.js:1194
 msgid ""
 "No folder was chosen: open a folder in the dialog, then choose it. This page does not put a rule on the whole of your files."
 msgstr ""
 "Mappa nem lett kiválasztva: nyisson meg egy mappát a párbeszédpanelen, majd válassza ki azt. Ez az oldal nem alkalmaz szabályt az összes fájljára."
 
 # DeepL
-#: js/admin.js:358
+#: js/admin.js:360
 msgid "No group yet: nobody can use it."
 msgstr "Még nincs csoport: senki sem tudja használni."
 
 # DeepL
 #. a choice of the age limit for automatic deletion of reports: reports stay until an administrator deletes them
-#: js/admin.js:1739
+#: js/admin.js:1741
 msgid "No limit"
 msgstr "Nincs korlátozás"
 
 # DeepL
 #. under a search field for groups: no group with that name, or all of them are chosen already
-#: js/admin.js:391
+#: js/admin.js:393
 msgid "No other group matches."
 msgstr "Nincs más megfelelő csoport."
 
 # DeepL
 #. there was nothing to delete: no report matches the list's filter
-#: js/admin.js:2173
+#: js/admin.js:2175
 msgid "No report matches."
 msgstr "Nincs egyező jelentés."
 
 # DeepL
 #. the list of reports is empty: no file broke a rule, or the reports were deleted, or none match the filter
-#: js/admin.js:2043
+#: js/admin.js:2045
 msgid "No reports."
 msgstr "Nincs jelentés."
 
 # DeepL
-#: js/admin.js:649
+#: js/admin.js:651
 msgid "No rules yet."
 msgstr "Még nincsenek szabályok."
 
 # DeepL
-#: lib/Controller/AdminController.php:810
+#: lib/Controller/AdminController.php:750
 msgid "No such rule."
 msgstr "Nincs ilyen szabály."
 
 # DeepL
 #. an error of the API: no tag in Nextcloud has the id given
-#: lib/Controller/AdminController.php:775 lib/Controller/SandboxController.php:60
+#: lib/Controller/AdminController.php:715 lib/Controller/SandboxController.php:60
 msgid "No such tag."
 msgstr "Ilyen címke nem létezik."
 
 # DeepL
 #. {app} is the name of a Nextcloud app; two commands for the server's command line follow
-#: js/admin.js:576
+#: js/admin.js:578
 msgid ""
 "No use is recorded: the app \"{app}\" is off, and the server's log level could drop its entries. These commands change both:"
 msgstr ""
@@ -1474,19 +1482,19 @@ msgstr ""
 
 # DeepL
 #. {app} is the name of a Nextcloud app; a command for the server's command line follows
-#: js/admin.js:574
+#: js/admin.js:576
 msgid "No use is recorded: the app \"{app}\" is off. This command turns it on:"
 msgstr ""
 "Nincs rögzített használat: a „{app}” alkalmazás ki van kapcsolva. Ez a parancs kapcsolja be:"
 
 # DeepL
 #. under the heading "Exempt administrators": no administrator is exempt from this rule
-#: js/admin.js:1095
+#: js/admin.js:1097
 msgid "None"
 msgstr "Nincs"
 
 # DeepL
-#: lib/Controller/AdminController.php:749
+#: lib/Controller/AdminController.php:689
 #, php-format
 msgid "Not a file extension: %s"
 msgstr "Nem fájlkiterjesztés: %s"
@@ -1498,7 +1506,7 @@ msgstr "Nincs elegendő szabad hely az új fájl számára."
 
 # DeepL
 #. {app} is the name of a Nextcloud app; a command for the server's command line follows
-#: js/admin.js:571
+#: js/admin.js:573
 msgid ""
 "Not every use may be recorded: the server's log level can drop the entries of the app \"{app}\". This command lets them through:"
 msgstr ""
@@ -1507,19 +1515,19 @@ msgstr ""
 # DeepL
 #. in the column "Created by", for a rule made before the app recorded who made it
 #. in a rule's details after "Created by", for a rule made before the app recorded who made it
-#: js/admin.js:770 js/admin.js:1081
+#: js/admin.js:772 js/admin.js:1083
 msgid "Not recorded"
 msgstr "Nincs rögzítve"
 
 # DeepL
 #. the outcome of a file that broke a rule: refused, or not refused
-#: js/admin.js:2027
+#: js/admin.js:2029
 msgid "Not refused"
 msgstr "Nem elutasítva"
 
 # DeepL
 #. the outcome of a file that broke a rule: it was not refused; after the colon, why
-#: js/admin.js:47
+#: js/admin.js:49
 msgid ""
 "Not refused: an existing file was overwritten in place, and removing the file would lose it"
 msgstr ""
@@ -1527,19 +1535,19 @@ msgstr ""
 
 # DeepL
 #. the outcome of a file that broke a rule: it was not refused; after the colon, why
-#: js/admin.js:45
+#: js/admin.js:47
 msgid "Not refused: the rule lets such files through"
 msgstr "Nem utasították el: a szabály átengedi az ilyen fájlokat"
 
 # DeepL
 #. the outcome of a file that broke a rule: it was not refused; after the colon, why
-#: js/admin.js:43
+#: js/admin.js:45
 msgid "Not refused: the rule only reports"
 msgstr "Nem utasították el: a szabály csak jelentést készít"
 
 # DeepL
 #. the outcome of a file that broke a rule: it was not refused; after the colon, why
-#: js/admin.js:49
+#: js/admin.js:51
 msgid ""
 "Not refused: the storage writes in place, and removing the file would lose it"
 msgstr ""
@@ -1547,20 +1555,20 @@ msgstr ""
 
 # DeepL
 #. the outcome of a file that broke a rule: it was not refused; after the colon, why
-#: js/admin.js:51
+#: js/admin.js:53
 msgid "Not refused: too many files were moved in at once to check them all"
 msgstr ""
 "Nem lett elutasítva: egyszerre túl sok fájlt helyeztek át ahhoz, hogy mindet ellenőrizni lehessen"
 
 # DeepL
 #. below a list: how many more items there are that the list does not show
-#: js/admin.js:1120
+#: js/admin.js:1122
 msgid "Not shown: more than {count}"
 msgstr "Nem látható: több mint {count}"
 
 # DeepL
 #. below a list: how many more items there are that the list does not show
-#: js/admin.js:1120 js/admin.js:1259
+#: js/admin.js:1122 js/admin.js:1261
 msgid "Not shown: {count}"
 msgstr "Nem látható: {count}"
 
@@ -1571,7 +1579,7 @@ msgstr "Nincs semmi ezen az elérési úton."
 
 # DeepL
 #. the label of a switch: an option that is on when switched on; not a command
-#: js/admin.js:204
+#: js/admin.js:206
 msgid ""
 "Notify administrators of files that break a rule (at most once an hour per rule)"
 msgstr ""
@@ -1606,19 +1614,19 @@ msgstr ""
 
 # DeepL
 #. a button that pages on to the older reports in the list
-#: js/admin.js:2034
+#: js/admin.js:2036
 msgid "Older reports"
 msgstr "Régebbi jelentések"
 
 # DeepL
 #. column heading of the table of folder rules: whether the rule is switched on; the column holds a switch per rule
-#: js/admin.js:689
+#: js/admin.js:691
 msgid "On"
 msgstr "Be"
 
 # DeepL
 #. under the name of a network file system such as nfs
-#: js/admin.js:539
+#: js/admin.js:541
 msgid "On another machine, whose disks cannot be seen from here."
 msgstr "Egy másik gépen, amelynek lemezei innen nem láthatók."
 
@@ -1644,25 +1652,25 @@ msgstr ""
 "A szerver parancssorában a szabály címkéje bármely mappához hozzárendelhető, a címke nevét pontosan úgy kell megadni, ahogyan a szabályban szerepel:"
 
 # DeepL
-#: lib/Controller/AdminController.php:863
+#: lib/Controller/AdminController.php:784
 #, php-format
 msgid "Only an administrator can be exempt from a rule: %s"
 msgstr "Csak egy rendszergazda mentesülhet egy szabály alól: %s"
 
 # DeepL
 #. what the rule does with a file that breaks it (it refuses and reports it, or it only reports it); not a command
-#: js/admin.js:694
+#: js/admin.js:696
 msgid "Only reports"
 msgstr "Csak jelentés"
 
 # DeepL
-#: js/admin.js:1363
+#: js/admin.js:1365
 msgid "Only the first {count} administrators are listed here."
 msgstr "Itt csak az első {count} rendszergazda szerepel."
 
 # DeepL
 #. a link that opens the folder on Nextcloud's Files page
-#: js/admin.js:1262
+#: js/admin.js:1264
 msgid "Open in Files"
 msgstr "Megnyitás a „Fájlok” oldalon"
 
@@ -1679,7 +1687,7 @@ msgstr ""
 "Egyéb eszközök és szerverek: azok a másolatok, amelyeket a szinkronizáló kliensek, a dokumentumszerverek és azok a szerverek tárolnak, amelyekkel a fájlt megosztották."
 
 # DeepL
-#: js/admin.js:2008
+#: js/admin.js:2010
 msgid "Outcome"
 msgstr "Eredmény"
 
@@ -1706,19 +1714,19 @@ msgstr "PowerPoint-bemutató"
 # DeepL
 #. one of the copies Nextcloud keeps of a file: a small picture of it
 #. a button that shows the files of this folder and which of them break the rule
-#: js/admin.js:458 js/admin.js:1115
+#: js/admin.js:460 js/admin.js:1117
 msgid "Preview"
 msgstr "Előnézet"
 
 # DeepL
 #. the heading of the preview; {folder} is the folder's path, {name} the rule's name
-#: js/admin.js:1255
+#: js/admin.js:1257
 msgid "Preview of \"{folder}\" under the rule \"{name}\""
 msgstr "A „{folder}” mappa előnézete a „{name}” szabály alatt"
 
 # DeepL
 #. column heading: what was wrong with the file (a noun)
-#: js/admin.js:2003
+#: js/admin.js:2005
 msgid "Problem"
 msgstr "Probléma"
 
@@ -1741,19 +1749,19 @@ msgstr ""
 
 # DeepL
 #. a button beside the heading "Reports": reads the list of reports from the server again (a verb)
-#: js/admin.js:1724
+#: js/admin.js:1726
 msgid "Refresh"
 msgstr "Frissítés"
 
 # DeepL
 #. shown after the button "Refresh" was used: when the list of reports was read from the server; {time} is a time of day
-#: js/admin.js:2073
+#: js/admin.js:2075
 msgid "Refreshed at {time}."
 msgstr "{time}-kor frissítve."
 
 # DeepL
 #. the label of a checkbox: an option that is on when ticked; not a command
-#: js/admin.js:1442
+#: js/admin.js:1444
 msgid ""
 "Refuse a file whose content the check cannot decide on (otherwise it is let through and reported)"
 msgstr ""
@@ -1761,84 +1769,84 @@ msgstr ""
 
 # DeepL
 #. the outcome of a file that broke a rule: refused, or not refused
-#: js/admin.js:2027
+#: js/admin.js:2029
 msgid "Refused"
 msgstr "Elutasítva"
 
 # DeepL
 #. what the rule does with a file that breaks it (it refuses and reports it, or it only reports it); not a command
-#: js/admin.js:694
+#: js/admin.js:696
 msgid "Refuses and reports"
 msgstr "Elutasítja és jelenti"
 
 # DeepL
 #. the name of a button, for screen readers: {group} is the name of a group on a list
-#: js/admin.js:364
+#: js/admin.js:366
 msgid "Remove"
 msgstr "Eltávolítás"
 
 # DeepL
-#: js/admin.js:1353
+#: js/admin.js:1355
 msgid "Remove from the list"
 msgstr "Törlés a listából"
 
 # DeepL
 #. a button that takes this folder out of the rule; the folder itself stays
-#: js/admin.js:1117
+#: js/admin.js:1119
 msgid "Remove from the rule"
 msgstr "Eltávolítás a szabályból"
 
 # DeepL
-#: js/admin.js:487
+#: js/admin.js:489
 msgid "Remove from this list"
 msgstr "Eltávolítás ebből a listából"
 
 # DeepL
 #. asked before a single file is taken out of a rule; {path} is the file, {rule} the rule's name
-#: js/admin.js:1279
+#: js/admin.js:1281
 msgid "Remove the file \"{path}\" from the rule \"{rule}\"?"
 msgstr "Eltávolítsa a „{path}” fájlt a „{rule}” szabályból?"
 
 # DeepL
 #. asked before a folder is taken out of a rule; {path} is the folder, {rule} the rule's name
-#: js/admin.js:1277
+#: js/admin.js:1279
 msgid "Remove the folder \"{path}\" from the rule \"{rule}\"?"
 msgstr "Eltávolítsa a „{path}” mappát a „{rule}” szabályból?"
 
 # Edited by hand, after DeepL
 #. asked before a file whose path the page cannot show (shared from another server, or not in the administrator's files) is taken out of a rule
-#: js/admin.js:1284
+#: js/admin.js:1286
 msgid "Remove this file from the rule \"{rule}\"?"
 msgstr "Eltávolítsa ezt a fájlt a „{rule}” szabályból?"
 
 # Edited by hand, after DeepL
 #. asked before a folder whose path the page cannot show (shared from another server, or not in the administrator's files) is taken out of a rule
-#: js/admin.js:1282
+#: js/admin.js:1284
 msgid "Remove this folder from the rule \"{rule}\"?"
 msgstr "Eltávolítsa ezt a mappát a „{rule}” szabályból?"
 
 # DeepL
 #. the name of a button, for screen readers: {group} is the name of a group on a list
-#: js/admin.js:364
+#: js/admin.js:366
 msgid "Remove {group}"
 msgstr "{group} eltávolítása"
 
 # DeepL
 #. column heading of the table of folder rules: how many reports of files that broke the rule are kept (within the age limit; an administrator may have deleted some)
 #. a heading: the list of files that broke a rule
-#: js/admin.js:683 templates/admin.php:87
+#: js/admin.js:685 templates/admin.php:87
 msgid "Reports"
 msgstr "Jelentések"
 
 # DeepL
 #. what a deletion did: how many reports it deleted
-#: js/admin.js:2117
+#: js/admin.js:2119
 msgid "Reports deleted: {count}."
 msgstr "Törölt jelentések: {count}."
 
 # DeepL
 #. a line of the question before reports are deleted: how many
-#: js/admin.js:1849 js/admin.js:2130 js/admin.js:2184
+#: js/admin.js:1851 js/admin.js:2132 js/admin.js:2186
 msgid "Reports: {count}"
 msgstr "Jelentés: {count}"
 
@@ -1849,7 +1857,7 @@ msgstr "Rich Text-dokumentum"
 
 # DeepL
 #. column heading: whether the disk is a hard disk with rotating platters (yes, no or unknown)
-#: js/admin.js:550
+#: js/admin.js:552
 msgid "Rotating disk"
 msgstr "Forgó lemez"
 
@@ -1858,20 +1866,20 @@ msgstr "Forgó lemez"
 #. column heading: what the rule says of the file
 #. the label of a list to choose which folder rule's reports are shown
 #. column heading: the folder rule the file broke
-#: js/admin.js:675 js/admin.js:1246 js/admin.js:1712 js/admin.js:1997
+#: js/admin.js:677 js/admin.js:1248 js/admin.js:1714 js/admin.js:1999
 msgid "Rule"
 msgstr "Szabály"
 
 # DeepL
 #. a line of the question before reports are deleted: they are of every rule
 #. a line of the question before reports are deleted: the rule whose reports they are
-#: js/admin.js:1610 js/admin.js:1615
+#: js/admin.js:1612 js/admin.js:1617
 msgid "Rule: {rule}"
 msgstr "Szabály: {rule}"
 
 # DeepL
 #. a line of the question before reports are deleted: the rule whose reports they are, deleted since
-#: js/admin.js:1619
+#: js/admin.js:1621
 msgid "Rule: {rule} (deleted)"
 msgstr "Szabály: {rule} (törölve)"
 
@@ -1882,7 +1890,7 @@ msgstr "SVG-kép"
 
 # DeepL
 #. on the settings page; Kraken is an administration tool; "Files" is Nextcloud's Files app
-#: js/admin.js:236
+#: js/admin.js:238
 msgid ""
 "Sandbox tag (Kraken): \"{tag}\". In the Team folders that carry it, Files warns that everything can be deleted for good."
 msgstr ""
@@ -1890,25 +1898,25 @@ msgstr ""
 
 # Nextcloud settings
 #. a button that saves the age limit chosen in the list before it
-#: js/admin.js:303 js/admin.js:1450 js/admin.js:1700
+#: js/admin.js:305 js/admin.js:1452 js/admin.js:1702
 msgid "Save"
 msgstr "Mentés"
 
 # Nextcloud settings
 #. shown beside the Save button once the age limit was saved
-#: js/admin.js:435 js/admin.js:1793
+#: js/admin.js:437 js/admin.js:1795
 msgid "Saved"
 msgstr "Mentve"
 
 # DeepL
 #. the tooltip of a number of reports: a click shows them in the list of reports below
-#: js/admin.js:800
+#: js/admin.js:802
 msgid "Show the reports of this rule"
 msgstr "A szabályhoz tartozó jelentések megjelenítése"
 
 # DeepL
 #. column heading: the size of a file
-#: js/admin.js:1242
+#: js/admin.js:1244
 msgid "Size"
 msgstr "Méret"
 
@@ -1919,7 +1927,7 @@ msgstr "Leállítás"
 
 # DeepL
 #. asked before a rule is switched off; {name} is the rule's name
-#: js/admin.js:918 js/admin.js:1488
+#: js/admin.js:920 js/admin.js:1490
 msgid ""
 "Switch off the rule \"{name}\"? Files in its folders will be neither refused nor reported until it is switched on again."
 msgstr ""
@@ -1928,13 +1936,13 @@ msgstr ""
 # DeepL
 #. under a rule's name in the table of folder rules: the rule is switched off
 #. the tooltip of a rule's switch: the rule is switched on, or it is switched off
-#: js/admin.js:784 js/admin.js:815
+#: js/admin.js:786 js/admin.js:817
 msgid "Switched off"
 msgstr "Kikapcsolva"
 
 # DeepL
 #. at the top of a switched-off rule's details and of its folder preview
-#: js/admin.js:1019
+#: js/admin.js:1021
 msgid ""
 "Switched off: this rule judges and reports nothing until it is switched on again."
 msgstr ""
@@ -1942,13 +1950,13 @@ msgstr ""
 
 # DeepL
 #. the tooltip of a rule's switch: the rule is switched on, or it is switched off
-#: js/admin.js:815
+#: js/admin.js:817
 msgid "Switched on"
 msgstr "Bekapcsolva"
 
 # DeepL
 #. the label of a checkbox: an option that is on when ticked; not a command
-#: js/admin.js:1447
+#: js/admin.js:1449
 msgid "Switched on: the rule judges what is written into its folders"
 msgstr "Bekapcsolva: a szabály eldönti, hogy mi kerülhet a mappákba"
 
@@ -1959,13 +1967,13 @@ msgstr "TIFF-kép"
 
 # DeepL
 #. in the column "Folders": the rule's tag was deleted in Nextcloud, so the rule covers no folder
-#: js/admin.js:788
+#: js/admin.js:790
 msgid "Tag deleted"
 msgstr "Címke törölve"
 
 # DeepL
 #. "Files" is the name of Nextcloud's Files app
-#: js/admin.js:1072
+#: js/admin.js:1074
 msgid "Tag in Files: {tag}"
 msgstr "Címke a Fájlok alkalmazásban: {tag}"
 
@@ -1976,18 +1984,18 @@ msgstr "Tar-archívum"
 
 # DeepL
 #. one of the copies Nextcloud keeps of a file: what the text editor stores of it
-#: js/admin.js:460
+#: js/admin.js:462
 msgid "Text editor data"
 msgstr "Szövegszerkesztő adatok"
 
 # DeepL
-#: js/admin.js:244
+#: js/admin.js:246
 msgid "The Sandbox tag \"{tag}\" has no effect while groups may assign it."
 msgstr ""
 "A „{tag}” Sandbox-címke nincs hatással, bár a csoportok hozzárendelhetik."
 
 # DeepL
-#: js/admin.js:247
+#: js/admin.js:249
 msgid ""
 "The Sandbox tag \"{tag}\" has no effect while users may assign it or cannot see it."
 msgstr ""
@@ -2028,9 +2036,14 @@ msgstr "A rendszergazda kikapcsolta a Folder tails funkciót."
 msgid "The administrator has switched Range hash off."
 msgstr "A rendszergazda kikapcsolta a Range hash funkciót."
 
+# Edited by hand, after DeepL
+#: lib/Controller/InventoryController.php:64
+msgid "The administrator has switched the Inventory off."
+msgstr "A rendszergazda kikapcsolta a Leltár funkciót."
+
 # DeepL
 #. shown under the age-limit list when the limit stored on the server is not valid (set on the server's command line); {max} is 36500, the highest limit, written as a number
-#: js/admin.js:1778
+#: js/admin.js:1780
 msgid ""
 "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age."
 msgstr ""
@@ -2052,7 +2065,7 @@ msgstr ""
 "A törzs hossza (%1$s) nem egyezik a Content-Length által megadott értékkel (%2$s)."
 
 # DeepL
-#: lib/Controller/DeleteAdminController.php:129
+#: lib/Controller/DeleteAdminController.php:132
 msgid "The copy could not be deleted. The server's log says why."
 msgstr ""
 "A másolatot nem sikerült törölni. A szerver naplófájlja megmagyarázza, miért."
@@ -2107,7 +2120,7 @@ msgstr "A fájl már nincs a kukában. Lehet, hogy valaki visszaállította."
 
 # DeepL
 #. below the words "Encryption key": why this key of a file is in the list
-#: js/admin.js:472
+#: js/admin.js:474
 msgid ""
 "The file that it belongs to was not deleted, but the server could not put the key back. Nobody can open the file until it does."
 msgstr ""
@@ -2225,7 +2238,7 @@ msgstr ""
 "A „%s” mappa neve megegyezik a fájl egyik verziójának nevével, ezért a Nextcloud a benne található fájlok verzióit is törölné. Állítsa vissza ezt a fájlt, nevezze át a mappát, ha még mindig ott van, majd törölje újra a fájlt."
 
 # DeepL
-#: js/admin.js:1258
+#: js/admin.js:1260
 msgid "The folder is empty."
 msgstr "A mappa üres."
 
@@ -2246,7 +2259,7 @@ msgstr ""
 
 # DeepL
 #. a warning on the settings page; Kraken is an administration tool; a Sandbox is a Team folder for training whose contents can be deleted; "Files" is Nextcloud's Files app
-#: js/admin.js:227
+#: js/admin.js:229
 msgid ""
 "The folder rule \"{rule}\" uses the Sandbox tag, which no folder rule may use. Delete the rule, or take the tag off its folders in Files."
 msgstr ""
@@ -2265,7 +2278,7 @@ msgid "The header %s must be a whole number of 0 or more."
 msgstr "A %s fejlécnek 0 vagy annál nagyobb egész számnak kell lennie."
 
 # DeepL
-#: lib/Controller/DeleteAdminController.php:116 lib/Controller/DeleteAdminController.php:122
+#: lib/Controller/DeleteAdminController.php:119 lib/Controller/DeleteAdminController.php:125
 msgid "The hourly job has not finished with this copy yet."
 msgstr "Az óránkénti feladat még nem fejeződött be ezzel a másolattal."
 
@@ -2279,7 +2292,7 @@ msgstr ""
 
 # DeepL
 #. a warning above the list of groups; a "Clear the list" button follows
-#: js/admin.js:353
+#: js/admin.js:355
 msgid ""
 "The list of groups stored on the server is not valid, so nobody can use this."
 msgstr ""
@@ -2352,32 +2365,32 @@ msgstr "A tartomány a fájl végén ér véget, amelynek mérete %s."
 
 # DeepL
 #. an error of the settings API; %s is the name of a field in the request, not translated
-#: lib/Controller/AdminController.php:498
+#: lib/Controller/AdminController.php:438
 #, php-format
 msgid "The request has a field it does not take: %s"
 msgstr "A kérés tartalmaz egy olyan mezőt, amelyet nem fogad el: %s"
 
 # DeepL
-#: js/admin.js:1359
+#: js/admin.js:1361
 msgid ""
 "The rule does not judge files that these administrators write into the folders it covers, with any client or app. The app records nothing about such files: no report, no notification, no log line. This is meant for an account that converts files in place, such as a synchronization service. Only an administrator can be exempt, and only while Nextcloud lets the account act as an administrator."
 msgstr ""
 "A szabály nem vizsgálja azokat a fájlokat, amelyeket ezek a rendszergazdák bármilyen klienssel vagy alkalmazással írnak a szabály hatálya alá tartozó mappákba. Az alkalmazás semmilyen adatot nem rögzít az ilyen fájlokról: sem jelentést, sem értesítést, sem naplóbejegyzést. Ez olyan fiókokra vonatkozik, amelyek a fájlokat a helyükön konvertálják, például egy szinkronizálási szolgáltatás. Csak egy rendszergazda mentesülhet a szabály alól, és csak addig, amíg a Nextcloud lehetővé teszi a fiók számára, hogy rendszergazdaként működjön."
 
 # DeepL
-#: js/admin.js:1086
+#: js/admin.js:1088
 msgid ""
 "The rule's tag was deleted in Nextcloud, so the rule covers no folder. Delete the rule and create it again."
 msgstr ""
 "A szabály címkéjét törölték a Nextcloud-ban, ezért a szabály jelenleg egyetlen mappára sem vonatkozik. Törölje a szabályt, majd hozza létre újra."
 
 # DeepL
-#: lib/Controller/AdminController.php:376
+#: lib/Controller/AdminController.php:316
 msgid "The rule's tag was deleted in Nextcloud."
 msgstr "A szabály címkéjét törölték a Nextcloud-ban."
 
 # DeepL
-#: js/admin.js:163
+#: js/admin.js:165
 msgid "The server answered with status {status}."
 msgstr "A szerver {status} állapotkóddal válaszolt."
 
@@ -2388,7 +2401,7 @@ msgstr "A szerver megszakította az írási műveletet."
 
 # DeepL
 #. why a copy of a deleted file could not be overwritten
-#: js/admin.js:468
+#: js/admin.js:470
 msgid "The server could not write to it."
 msgstr "A szerver nem tudott rá írni."
 
@@ -2408,7 +2421,7 @@ msgstr ""
 
 # DeepL
 #. an error: the server answered, but not with what the page expected
-#: js/admin.js:1842
+#: js/admin.js:1844
 msgid "The server's answer could not be read."
 msgstr "A szerver válasza nem olvasható."
 
@@ -2425,7 +2438,7 @@ msgstr "A fájl tárolási helye nem érhető el: %s"
 
 # DeepL
 #. a warning on the settings page; {value} is what is stored, as it is stored
-#: js/admin.js:239
+#: js/admin.js:241
 msgid ""
 "The stored Sandbox tag \"{value}\" is not a tag id, so Files shows no Sandbox warning."
 msgstr ""
@@ -2433,7 +2446,7 @@ msgstr ""
 
 # DeepL
 #. a warning on the settings page; {id} is the number of a tag in Nextcloud
-#: js/admin.js:242
+#: js/admin.js:244
 msgid ""
 "The stored Sandbox tag (id {id}) does not exist in Nextcloud, so Files shows no Sandbox warning."
 msgstr ""
@@ -2453,20 +2466,20 @@ msgstr "Az ideiglenes fájl mérete nem egyezik a manifesztben megadottal."
 
 # DeepL
 #. under a switch of the settings page; "this" is the switch's setting; a "Save" button follows, which stores it as off
-#: js/admin.js:300
+#: js/admin.js:302
 msgid "The value stored on the server is not valid, so this counts as off."
 msgstr ""
 "A szerveren tárolt érték érvénytelen, ezért ez kikapcsolt állapotnak számít."
 
 # DeepL
 #. under a switch of the settings page; "this" is the switch's setting; a "Save" button follows, which stores it as on
-#: js/admin.js:298
+#: js/admin.js:300
 msgid "The value stored on the server is not valid, so this counts as on."
 msgstr ""
 "A szerveren tárolt érték érvénytelen, ezért ez bekapcsolt állapotnak számít."
 
 # DeepL
-#: lib/Controller/AdminController.php:692
+#: lib/Controller/AdminController.php:632
 #, php-format
 msgid "There is no group %s."
 msgstr "%s nevű csoport nem létezik."
@@ -2494,28 +2507,30 @@ msgstr ""
 #. App Store: description
 #: appinfo/info.xml
 msgid ""
-"This app adds five tools to a Nextcloud server.\n"
+"This app adds six tools to a Nextcloud server.\n"
 "\n"
 "- **Folder file-type rules.** An administrator decides which file types a folder accepts: only some, or anything but some. The app checks the file's content, not only its name, so a program renamed to `.pdf` is caught. Each rule either refuses the file or only reports it.\n"
 "- **Delete with versions and previews.** Deletes a file together with its versions and previews at once, without moving them to the trash, and overwrites them on the server's local storage. For members of the groups an administrator chooses. Backups and copies on other devices stay.\n"
 "- **Folder tails.** One request returns the last bytes of every file of a type in a folder, for clients that keep an index at the end of their files.\n"
 "- **Range hash.** The server computes a hash of a byte range of a file (QuickXorHash, SHA-256, SHA-1), so a client can check a large file without downloading it.\n"
 "- **Compose.** A client builds a new version of a file from byte ranges of the current version plus a few uploaded bytes, without uploading the whole file again.\n"
+"- **Inventory.** A management server reads accounts, Teams, Team folders and their file lists in one or two requests, with an administrator's account. What has not changed is left out.\n"
 "\n"
 "This is an early version for testing."
 msgstr ""
-"Ez az alkalmazás öt eszközt ad hozzá a Nextcloud-kiszolgálóhoz.\n"
+"Ez az alkalmazás hat eszközt ad hozzá a Nextcloud-kiszolgálóhoz.\n"
 "\n"
-"- **Mappa fájltípus-szabályok.** A rendszergazda dönti el, hogy egy mappa mely fájltípusokat fogadja el: csak bizonyosakat, vagy bármelyiket, kivéve néhányat. Az alkalmazás nem csupán a fájl nevét, hanem annak tartalmát is ellenőrzi, így egy `.pdf` névre átnevezett programot is észlel. Minden szabály vagy elutasítja a fájlt, vagy csak jelenti azt.\n"
-"- **Törlés a korábbi verziókkal és előnézeti képekkel együtt.** Egyszerre törli a fájlt a verzióival és előnézeti képekkel együtt, anélkül, hogy a kukába helyezné őket, és felülírja őket a szerver helyi tárhelyén. Azok számára, akik az adminisztrátor által kiválasztott csoportok tagjai. A biztonsági mentések és más eszközökön található másolatok megmaradnak.\n"
-"- **Folder tails (mappa végződések).** Egy kérés visszaadja egy mappában található, egy adott típusú fájlok utolsó bájtait azoknak az ügyfeleknek, amelyek indexet tartanak fenn a fájljaik végén.\n"
-"- **Range hash (tartományi hash).** A szerver kiszámítja egy fájl bájttartományának hash-értékét (QuickXorHash, SHA-256, SHA-1), így az ügyfél letöltés nélkül ellenőrizheti a nagy fájlokat.\n"
-"- **Compose.** Az ügyfél a fájl aktuális verziójának bájt tartományaiból és néhány feltöltött bájtból új verziót állít össze anélkül, hogy a teljes fájlt újra feltöltené.\n"
+"- **Mappa fájltípus-szabályok.** A rendszergazda dönti el, hogy egy mappa mely fájltípusokat fogadja el: csak bizonyosakat, vagy bármelyiket, kivéve néhányat. Az alkalmazás a fájl tartalmát ellenőrzi, nem csak a nevét, így egy `.pdf`-re átnevezett programot is kiszűr. Minden szabály vagy elutasítja a fájlt, vagy csak jelenti azt.\n"
+"- **Törlés a korábbi verziókkal és előnézeti képekkel együtt.** Egyszerre törli a fájlt a verzióival és előnézeti képekkel együtt, anélkül, hogy a kukába helyezné őket, és felülírja őket a szerver helyi tárhelyén. Az adminisztrátor által kiválasztott csoportok tagjai számára. A biztonsági másolatok és a más eszközökön található másolatok megmaradnak.\n"
+"- **Folder tails.** Egy kérés visszaadja egy mappában található, egy adott típusú fájlok utolsó bájtait azoknak az ügyfeleknek, amelyek indexet tartanak a fájljaik végén.\n"
+"- **Tartomány-hash (Range hash).** A szerver kiszámítja egy fájl egy bájt-tartományának hash-értékét (QuickXorHash, SHA-256, SHA-1), így az ügyfél letöltés nélkül ellenőrizheti a nagy fájlokat.\n"
+"- **Compose (Összeállítás).** Az ügyfél a fájl aktuális verziójának bájt-tartományaiból és néhány feltöltött bájtból új verziót állít össze anélkül, hogy a teljes fájlt újra feltöltené.\n"
+"- **Leltár.** A felügyeleti szerver egy vagy két kéréssel, rendszergazdai fiókkal olvassa be a fiókokat, a csapatokat, a csapatmappákat és azok fájllistáit. Ami nem változott, az kimarad.\n"
 "\n"
 "Ez egy korai, tesztelésre szánt verzió."
 
 # DeepL
-#: lib/Controller/DeleteAdminController.php:114
+#: lib/Controller/DeleteAdminController.php:117
 msgid "This copy no longer waits."
 msgstr "Ez a szöveg már nem vár tovább."
 
@@ -2531,7 +2546,7 @@ msgstr "Ez az ilyen típusú mappákban nem működik."
 
 # DeepL
 #. above the list of groups that may use a feature, while the feature's switch (higher on the page) is off
-#: js/admin.js:343
+#: js/admin.js:345
 msgid "This feature is switched off above: nobody can use it."
 msgstr "Ez a funkció fent ki van kapcsolva: senki sem használhatja."
 
@@ -2561,22 +2576,22 @@ msgstr ""
 
 # DeepL
 #. a heading; the two choices below complete the sentence
-#: js/admin.js:1397
+#: js/admin.js:1399
 msgid "This folder accepts"
 msgstr "Ez a mappa elfogadja"
 
 # DeepL
-#: lib/Controller/AdminController.php:396
+#: lib/Controller/AdminController.php:336
 msgid "This folder does not carry the rule."
 msgstr "Ez a mappa nem tartalmazza ezt a szabályt."
 
 # DeepL
-#: lib/Controller/AdminController.php:361
+#: lib/Controller/AdminController.php:301
 msgid "This folder is not in your files."
 msgstr "Ez a mappa nem található a fájljaid között."
 
 # DeepL
-#: lib/Controller/AdminController.php:371
+#: lib/Controller/AdminController.php:311
 msgid ""
 "This folder is shared from another server, which stores it. A rule here would judge only what is written to it through this server, and uploads by their names only. Choose a folder that this server stores."
 msgstr ""
@@ -2584,13 +2599,13 @@ msgstr ""
 
 # DeepL
 #. after the name of a group that was chosen, and that Nextcloud does not know (any more)
-#: js/admin.js:362
+#: js/admin.js:364
 msgid "This group does not exist."
 msgstr "Ez a csoport nem létezik."
 
 # DeepL
 #. an error when a folder rule is created; Kraken is an administration tool; a Sandbox is a Team folder for training whose contents get deleted
-#: lib/Controller/AdminController.php:198
+#: lib/Controller/AdminController.php:138
 msgid "This is the Sandbox tag: no folder rule may use it."
 msgstr "Ez a Sandbox címke: egyetlen mappa szabály sem használhatja."
 
@@ -2601,7 +2616,7 @@ msgstr ""
 "Ehhez fájlzárásra van szükség, amely ezen a szerveren ki van kapcsolva."
 
 # DeepL
-#: lib/Controller/AdminController.php:365
+#: lib/Controller/AdminController.php:305
 msgid ""
 "This page does not put a rule on the whole of your files. Choose a folder inside them."
 msgstr ""
@@ -2610,7 +2625,7 @@ msgstr ""
 # DeepL
 #. on a folder rule; Kraken is an administration tool; a Sandbox is a Team folder for training whose contents get deleted
 #. an error on a folder rule's folders; Kraken is an administration tool; a Sandbox is a Team folder for training whose contents get deleted
-#: js/admin.js:1068 lib/Controller/AdminController.php:803
+#: js/admin.js:1070 lib/Controller/AdminController.php:743
 msgid ""
 "This rule uses the Sandbox tag: its folders can no longer be added or removed."
 msgstr ""
@@ -2623,7 +2638,7 @@ msgstr "Ez csak fájlokkal működik, mappákkal nem."
 
 # DeepL
 #. column heading: the date and time a file broke the rule
-#: js/admin.js:1995
+#: js/admin.js:1997
 msgid "Time"
 msgstr "Idő"
 
@@ -2641,7 +2656,7 @@ msgstr "Képzési Sandbox: itt minden bármikor véglegesen törölhető."
 
 # DeepL
 #. a heading, above a list of copies of files whose deletion has not finished
-#: js/admin.js:476
+#: js/admin.js:478
 msgid "Unfinished deletions"
 msgstr "Befejezetlen törlések"
 
@@ -2653,7 +2668,7 @@ msgstr ""
 "Befejezetlen feltöltések, ideiglenes fájlok, valamint annak a felhasználónak a kukában található másolata, aki törölte a fájlt a megosztásból."
 
 # DeepL
-#: js/admin.js:520 js/admin.js:521 js/admin.js:532
+#: js/admin.js:522 js/admin.js:523 js/admin.js:534
 msgid "Unknown"
 msgstr "Ismeretlen"
 
@@ -2664,20 +2679,20 @@ msgid "Unknown algorithm. Known: %s."
 msgstr "Ismeretlen algoritmus. Ismert: %s."
 
 # DeepL
-#: lib/Controller/AdminController.php:739
+#: lib/Controller/AdminController.php:679
 #, php-format
 msgid "Unknown file type: %s"
 msgstr "Ismeretlen fájltípus: %s"
 
 # DeepL
 #. column heading: the user who wrote the file
-#: js/admin.js:1999
+#: js/admin.js:2001
 msgid "User"
 msgstr "Felhasználó"
 
 # DeepL
 #. one of the copies Nextcloud keeps of a file: an older version of it
-#: js/admin.js:456
+#: js/admin.js:458
 msgid "Version"
 msgstr "Verzió"
 
@@ -2698,7 +2713,7 @@ msgstr "Amit nem ér el"
 
 # DeepL
 #. a heading; the two choices below say what the rule then does with the file
-#: js/admin.js:1423
+#: js/admin.js:1425
 msgid "When a file breaks the rule"
 msgstr "Ha egy fájl megszegi a szabályt"
 
@@ -2779,7 +2794,7 @@ msgid "XSLT stylesheet"
 msgstr "XSLT stíluslap"
 
 # DeepL
-#: js/admin.js:540
+#: js/admin.js:542
 msgid "Yes"
 msgstr "Igen"
 
@@ -2798,7 +2813,7 @@ msgstr ""
 "Csak olyan mappákat választhat ki, amelyeket a saját Fájlok mappájában megnyithat. Más felhasználó mappájának kiválasztásához kérje meg a felhasználót, hogy ossza meg Önnel a mappát, majd válassza ki azt: a szabály a mappára vonatkozik, mindenki számára. Csapatmappa esetén vegye fel magát az egyik csoportba."
 
 # DeepL
-#: lib/Controller/AdminController.php:401
+#: lib/Controller/AdminController.php:341
 msgid "You cannot open this folder in your files."
 msgstr "Ezt a mappát nem lehet megnyitni a fájlok között."
 
@@ -2829,7 +2844,7 @@ msgstr "Zip-archívum"
 
 # DeepL
 #. a choice that completes "This folder accepts"
-#: js/admin.js:1401
+#: js/admin.js:1403
 msgid "anything but the types ticked below"
 msgstr "bármit, kivéve az alábbiakban bejelölt típusokat"
 
@@ -2850,19 +2865,19 @@ msgstr "üres fájl"
 
 # DeepL
 #. a choice: what the rule does with the file, said of the rule (it lets the file in all the same and reports it); not a command to the reader
-#: js/admin.js:1427
+#: js/admin.js:1429
 msgid "let it through and report it"
 msgstr "engedje át és jelentsen róla"
 
 # DeepL
 #. in the column "Folders": there are more folders than the page counts
-#: js/admin.js:791
+#: js/admin.js:793
 msgid "more than {count}"
 msgstr "{count}-nál több"
 
 # DeepL
 #. a choice that completes "This folder accepts"
-#: js/admin.js:1399
+#: js/admin.js:1401
 msgid "only the types ticked below"
 msgstr "csak az alábbiakban bejelölt típusokat"
 
@@ -2873,7 +2888,7 @@ msgstr "védett Office-dokumentum"
 
 # DeepL
 #. a choice: what the rule does with the file, said of the rule (it refuses it and reports it); not a command to the reader
-#: js/admin.js:1425
+#: js/admin.js:1427
 msgid "refuse it and report it"
 msgstr "elutasítja és jelenti"
 
@@ -2884,17 +2899,17 @@ msgstr "felismerhetetlen tartalom"
 
 # DeepL
 #. a copy of a deleted file: {kind} is "File", "Version", "Preview" or "Encryption key", {user} the account that asked to delete it, {time} when
-#: js/admin.js:481
+#: js/admin.js:483
 msgid "{kind}, requested by {user}, {time}"
 msgstr "{kind}, amelyet {user} kért, {time}"
 
 # DeepL
-#: js/admin.js:1320
+#: js/admin.js:1322
 msgid "{name}: not exempt now, the account is no longer an administrator"
 msgstr "{name}: jelenleg nem mentesítve, a fiók már nem rendszergazda"
 
 # DeepL
-#: js/admin.js:1321
+#: js/admin.js:1323
 msgid "{name}: not exempt now, the account no longer exists"
 msgstr "{name}: jelenleg nem mentesítve, a fiók már nem létezik"
 

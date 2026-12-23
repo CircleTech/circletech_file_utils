@@ -200,6 +200,7 @@
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "X-CFU-Compose-kentässä uusien alueiden on oltava järjestyksessä ilman aukkoja.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "X-CFU-Compose-kentässä vanhojen alueiden on oltava nousevassa järjestyksessä, eivätkä ne saa olla päällekkäisiä.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "Palvelinpuolen salauksella suojatussa tiimikansiossa: versiot ja esikatselut ajalta ennen tiedoston palauttamista roskakorista sekä muiden käyttäjien luomien versioiden avaimet.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Inventory: hallintapalvelin lukee tilit, tiimit ja tiimikansiot yhdellä pyynnöllä järjestelmänvalvojan tilillä",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "Tiedostoa ei voida avata tällä hetkellä, koska sen salausavain puuttuu. Palvelin yrittää palauttaa sen tunnin välein; järjestelmänvalvoja voi selvittää syyn palvelimen lokista.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Se havaitsee väärin nimetyt tiedostot, ei käyttäjän aikomusta: käyttäjä, joka naamioi tiedoston tarkoituksella, esimerkiksi lisäämällä arkistoon osia toisesta tiedostomuodosta, voi kiertää eston. Sovellukselle tuntemattomat tiedostotyypit arvioidaan pelkästään niiden nimien perusteella.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "Se ei tarkista tiedostoja, jotka ovat jo kansiossa säännön luomisen tai kansion tunnisteen asettamisen hetkellä.",
@@ -343,6 +344,7 @@
     "The administrator has switched Compose off.": "Järjestelmänvalvoja on poistanut Compose-toiminnon käytöstä.",
     "The administrator has switched Folder tails off.": "Järjestelmänvalvoja on poistanut ”Folder tails” -ominaisuuden käytöstä.",
     "The administrator has switched Range hash off.": "Järjestelmänvalvoja on poistanut Range hash-toiminnon käytöstä.",
+    "The administrator has switched the Inventory off.": "Järjestelmänvalvoja on poistanut Inventory-toiminnon käytöstä.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "Palvelimelle tallennettu ikäraja ei ole kokonaisluku päivinä välillä 0–{max}, joten päivittäinen tehtävä ei poista raportteja iän perusteella.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "Viestin runko voi sisältää enintään %n tavun.",

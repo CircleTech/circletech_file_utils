@@ -4,14 +4,15 @@
 -->
 # CircleTech File Utils
 
-A Nextcloud app with five tools: one for administrators who want a say in what a folder may hold, one for people who
-must get rid of a file together with everything Nextcloud keeps of it, and three for clients that work with large files.
+A Nextcloud app with six tools: one for administrators who want a say in what a folder may hold, one for people who
+must get rid of a file together with everything Nextcloud keeps of it, three for clients that work with large files, and
+one for management servers.
 Each tool has its own switch on the app's page in the administration settings. The
 app also marks, in Files, the training folders of Kraken that can be emptied for good.
 
 **Status: early version for testing.** Interfaces may still change. Use it on a test server first.
 
-## The five tools
+## The six tools
 
 ### Folder file-type rules
 
@@ -58,6 +59,14 @@ keep. The file keeps its id and its shares. This version works on local storage 
 
 More: [Compose](docs/compose.md)
 
+### Inventory
+
+A management server that keeps an overview of a Nextcloud reads its accounts, Teams, Team Folders and file trees in one or
+two requests, instead of asking account by account, Team by Team and folder by folder. What has not changed since the last time is left out.
+Only an administrator's account can use it, and it reads nothing that such an account could not read before.
+
+More: [Inventory](docs/inventory.md)
+
 ## Kraken Sandbox marks
 
 An addition without a switch, for servers that Kraken manages. Kraken, an administration tool by CircleTech, keeps
@@ -96,7 +105,10 @@ Nextcloud 35, on 64-bit PHP.
 
 ## Installation
 
-Until the app is in the App Store: copy this folder into an apps directory of the server under the name
+In Nextcloud, open Apps as an administrator, search for "CircleTech File Utils" and choose "Download and enable", or run
+`occ app:install circletech_file_utils`.
+
+From this repository: copy this folder into an apps directory of the server under the name
 `circletech_file_utils`, then run `occ app:enable circletech_file_utils`. A copy of `main` can differ from the release
 of its version, and Nextcloud does not offer that release as an update to it.
 
@@ -111,6 +123,8 @@ php tests/standalone/range_test.php
 php tests/standalone/compose_test.php
 php tests/standalone/l10n_test.php
 php tests/standalone/settings_test.php
+php tests/standalone/inventory_test.php
+php tests/standalone/inventory_tree_test.php
 php tests/standalone/disk_facts_test.php
 php tests/standalone/audit_status_test.php
 php tests/standalone/hidden_links_test.php

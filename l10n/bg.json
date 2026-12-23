@@ -200,6 +200,7 @@
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "В X-CFU-Compose новите диапазони трябва да обхващат тялото поред, без пропуски.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "В X-CFU-Compose старите диапазони трябва да са във възходящ ред и не трябва да се припокриват.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "В папка „Team Folder“ с криптиране от страна на сървъра: версии и предварителни прегледи от периода преди файлът да бъде възстановен от кошчето, както и ключовете на версиите, създадени от други потребители.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Инвентар: сървърът за управление чете акаунти, екипи и папки на екипите с едно заявка, като използва акаунта на администратора",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "В момента файлът не може да бъде отворен, тъй като липсва ключът за криптиране. Сървърът се опитва на всеки час да го възстанови; администраторът може да намери причината в лога на сървъра.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Приложението засича файлове с неправилно обозначение, а не умишлени действия: потребител, който умишлено маскира файл, например като добави части от друг формат към архив, може да избегне блокирането. Типовете файлове, които приложението не разпознава, се оценяват единствено по имената им.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "То не проверява файловете, които вече се намират в папката, когато правилото бъде създадено или папката бъде маркирана с етикет.",
@@ -343,6 +344,7 @@
     "The administrator has switched Compose off.": "Администраторът е деактивирал Compose.",
     "The administrator has switched Folder tails off.": "Администраторът е деактивирал Folder tails.",
     "The administrator has switched Range hash off.": "Администраторът е деактивирал Range hash.",
+    "The administrator has switched the Inventory off.": "Администраторът е деактивирал функцията „Инвентар“.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "Ограничението за възраст, съхранено на сървъра, не е цяло число дни от 0 до {max}, така че ежедневната задача не изтрива нито един отчет по възраст.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "Тялото може да съдържа най-много %n байт.",

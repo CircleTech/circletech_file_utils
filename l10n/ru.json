@@ -212,6 +212,7 @@
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "В поле X-CFU-Compose новые диапазоны должны содержать тело сообщения в порядке, без пропусков.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "В поле X-CFU-Compose старые диапазоны должны быть в порядке возрастания и не должны пересекаться.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "В командной папке с серверным шифрованием: версии и предварительные просмотры, созданные до восстановления файла из корзины, а также ключи версий, созданных другими пользователями.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Инвентаризация: сервер управления считывает учетные записи, команды и командные папки за один запрос с использованием учетной записи администратора",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "В настоящее время его невозможно открыть, поскольку отсутствует ключ шифрования. Сервер каждый час предпринимает попытки восстановить его; администратор может узнать причину в журнале сервера.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Оно выявляет файлы с неверной маркировкой, а не намерения: пользователь, который намеренно маскирует файл, например, добавляя в архив фрагменты другого формата, может обойти запрет. Типы файлов, неизвестные приложению, оцениваются исключительно по их именам.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "При этом не проверяются файлы, уже находящиеся в папке на момент создания правила или присвоения папке метки.",
@@ -357,6 +358,7 @@
     "The administrator has switched Compose off.": "Администратор отключил функцию Compose.",
     "The administrator has switched Folder tails off.": "Администратор отключил функцию Folder tails.",
     "The administrator has switched Range hash off.": "Администратор отключил функцию Range hash.",
+    "The administrator has switched the Inventory off.": "Администратор отключил функцию «Инвентаризация».",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "Ограничение по сроку хранения, сохраненное на сервере, не является целым числом дней в диапазоне от 0 до {max}, поэтому ежедневная задача не удаляет отчёты по сроку хранения.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "Тело сообщения может содержать не более %n байта.",

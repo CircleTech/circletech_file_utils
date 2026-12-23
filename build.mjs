@@ -54,9 +54,11 @@ function noticesOf(dir) {
 		.filter((rest) => rest && !/free software foundation|<year>|\[yyyy\]/i.test(rest))
 }
 
-// the package of each bundled input: the nearest package.json above it in node_modules
+// the package of each input that is in the bundle: the nearest package.json above it in node_modules. The metafile's own
+// inputs would also name files that nothing of remains, such as a second copy of a package in another version.
 const packages = new Map()
-for (const input of Object.keys(result.metafile.inputs)) {
+const bundled = Object.values(result.metafile.outputs).flatMap((output) => Object.entries(output.inputs))
+for (const input of bundled.filter(([, { bytesInOutput }]) => bytesInOutput > 0).map(([path]) => path)) {
 	const at = input.lastIndexOf('node_modules/')
 	if (at < 0) {
 		continue

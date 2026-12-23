@@ -320,13 +320,13 @@ function tipLines(m) {
 		const raw = { escape: false, sanitize: false }
 		if (r.containers) {
 			// TRANSLATORS: in a box on a folder in Files; {rule} is the name an administrator gave a folder rule; CryptoCult containers are files in CryptoCult's own format (.cedc)
-			lines.push(t(APP, 'Folder rule "{rule}" accepts only CryptoCult containers.', vars, undefined, raw))
+			lines.push(t(APP, 'Folder rule "{rule}" accepts only CryptoCult containers.', vars, raw))
 		} else if (r.list === 'allow') {
 			// TRANSLATORS: in a box on a folder in Files; {rule} is the name an administrator gave a folder rule; {types} is a list of file types, such as "PDF document and Word document"
-			lines.push(t(APP, 'Folder rule "{rule}" accepts only: {types}.', vars, undefined, raw))
+			lines.push(t(APP, 'Folder rule "{rule}" accepts only: {types}.', vars, raw))
 		} else {
 			// TRANSLATORS: in a box on a folder in Files; {rule} is the name an administrator gave a folder rule; {types} is a list of file types, such as "Windows program and installer"
-			lines.push(t(APP, 'Folder rule "{rule}" refuses: {types}.', vars, undefined, raw))
+			lines.push(t(APP, 'Folder rule "{rule}" refuses: {types}.', vars, raw))
 		}
 	}
 	return lines

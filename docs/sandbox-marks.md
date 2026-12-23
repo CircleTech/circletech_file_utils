@@ -15,7 +15,7 @@ So the app warns whoever opens such a folder in Files in the browser: a Sandbox'
 carries a badge, "Training Sandbox", and a banner above its list says: "Training Sandbox: everything here can be deleted for good
 at any time."
 
-This is for servers that Kraken manages, and it is not one of the five switchable tools: it has no switch. The app
+This is for servers that Kraken manages, and it is not one of the six switchable tools: it has no switch. The app
 itself deletes nothing.
 
 ![Files: the Team Folder "Training Sandbox" with the app's banner above the list](../screenshots/3-sandbox.png)

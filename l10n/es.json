@@ -206,6 +206,7 @@
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "En X-CFU-Compose, los nuevos rangos deben tomar el cuerpo en orden, sin huecos.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "En X-CFU-Compose, los rangos antiguos deben ser ascendentes y no deben solaparse.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "En una carpeta de equipo con cifrado del lado del servidor: versiones y vistas previas anteriores a la restauración del archivo desde la papelera, y las claves de las versiones que han creado otras personas.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Inventario: un servidor de gestión lee cuentas, equipos y carpetas de equipo en una sola solicitud, con una cuenta de administrador",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "De momento no se puede abrir, porque falta la clave de cifrado. El servidor intenta recuperarla cada hora; el administrador puede ver el motivo en el registro del servidor.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Detecta archivos mal etiquetados, no la intención: un usuario que camufle un archivo a propósito, por ejemplo añadiendo partes de otro formato a un archivo comprimido, puede burlar el bloqueo. Los tipos de archivo que la app no reconoce se evalúan solo por su nombre.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "No comprueba los archivos que ya están en la carpeta cuando se crea la regla o se etiqueta la carpeta.",
@@ -350,6 +351,7 @@
     "The administrator has switched Compose off.": "El administrador ha desactivado Compose.",
     "The administrator has switched Folder tails off.": "El administrador ha desactivado Folder tails.",
     "The administrator has switched Range hash off.": "El administrador ha desactivado Range hash.",
+    "The administrator has switched the Inventory off.": "El administrador ha desactivado el Inventario.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "El límite de antigüedad almacenado en el servidor no es un número entero de días entre 0 y {max}, por lo que la tarea diaria no elimina ningún informe por antigüedad.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "El cuerpo puede contener como máximo %n byte.",

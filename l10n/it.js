@@ -208,6 +208,7 @@ OC.L10N.register(
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "In X-CFU-Compose, i nuovi intervalli devono contenere il corpo in ordine, senza spazi vuoti.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "In X-CFU-Compose, gli intervalli precedenti devono essere in ordine crescente e non devono sovrapporsi.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "In una cartella di gruppo con crittografia lato server: versioni e anteprime precedenti al ripristino del file dal cestino, oltre alle chiavi delle versioni create da altri utenti.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Inventario: un server di gestione legge account, Team e cartelle dei Team in un’unica richiesta, utilizzando l’account di un amministratore",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "Al momento non è possibile aprirlo, perché manca la chiave di crittografia. Il server prova ogni ora a ripristinarla; l’amministratore può trovare il motivo nel log del server.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Rileva i file etichettati in modo errato, non le intenzioni: un utente che nasconde un file di proposito, ad esempio aggiungendo parti di un altro formato a un archivio, può aggirare il blocco. I tipi di file che l’app non riconosce vengono valutati solo in base al nome.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "Non controlla i file che si trovano già nella cartella quando viene creata la regola o quando la cartella viene contrassegnata.",
@@ -352,6 +353,7 @@ OC.L10N.register(
     "The administrator has switched Compose off.": "L’amministratore ha disattivato la funzione Compose.",
     "The administrator has switched Folder tails off.": "L’amministratore ha disattivato la funzione Folder tails.",
     "The administrator has switched Range hash off.": "L’amministratore ha disattivato la funzione Range hash.",
+    "The administrator has switched the Inventory off.": "L’amministratore ha disattivato l’Inventario.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "Il limite di età memorizzato sul server non è un numero intero di giorni compreso tra 0 e {max}, quindi il processo giornaliero non elimina nessun report in base all’età.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "Il corpo del messaggio può contenere al massimo %n byte.",

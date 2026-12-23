@@ -214,6 +214,7 @@ OC.L10N.register(
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "V poli X-CFU-Compose musí nové rozsahy obsahovat tělo v pořadí, bez mezer.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "V poli X-CFU-Compose musí být staré rozsahy vzestupné a nesmí se překrývat.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "V týmové složce se šifrováním na straně serveru: verze a náhledy z doby před obnovením souboru z koše a klíče verzí, které vytvořili ostatní uživatelé.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Inventář: server pro správu načte účty, týmy a týmové složky jednou žádostí pomocí účtu správce",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "Teď ho nelze otevřít, protože chybí jeho šifrovací klíč. Server se každou hodinu pokouší klíč vrátit; důvod najde správce v protokolu serveru.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Aplikace zachycuje nesprávně označené soubory, nikoli záměr: uživatel, který soubor záměrně zamaskuje, například přidáním částí jiného formátu do archivu, může zákaz obejít. Typy souborů, které aplikace nezná, jsou posuzovány pouze podle jejich názvů.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "Nekontroluje soubory, které se již ve složce nacházejí v okamžiku vytvoření pravidla nebo označení složky.",
@@ -359,6 +360,7 @@ OC.L10N.register(
     "The administrator has switched Compose off.": "Správce vypnul funkci Compose.",
     "The administrator has switched Folder tails off.": "Správce deaktivoval funkci Folder tails.",
     "The administrator has switched Range hash off.": "Správce vypnul funkci Range hash.",
+    "The administrator has switched the Inventory off.": "Správce vypnul funkci Inventář.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "Mez uložená na serveru není celé číslo od 0 do {max}, a tak denní úloha podle stáří nesmaže žádné hlášení.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "Tělo zprávy může obsahovat maximálně %n bajt.",

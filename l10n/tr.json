@@ -200,6 +200,7 @@
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "X-CFU-Compose'da, yeni aralıklar gövdeyi boşluk bırakılmadan sırayla içermelidir.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "X-CFU-Compose'da, eski aralıklar artan sırada olmalı ve birbirleriyle çakışmamalıdır.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "Sunucu tarafında şifreleme özelliğine sahip bir Takım Klasöründe: dosyanın çöp kutusundan geri yüklenmesinden önceki sürümler ve önizlemeler ile diğer kullanıcıların oluşturduğu sürümlerin anahtarları.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Envanter: bir yönetim sunucusu, yönetici hesabıyla tek bir istekle hesapları, Takımları ve Takım klasörlerini okur",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "Şu anda açılmamaktadır, çünkü şifreleme anahtarı eksiktir. Sunucu her saat başı dosyayı geri yüklemeye çalışır; yönetici, sunucunun günlüğünde bunun nedenini bulabilir.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Uygulama, kasıtlı olarak yanlış etiketlenmiş dosyaları tespit eder; örneğin, bir arşive başka bir formatın parçalarını ekleyerek dosyayı kasten gizleyen bir kullanıcı, yasaklamayı atlatabilir. Uygulamanın tanımadığı dosya türleri, yalnızca adlarına göre değerlendirilir.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "Kural oluşturulduğunda veya klasöre etiket eklendiğinde, klasörde halihazırda bulunan dosyalar kontrol edilmez.",
@@ -343,6 +344,7 @@
     "The administrator has switched Compose off.": "Yönetici, Compose özelliğini devre dışı bırakmıştır.",
     "The administrator has switched Folder tails off.": "Yönetici, Folder tails özelliğini devre dışı bırakmıştır.",
     "The administrator has switched Range hash off.": "Yönetici, Range hash özelliğini devre dışı bırakmıştır.",
+    "The administrator has switched the Inventory off.": "Yönetici, Envanter özelliğini devre dışı bırakmıştır.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "Sunucuda depolanan yaş sınırı, 0 ile {max} arasında tam bir gün sayısı değildir; bu nedenle günlük iş, yaşa göre hiçbir raporu silmez.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "Gövde en fazla %n bayt içerebilir.",

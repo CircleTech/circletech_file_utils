@@ -9,7 +9,7 @@
 The exact facts for programs that talk to the app. What each tool is for is on its page:
 [Folder file-type rules](folder-rules.md), [Folder tails](folder-tails.md), [Range hash](range-hash.md),
 [Compose](compose.md), [Delete with versions and previews](delete-with-versions.md),
-[Kraken Sandbox marks](sandbox-marks.md).
+[Inventory](inventory.md), [Kraken Sandbox marks](sandbox-marks.md).
 
 The OCS requests below go to `/ocs/v2.php/apps/circletech_file_utils/api/v1`, with the header `OCS-APIRequest: true`,
 and `Accept: application/json` for JSON (the default is XML). Their answers are in `ocs.data`.
@@ -17,7 +17,7 @@ and `Accept: application/json` for JSON (the default is XML). Their answers are 
 ## Capability
 
 The capability `circletech_file_utils` lists the tools that are switched on. `sandbox` has no switch and is always
-there. With all five tools on, for a user who may delete with versions:
+there. With all six tools on, for an administrator who may delete with versions:
 
 ```json
 "circletech_file_utils": {
@@ -33,7 +33,8 @@ there. With all five tools on, for a user who may delete with versions:
     "version": 1, "content_type": "application/vnd.circletech.compose", "max_upload_bytes": 16777216,
     "max_ranges": 64
   },
-  "delete_with_versions": { "version": 1 }
+  "delete_with_versions": { "version": 1, "max_seconds": 25 },
+  "inventory": { "version": 1, "max_items": 50000, "max_seconds": 25 }
 }
 ```
 
@@ -46,8 +47,8 @@ there. With all five tools on, for a user who may delete with versions:
   reports.
 - `report_delete`: the API has `GET /violations/summary` and `POST /violations/delete`, `GET /violations` takes
   `before`, and `GET /rules` gives `deletedRules`.
-- `delete_with_versions` is there only for a user in one of the groups that may use it.
-- Folder tails, Range hash, Compose and Delete with versions and previews, switched off, answer with the header `X-CFU-Feature: off`, so a client that
+- `delete_with_versions` is there only for a user in one of the groups that may use it, `inventory` only for an administrator.
+- Folder tails, Range hash, Compose, Delete with versions and previews and the Inventory, switched off, answer with the header `X-CFU-Feature: off`, so a client that
   called one of them before reading the capability again can tell that answer from a refusal. The header is on the
   tool's own answer only: what Nextcloud answers before the request reaches the tool (a 412 for an outdated ETag, a
   401, maintenance mode) has none. The folder rules have no such mark: switched off, they refuse nothing.
@@ -383,6 +384,75 @@ shows on the folder: a JSON list of objects with `name`, `list` (`allow` or `den
 accepts only CryptoCult containers, in the strict form that earns the CryptoCult mark) and `types` (the type names in
 the language of the account that asks, an extension as `.ext`; empty when `containers` is true). Absent where the folder
 has no mark.
+
+## Inventory
+
+For administrators only.
+
+```
+POST /inventory
+{
+  "version": 1,
+  "parts": ["users", "teams", "groupFolders", "rules", "sandbox", "trees"],
+  "known": { "users": "<fingerprint>", "teams": null },
+  "full": ["users"],
+  "sandboxTagId": 123,
+  "trees": [ { "folderId": 7, "known": "<fingerprint>", "full": false } ]
+}
+```
+
+| Field | Meaning |
+|---|---|
+| `version` | Required: 1 |
+| `parts` | Required: at least one, each once. Only these are read and answered. |
+| `known` | Optional: the fingerprints of `users` and `teams` from an earlier answer; null or empty for none |
+| `full` | Optional: `users` and `teams` to be sent even when they are unchanged |
+| `sandboxTagId` | Optional, read with the part `sandbox`: the id of a system tag |
+| `trees` | Read with the part `trees`: Team Folders by id, each once, in the order in which they are to be read |
+
+The answer is JSON only: without `Accept: application/json` (or `format=json`) the request gets 400 with `reason: "format"`.
+Ids are JSON integers up to 9223372036854775807. Fields the app does not know are ignored. A body of another form gets
+400 with `reason` (the field that is wrong) and `message`.
+
+The answer has `version`, `capability` (what the capability `circletech_file_utils` gives this account) and the parts asked
+for. A part that cannot be read is `{"error": {"reason", "message"}}`, and the others are answered: `unsupported` (the
+app does not know the version of Teams or Team Folders on this server), `teams_app_missing`, or `failed`.
+
+`users`, `teams` and each tree have `fingerprint` and `unchanged`. With `unchanged: true` there are no `items`. Otherwise
+`matched` says whether the fingerprint in the request was the same, so that the items come only because of `full`. Equal
+fingerprints mean equal data; a different one may come with the same data. A part that could not be read completely has
+no fingerprint.
+
+- **`users`**: `items` with `id`, `displayname`, `email`, `phone`, `address`, `language`, `quota` (bytes, -3 for no limit)
+  and `enabled`; `lastLogins` with the last login of every account in Unix seconds, 0 for never. `lastLogins` always
+  comes and is not part of the fingerprint. `language` is the language the server forces
+  (`force_language`), else the one the account has chosen, else the server's default.
+- **`teams`**: `items` with `id`, `displayName`, `ownerUserId`, `creation` and `members` (`userType`, `status`, `userId`, `local`,
+  `singleId`), direct members only; `membersError` instead of `members` when they could not be read.
+- **`groupFolders`**: `available` (false when Team Folders is not enabled) and `items` with `id`, `mount_point`, `groups`
+  (permissions by group or Team id), `team_circle_id`, `managed_by` (when Team Folders gives it) and `rootFileId` (null
+  when the account does not reach the folder).
+- **`rules`**: `off`, and `items` as `rules` of `GET /rules`.
+- **`sandbox`**: `stored` as `GET /sandbox` gives it; `tag` with `exists`, `id`, `displayName`, `userVisible`, `userAssignable` and
+  `groups` (only `exists: false` and `id` when there is no such tag), null when no tag was named; `carriers`, the
+  `rootFileId`s of the Team Folders whose root carries that tag.
+- **`trees`**: an entry per folder asked for, in the same order, with `folderId` and one of these:
+
+| Entry | Meaning |
+|---|---|
+| `fingerprint`, `unchanged: true` | The same as the client has |
+| `fingerprint`, `unchanged: false`, `matched`, `complete: true`, `items` | The whole tree |
+| `reachable: false` | The account does not reach the folder, or there is none with this id |
+| `complete: false`, `reason: "unreadable"`, `unread`, `items` | WebDAV cannot list the folders whose addresses are in `unread`; what is below them is missing. `unread` is empty when reading the folder failed as a whole. |
+| `complete: false`, `reason: "too_deep"`, `items` | Folders below 32 levels were not read |
+| `complete: false`, `reason: "too_many"` | More than `max_items`, or more than PHP's memory limit has room for; no items |
+| `complete: false`, `reason: "too_slow"` | Not read within `max_seconds`, although it was the first of the request; no items |
+| `deferred: true` | No time or room was left; ask for it first next time |
+
+An item of a tree has the values a `PROPFIND` by the same account gives: `fileId` (text), `parentId` (null for the root),
+`isRoot`, `path` (the address as WebDAV writes it, with a slash at the end of a folder), `name`, `isFolder`, `mimeType` (null
+for a folder), `etag` (with its quotes), `size`, `permissions`, `ownerId`, `mtime` and `creationTime` (Unix seconds, 0 when
+not known), and for a folder `folderCount` and `fileCount`. Parents come before what they hold.
 
 ## Sandbox API
 

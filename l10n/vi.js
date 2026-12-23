@@ -196,6 +196,7 @@ OC.L10N.register(
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "Trong trường X-CFU-Compose, các phạm vi mới phải chứa nội dung theo thứ tự, không được có khoảng trống.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "Trong trường X-CFU-Compose, các khoảng giá trị cũ phải được sắp xếp theo thứ tự tăng dần và không được trùng lặp.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "Trong Thư mục Nhóm có mã hóa phía máy chủ: các phiên bản và bản xem trước từ trước khi tệp được khôi phục từ thùng rác, cùng với các khóa của các phiên bản do người khác tạo ra.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Danh mục: một máy chủ quản lý đọc các tài khoản, Nhóm và thư mục Nhóm trong một yêu cầu, bằng tài khoản quản trị viên",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "Hiện tại, tệp này không thể mở được vì thiếu khóa mã hóa. Máy chủ sẽ cố gắng khôi phục tệp này mỗi giờ; quản trị viên có thể tìm thấy lý do trong nhật ký của máy chủ.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Ứng dụng này phát hiện các tệp bị gắn nhãn sai, chứ không phải dựa trên ý định: một người dùng cố tình ngụy trang tệp, ví dụ bằng cách thêm các phần của định dạng khác vào tệp lưu trữ, có thể vượt qua lệnh cấm. Các định dạng tệp mà ứng dụng không nhận diện được sẽ chỉ được đánh giá dựa trên tên của chúng.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "Ứng dụng không kiểm tra các tệp đã có sẵn trong thư mục khi quy tắc được tạo hoặc khi thư mục được gắn nhãn.",
@@ -338,6 +339,7 @@ OC.L10N.register(
     "The administrator has switched Compose off.": "Quản trị viên đã tắt tính năng Compose.",
     "The administrator has switched Folder tails off.": "Quản trị viên đã tắt tính năng Folder tails.",
     "The administrator has switched Range hash off.": "Quản trị viên đã tắt tính năng Range hash.",
+    "The administrator has switched the Inventory off.": "Quản trị viên đã tắt tính năng Danh mục.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "Giới hạn thời gian lưu trữ trên máy chủ không phải là số nguyên ngày trong khoảng từ 0 đến {max}, do đó tác vụ hàng ngày sẽ không xóa bất kỳ báo cáo nào dựa trên thời gian lưu trữ.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "Nội dung thông báo có thể chứa tối đa %n byte."

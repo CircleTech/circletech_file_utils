@@ -3,27 +3,19 @@ SPDX-FileCopyrightText: 2012-2013 TJ Holowaychuk
 SPDX-FileCopyrightText: 2014-present, Facebook, Inc.
 SPDX-FileCopyrightText: 2015 Andreas Lubbe
 SPDX-FileCopyrightText: 2015 Tiancheng "Timothy" Gu
-SPDX-FileCopyrightText: 2016 Perry Mitchell
 SPDX-FileCopyrightText: 2022 Jonas "DerZade" Schade
-SPDX-FileCopyrightText: 2025 Borewit
 SPDX-FileCopyrightText: Austin Andrews
 SPDX-FileCopyrightText: Dr.-Ing. Mario Heiderich, Cure53
-SPDX-FileCopyrightText: Isaac Z. Schlueter
 SPDX-FileCopyrightText: Isaac Z. Schlueter and Contributors
 SPDX-FileCopyrightText: Nextcloud GmbH and Nextcloud contributors
-SPDX-FileCopyrightText: Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
 SPDX-License-Identifier: (MPL-2.0 OR Apache-2.0)
 SPDX-License-Identifier: AGPL-3.0-or-later
 SPDX-License-Identifier: Apache-2.0
-SPDX-License-Identifier: BlueOak-1.0.0
 SPDX-License-Identifier: GPL-3.0-or-later
 SPDX-License-Identifier: ISC
 SPDX-License-Identifier: MIT
 
 This file is built by build.mjs from src/files.js and these packages:
-- @file-type/xml
-	- version: 0.4.4
-	- license: MIT
 - @mdi/js
 	- version: 7.4.47
 	- license: Apache-2.0
@@ -32,9 +24,6 @@ This file is built by build.mjs from src/files.js and these packages:
 	- license: GPL-3.0-or-later
 - @nextcloud/browser-storage
 	- version: 0.5.0
-	- license: GPL-3.0-or-later
-- @nextcloud/capabilities
-	- version: 1.2.1
 	- license: GPL-3.0-or-later
 - @nextcloud/event-bus
 	- version: 3.3.3
@@ -46,19 +35,13 @@ This file is built by build.mjs from src/files.js and these packages:
 	- version: 3.0.0
 	- license: GPL-3.0-or-later
 - @nextcloud/l10n
-	- version: 3.4.1
+	- version: 4.0.0
 	- license: GPL-3.0-or-later
 - @nextcloud/logger
 	- version: 3.0.3
 	- license: GPL-3.0-or-later
-- @nextcloud/paths
-	- version: 3.1.0
-	- license: GPL-3.0-or-later
 - @nextcloud/router
 	- version: 3.2.0
-	- license: GPL-3.0-or-later
-- @nextcloud/sharing
-	- version: 0.4.0
 	- license: GPL-3.0-or-later
 - dompurify
 	- version: 3.5.1
@@ -66,18 +49,9 @@ This file is built by build.mjs from src/files.js and these packages:
 - escape-html
 	- version: 1.0.3
 	- license: MIT
-- is-svg
-	- version: 6.1.0
-	- license: MIT
-- sax
-	- version: 1.6.1
-	- license: BlueOak-1.0.0
 - semver
 	- version: 7.8.6
 	- license: ISC
 - typescript-event-target
 	- version: 1.1.2
-	- license: MIT
-- webdav
-	- version: 5.12.0
 	- license: MIT

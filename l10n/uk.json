@@ -212,6 +212,7 @@
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "У полі X-CFU-Compose нові діапазони повинні містити тіло повідомлення послідовно, без пропусків.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "У полі X-CFU-Compose старі діапазони повинні бути в порядку зростання і не повинні перетинатися.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "У командному каталозі з шифруванням на стороні сервера: версії та попередні перегляди, створені до відновлення файлу з кошика, а також ключі версій, створених іншими користувачами.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Інвентаризація: сервер управління зчитує облікові записи, команди та каталоги командні одним запитом за допомогою облікового запису адміністратора",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "Наразі його неможливо відкрити, оскільки відсутній ключ шифрування. Сервер щогодини намагається відновити його; адміністратор може дізнатися причину в журналі сервера.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Додаток виявляє файли з неправильною міткою, а не навмисні дії: користувач, який навмисно маскує файл, наприклад, додаючи до архіву фрагменти іншого формату, може обійти блокування. Типи файлів, які додаток не розпізнає, оцінюються виключно за їхніми іменами.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "Воно не перевіряє файли, які вже знаходяться у каталозі на момент створення правила або позначення каталогу міткою.",
@@ -357,6 +358,7 @@
     "The administrator has switched Compose off.": "Адміністратор вимкнув функцію Compose.",
     "The administrator has switched Folder tails off.": "Адміністратор вимкнув функцію Folder tails.",
     "The administrator has switched Range hash off.": "Адміністратор вимкнув функцію Range hash.",
+    "The administrator has switched the Inventory off.": "Адміністратор вимкнув функцію «Інвентаризація».",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "Обмеження за терміном зберігання, збережене на сервері, не є цілим числом днів у діапазоні від 0 до {max}, тому щоденне завдання не видаляє жодного звіту за терміном зберігання.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "Тіло повідомлення може містити не більше %n байта.",

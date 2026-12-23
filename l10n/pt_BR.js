@@ -208,6 +208,7 @@ OC.L10N.register(
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "No X-CFU-Compose, os novos intervalos devem conter o corpo na ordem, sem lacunas.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "No X-CFU-Compose, os intervalos antigos devem ser ascendentes e não devem se sobrepor.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "Em uma Pasta de Equipe com criptografia no lado do servidor: versões e visualizações anteriores à restauração do arquivo da lixeira, além das chaves das versões criadas por outras pessoas.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Inventário: um servidor de gerenciamento lê contas, Equipes e pastas de Equipe em uma única solicitação, com uma conta de administrador",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "No momento, ele não pode ser aberto, pois falta a chave de criptografia. O servidor tenta restaurá-la a cada hora; o administrador pode verificar o motivo no log do servidor.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "Ele detecta arquivos rotulados incorretamente, não a intenção: um usuário que disfarça um arquivo propositalmente, por exemplo, adicionando partes de outro formato a um arquivo compactado, pode contornar o bloqueio. Os tipos de arquivo que o aplicativo não reconhece são avaliados apenas por seus nomes.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "Ele não verifica os arquivos que já estão na pasta quando a regra é criada ou quando a pasta é marcada.",
@@ -352,6 +353,7 @@ OC.L10N.register(
     "The administrator has switched Compose off.": "O administrador desativou o Compose.",
     "The administrator has switched Folder tails off.": "O administrador desativou o recurso Folder tails.",
     "The administrator has switched Range hash off.": "O administrador desativou o Range hash.",
+    "The administrator has switched the Inventory off.": "O administrador desativou o Inventário.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "O limite de validade armazenado no servidor não é um número inteiro de dias entre 0 e {max}; portanto, a tarefa diária não exclui nenhum relatório com base na validade.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "O corpo pode conter, no máximo, %n byte.",

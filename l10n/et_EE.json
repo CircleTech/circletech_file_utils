@@ -200,6 +200,7 @@
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "X-CFU-Compose’is peavad uued vahemikud võtma keha järjestuses, ilma lünkadeta.",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "X-CFU-Compose’is peavad vanad vahemikud olema kasvavas järjekorras ja need ei tohi üksteisega kattuda.",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "Serveripoolse krüpteeringuga meeskonna kaustas: versioonid ja eelvaated ajast enne faili taastamist prügikastist ning teiste kasutajate loodud versioonide võtmed.",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "Inventory: haldusserver loeb ühe päringuga kontosid, meeskondi ja meeskonna kaustasid, kasutades administraatori kontot",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "Seda ei saa hetkel avada, kuna puudub selle krüpteerimisvõti. Server proovib seda iga tunni järel taastada; administraator leiab põhjuse serveri logist.",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "See tuvastab valesti märgistatud faile, mitte kasutaja kavatsust: kasutaja, kes varjab faili tahtlikult, näiteks lisades arhiivi teise formaadi osi, võib keelu mööda hiilida. Failitüüpe, mida rakendus ei tunne, hinnatakse ainult nende nimede järgi.",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "See ei kontrolli faile, mis on kaustas juba olemas, kui reegel luuakse või kaustale lisatakse sildid.",
@@ -343,6 +344,7 @@
     "The administrator has switched Compose off.": "Haldur on lülitanud funktsiooni Compose välja.",
     "The administrator has switched Folder tails off.": "Haldur on lülitanud funktsiooni Folder tails välja.",
     "The administrator has switched Range hash off.": "Haldur on lülitanud funktsiooni Range hash välja.",
+    "The administrator has switched the Inventory off.": "Haldur on lülitanud inventuuri välja.",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "Serveris salvestatud vanusepiirang ei ole täisarv päevades vahemikus 0–{max}, seega igapäevane ülesanne ei kustuta ühtegi aruannet vanuse alusel.",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "Keha võib olla maksimaalselt %n bait.",

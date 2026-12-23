@@ -196,6 +196,7 @@ OC.L10N.register(
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "X-CFU-Compose では、新しい範囲は、間隔を空けずに順にボディを含める必要があります。",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "X-CFU-Compose では、古い範囲は昇順で指定され、重複してはなりません。",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "サーバー側暗号化が有効なチームフォルダー内では、ゴミ箱からファイルが復元される前のバージョンやプレビュー、および他のユーザーが作成したバージョンの鍵が表示されます。",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "インベントリ：管理サーバーが、管理者のアカウントを使用して、1回のリクエストでアカウント、チーム、およびチームフォルダーを読み取ります",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "現在、暗号化キーが欠落しているため、このファイルを開くことはできません。サーバーは1時間ごとに復元を試みており、管理者はサーバーのログでその理由を確認できます。",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "これは、意図ではなく誤ってラベル付けされたファイルを検知するものです。例えば、アーカイブに別の形式のファイルの一部を意図的に混入させるなどしてファイルを偽装したユーザーは、この制限を回避できる可能性があります。アプリが認識できないファイル形式については、ファイル名のみに基づいて判断されます。",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "ルールが作成された時点、またはフォルダーにタグが付けられた時点で、すでにフォルダー内にあるファイルについてはチェックされません。",
@@ -338,6 +339,7 @@ OC.L10N.register(
     "The administrator has switched Compose off.": "管理者がComposeを無効にしました。",
     "The administrator has switched Folder tails off.": "管理者がFolder tailsを無効にしました。",
     "The administrator has switched Range hash off.": "管理者がRange hashを無効にしました。",
+    "The administrator has switched the Inventory off.": "管理者がインベントリを無効にしました。",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "サーバーに保存されている有効期限は、0から{max}までの整数日ではないため、毎日のジョブでは有効期限に基づいてレポートは削除されません。",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "ボディは最大%nバイトまでです。"

@@ -196,6 +196,7 @@ OC.L10N.register(
     "In X-CFU-Compose, the new ranges must take the body in order, without gaps.": "在 X-CFU-Compose 中，新的範圍必須按順序包含正文內容，且不得有空缺。",
     "In X-CFU-Compose, the old ranges must be ascending and must not overlap.": "在 X-CFU-Compose 中，舊的範圍必須為升序，且不得重疊。",
     "In a Team Folder with server-side encryption: versions and previews from before the file was restored from the trash, and the keys of versions that other people made.": "在啟用伺服器端加密的團隊資料夾中：包含檔案從垃圾桶還原前的版本與預覽，以及其他人所建立的版本之金鑰。",
+    "Inventory: a management server reads accounts, Teams and Team folders in one request, with an administrator's account": "清單：管理伺服器會透過單一請求讀取帳戶、團隊及團隊資料夾，並使用管理員帳戶",
     "It cannot be opened at the moment, because its encryption key is missing. The server tries every hour to put it back; the administrator can find the reason in the server's log.": "目前無法開啟該檔案，因為其加密金鑰遺失。伺服器每小時都會嘗試將其恢復；管理員可於伺服器日誌中查閱原因。",
     "It catches mislabelled files, not intent: a user who disguises a file on purpose, for example by adding the parts of another format to an archive, can get it past a ban. File types the app does not know are judged by their names only.": "該應用程式僅偵測標籤錯誤的檔案，而非使用者意圖：若使用者刻意偽裝檔案（例如在壓縮檔中加入其他格式的檔案片段），仍可能繞過封鎖機制。應用程式無法辨識的檔案類型，僅會根據其名稱進行判斷。",
     "It does not check files that are already in the folder when the rule is made or the folder is tagged.": "當建立規則或為資料夾加上標籤時，系統不會檢查資料夾中已存在的檔案。",
@@ -338,6 +339,7 @@ OC.L10N.register(
     "The administrator has switched Compose off.": "管理員已關閉Compose功能。",
     "The administrator has switched Folder tails off.": "管理員已關閉Folder tails功能。",
     "The administrator has switched Range hash off.": "管理員已關閉Range hash功能。",
+    "The administrator has switched the Inventory off.": "管理員已關閉「清單」功能。",
     "The age limit stored on the server is not a whole number of days from 0 to {max}, so the daily job deletes no report by age.": "伺服器上儲存的存留期限並非 0 至 {max} 之間的整數天數，因此每日任務不會根據存留期限刪除任何報告。",
     "_The body may hold at most %n byte._::_The body may hold at most %n bytes._": [
         "正文長度最多為 %n 位元組。"
